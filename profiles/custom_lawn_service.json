@@ -1,0 +1,15 @@
+{
+  "name": "Custom Lawn Service, Inc. (Bowie, MD)",
+  "naics_codes": ["561730", "561210"],
+  "certifications": ["SBA"],
+  "states": ["DC", "MD", "VA"],
+  "capabilities": "Small business. Landscaping, turf maintenance and turf repair, grounds maintenance, seasonal planting and planters, landscape improvements and related facilities support for National Park Service sites and General Services Administration buildings in Washington DC, Maryland and Virginia.",
+  "past_performance": [
+    "National Mall turf maintenance, National Park Service National Capital Region ($4.5M)",
+    "Landscaping services at multiple DC, MD and VA locations, GSA Public Buildings Service ($3.2M)",
+    "Turf repair, National Mall and Memorial Parks, National Park Service (2026)",
+    "Landscape improvements to deter pests, GSA Public Buildings Service (2026)"
+  ],
+  "max_contract_value": 6000000,
+  "keywords_exclude": []
+}

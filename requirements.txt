@@ -1,0 +1,12 @@
+ollama>=0.5          # default backend: free local model, no API key
+anthropic>=1.0       # optional backend: Claude via API
+streamlit>=1.40
+pandas>=2.2
+requests>=2.32
+openpyxl>=3.1
+pypdf>=5.0
+python-docx>=1.1
+scikit-learn>=1.5
+pydantic>=2.8
+python-dotenv>=1.0
+rapidfuzz>=3.9

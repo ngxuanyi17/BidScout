@@ -1,0 +1,14 @@
+{
+  "name": "Keystone Facility Services (fictional)",
+  "naics_codes": ["561720", "561210", "561730", "238220"],
+  "certifications": ["SDVOSBC"],
+  "states": ["VA", "MD", "DC", "PA", "DE", "WV"],
+  "capabilities": "Service-disabled veteran-owned facilities company, 120 staff in the Mid-Atlantic. Janitorial and custodial services, facilities operations and maintenance, grounds maintenance and landscaping, snow removal, HVAC and plumbing preventive maintenance and repair, minor building repairs.",
+  "past_performance": [
+    "Custodial services for a VA medical center campus, 400,000 sq ft, 2020-2025",
+    "Grounds maintenance and snow removal for an Army Reserve center, 2022-2025",
+    "HVAC preventive maintenance for a GSA-leased office building, 2023-2025"
+  ],
+  "max_contract_value": 8000000,
+  "keywords_exclude": []
+}

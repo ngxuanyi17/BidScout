@@ -1,0 +1,27 @@
+<section id="workflow">
+<p class="eyebrow">THE AGENTIC WORKFLOW</p>
+<h2>One weekly run, eight steps</h2>
+<div class="flow">
+<div class="row steps">
+<div class="card step code"><p class="who">1 · CODE</p><h3>Monitor</h3><p class="desc">Pulls every open notice; drops duplicates and closed ones</p></div>
+<x-connector class="arrow" head="end"></x-connector>
+<div class="card step code"><p class="who">2 · RULES</p><h3>Filter</h3><p class="desc">Industry, set-aside, region, deadline; each drop logged</p></div>
+<x-connector class="arrow" head="end"></x-connector>
+<div class="card step code"><p class="who">3 · STATISTICS</p><h3>Rank</h3><p class="desc">Scores the rest against your capability statement</p></div>
+<x-connector class="arrow" head="end"></x-connector>
+<div class="card step model"><p class="who">4 · MODEL + RULES</p><h3>Triage</h3><p class="desc">Model answers five fact questions; rules decide</p></div>
+</div>
+<div class="row steps">
+<div class="card step model"><p class="who">5 · AGENT</p><h3>Investigate</h3><p class="desc">Chooses its own tool calls: notice, past awards, profile</p></div>
+<x-connector class="arrow" head="end"></x-connector>
+<div class="card step model"><p class="who">6 · MODEL</p><h3>Brief</h3><p class="desc">Writes cited evidence first, then the bid call</p></div>
+<x-connector class="arrow" head="end"></x-connector>
+<div class="card step code"><p class="who">7 · CODE</p><h3>Check</h3><p class="desc">Rejects citations to sources it never read</p></div>
+<x-connector class="arrow" head="end"></x-connector>
+<div class="card step you"><p class="who">8 · YOU</p><h3>You decide</h3><p class="desc">Read the memo; approve or reject. Nothing is sent.</p></div>
+</div>
+</div>
+<p class="small legend">Blue: rules and code · Orange: language model · Dark: you · The model decides only inside a step</p>
+<div class="foot"><p class="src">Tools: SAM.gov notice text, USAspending.gov award history, company profile</p><div class="pn"></div></div>
+<aside>This is the agentic workflow. The order of steps is fixed; the model only makes decisions inside a step. Cheap rules and statistics cut thirty thousand notices to about ten before any model runs. In the investigate step the agent chooses its own tool calls: reading and searching the notice, pulling past awards from USAspending, and checking the company profile, with a hard budget of eight calls. Code checks the output, and the owner makes every final decision.</aside>
+</section>

@@ -1,0 +1,16 @@
+.venv/
+.env
+__pycache__/
+data/notices.sqlite
+data/cache/
+data/attachments/
+data/runs/
+eval/results/*_llm_calls.jsonl
+.streamlit/secrets.toml
+
+# local-only files
+.claude/
+~$*
+BidScout Pitch Deck.pdf
+deck/video speaker notes.docx
+eval/results/

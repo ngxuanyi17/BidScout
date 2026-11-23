@@ -1,0 +1,14 @@
+{
+  "name": "Bluefin IT Solutions (fictional)",
+  "naics_codes": ["541511", "541512", "541519", "518210"],
+  "certifications": ["SBA", "WOSB"],
+  "states": [],
+  "capabilities": "Small woman-owned IT services firm, 35 staff. IT help desk and service desk (Tier 1-3), end-user device support, Microsoft 365 and Azure cloud migration, network administration, cybersecurity risk management framework (RMF) assessments and authorization (ATO) packages, vulnerability scanning, custom web and database application development, software maintenance, data analytics dashboards.",
+  "past_performance": [
+    "Service desk support for a state health department, 4,000 users, 2021-2025",
+    "Azure migration and Microsoft 365 rollout for a federal subcontract (VA), 2023",
+    "RMF assessment support for a DoD program office as subcontractor, 2022-2024"
+  ],
+  "max_contract_value": 15000000,
+  "keywords_exclude": ["brand name only", "classified", "top secret"]
+}

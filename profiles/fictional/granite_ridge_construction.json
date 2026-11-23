@@ -1,0 +1,14 @@
+{
+  "name": "Granite Ridge Builders (fictional)",
+  "naics_codes": ["236220", "238210", "237310", "238160"],
+  "certifications": ["8A", "HZC"],
+  "states": ["TX", "OK", "NM", "LA", "AR"],
+  "capabilities": "8(a) and HUBZone general contractor in the South Central U.S., bonding capacity $10M single / $25M aggregate. Commercial and institutional building renovation, interior build-outs, roofing replacement, electrical upgrades, road and parking lot paving, design-bid-build and design-build delivery.",
+  "past_performance": [
+    "Barracks interior renovation, Fort Hood area, $4.2M, 2023",
+    "Roof replacement at a VA outpatient clinic, $1.1M, 2024",
+    "Parking lot and access road paving for a USDA facility, $0.8M, 2022"
+  ],
+  "max_contract_value": 10000000,
+  "keywords_exclude": []
+}
