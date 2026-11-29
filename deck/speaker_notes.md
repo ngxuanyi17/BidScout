@@ -26,7 +26,7 @@ This is a live run for a real small landscaping firm, Custom Lawn Service in Bow
 
 ## 7. Example memo: invasive plant treatment, Colonial National Historical Park
 
-Here is what the owner receives. For an invasive-plant treatment job at Colonial National Historical Park, the memo recommends bidding: the scope fits, it is a small-business set-aside, and the deadline is two weeks out. It gives a price check from recent comparable awards, five to seventy-four thousand dollars, and flags what to verify. It even worked out that “COLO” in the title meant the park in Yorktown. But it could not identify the incumbent or read the attachments, so the owner still needs to check the park’s cultural-resource rules.
+Here is what the owner receives. For an invasive-plant treatment job at Colonial National Historical Park, the memo recommends bidding: the scope fits, it is a small-business set-aside, and the deadline is two weeks out. It gives a price check from twelve recent comparable Interior Department awards, a median of about twenty-six thousand dollars, and flags what to verify. It even worked out that “COLO” in the title meant the park in Yorktown. But it could not identify the incumbent or read the attachments, so the owner still needs to check the park’s cultural-resource rules.
 
 ## 8. Where it fails, and what we did
 

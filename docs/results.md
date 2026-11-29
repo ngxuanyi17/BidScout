@@ -1,6 +1,6 @@
 # Results so far
 
-Development runs on a fictional profile, then one live run for a real firm. Each run is checked automatically: citation validity, quote verification, time and cost. Triage precision/recall needs ground-truth labels, which the proposed pilot collects from the owner's decisions. Every run used Qwen3 4B Instruct on a laptop processor (Intel Core 7 150U, 16 GB, no graphics card), at $0 model cost.
+Development runs on a fictional profile, then one live run for a real firm. Each run is checked automatically: citation validity, quote verification, time and cost. Triage precision/recall needs ground-truth labels, which we don't have; the proposed pilot measures agreement with the owner's decisions instead. Every run used Qwen3 4B Instruct on a laptop processor (Intel Core 7 150U, 16 GB, no graphics card), at $0 model cost.
 
 ## Development runs (fictional profile `profiles/fictional/keystone_facilities.json`, data from Nov 17, 2026)
 | Run | Change | Result |
@@ -14,7 +14,7 @@ After the fix that summarizes the most recent awards rather than the largest (#1
 - **Funnel:** 27,886 open notices → 45 pass the rules → 10 screened by the model (6 skipped as out of area) → 3 investigated.
 - **Recommendations:** 1 bid (invasive-plant treatment, Colonial National Historical Park), 2 needs human review.
 - **Citations:** 24 of 26 memo claims cite a retrieved source. The other 2 cite "company profile" or "research notes". The citation check now accepts `PROFILE` as a source, because the profile is in the memo prompt, so the first would pass today. The agent's own research notes are still rejected: they aren't a source.
-- **Price check:** the comparable-award range in the memo was $5,000–$74,000, which is realistic for the job.
+- **Price check:** the memo quotes $5,000–$74,000, but the 12 Interior Department awards it retrieved span $5,000–$182,272 (median $26,362). The model dropped the largest award.
 - **Time and cost:** 28.7 minutes of model time; about $0.008 if the same tokens ran on Claude Haiku 5.5.
 
 ## Company profiles

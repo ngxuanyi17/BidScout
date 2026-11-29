@@ -1,5 +1,5 @@
 """Offline integration test: the whole workflow and the app, with the model replaced by a scripted stub
-(no Ollama and no API key needed).
+(no Ollama, no API key, no internet: USAspending lookups are stubbed too).
 
     python -m pytest tests -q        (or: python tests/test_offline.py)
 
@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from bidscout import agent, config, llm, workflow  # noqa: E402
+from bidscout import agent, awards, config, llm, workflow  # noqa: E402
 from bidscout.schemas import Claim, MemoDecision, MemoEvidence, Requirement, RequirementList, TriageFacts  # noqa: E402
 
 def stub_tool_loop(system, user, tools, execute, *, budget, model, ledger, step, notice_id=None):
@@ -47,12 +47,13 @@ def stub_parse(output_model, system, user, *, model, ledger, step, notice_id=Non
 
 
 def test_workflow_and_app(tmp_path=None):
-    orig = llm.parse, llm.run_tool_loop, llm.status
+    orig = llm.parse, llm.run_tool_loop, llm.status, awards.search_awards, awards.toptier_agency_name
     llm.parse, llm.run_tool_loop, llm.status = stub_parse, stub_tool_loop, lambda: (True, "stub")
+    awards.search_awards, awards.toptier_agency_name = lambda **kw: [], lambda cgac: None
     try:
         run_dir = workflow.run(config.PROFILES_DIR / "custom_lawn_service.json", top_n=2, log=lambda *a: None)
     finally:
-        llm.parse, llm.run_tool_loop, llm.status = orig
+        llm.parse, llm.run_tool_loop, llm.status, awards.search_awards, awards.toptier_agency_name = orig
     try:
         run = json.loads((run_dir / "run.json").read_text(encoding="utf-8"))
         res = [r for r in run["results"] if r.get("memo")]

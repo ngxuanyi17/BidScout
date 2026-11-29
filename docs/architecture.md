@@ -15,12 +15,10 @@ flowchart LR
     A --> I
     U --> I
     I --> B[6 Brief<br/>bid memo + compliance matrix<br/>structured outputs]
-    B --> G{{Guardrails<br/>citation check, quote check}}
-    G --> E[7 Escalate<br/>rules -> human]
-    G --> O[Act: drafts only<br/>memo .md, matrix .xlsx,<br/>deadlines .ics, digest .eml]
-    E --> H[Owner reviews in app<br/>approve / no-bid / note]
-    O --> H
-    H -. decisions .-> V[Evaluation]
+    B --> G{{7 Check<br/>citation check, quote check,<br/>escalation rules}}
+    G --> O[Drafts only<br/>memo .md, matrix .xlsx,<br/>deadlines .ics, digest .eml]
+    O --> H[8 Owner decides in app<br/>bid / no-bid / need more info]
+    H -. decisions.json .-> V[Evaluation]
 ```
 
 ## Why a fixed workflow and not a fully autonomous agent
@@ -29,7 +27,6 @@ what to read and which award searches are comparable (investigate), and how to w
 Results:
 - **Bounded cost and time.** Rules and TF-IDF cut thousands of notices to 10 before any model call.
 - **Debuggable.** Every stage writes an artifact (`filter_log.csv`, `triage.csv`, `llm_calls.jsonl`, `run.json`), so a failure can be traced to the stage that caused it.
-- **Testable stage by stage.** The evaluation measures each stage separately (see `eval/run_eval.py`).
 
 ## Agent tools (step 5)
 | Tool | Backing system | Purpose |
@@ -43,7 +40,7 @@ Results:
 - **Structured outputs.** Each model output is validated against a Pydantic schema (`bidscout/schemas.py`).
 - **Citation check (deterministic).** Every memo claim must cite a chunk or award the agent actually retrieved. Uncited claims and invalid citations are flagged in the memo and escalated.
 - **Quote check (deterministic).** A compliance-matrix row counts as `verified` only if its verbatim quote fuzzy-matches (≥90) the cited chunk.
-- **Escalation rules.** A human decides when the deadline is under 10 days, attachments weren't reviewed, the agent's confidence is low, or either check fails.
+- **Escalation rules.** The memo is flagged for the owner when the location was guessed, the deadline is missing or under 10 days, the notice is a stub or its attachments weren't reviewed, the agent says needs_human_review or low confidence, the notice was amended, or either check fails.
 - **No autonomous actions.** The email, calendar file and memo are drafts. Nothing is sent or submitted.
 
 ## Model choice
@@ -55,8 +52,4 @@ Setting `BIDSCOUT_BACKEND=anthropic` runs every step on Claude Haiku 5.5 instead
 
 **Small-model adjustments.** Smaller context per step: 8 chunks per read, 20 in the memo, 3,000 characters for triage. Lower defaults: 10 triaged and 3 investigated per run. Grammar-constrained JSON for every structured output. A fallback for when the model skips tools: the workflow still gathers award evidence and logs the skip as a failure.
 
-## Known limitations
-- The bulk file contains only the notice *description*. Full solicitations (performance work statement, Section L/M) are usually attachments, so without them the compliance matrix covers the synopsis only. The system escalates this case instead of hiding it.
-- USAspending recipient names aren't normalized (for example, "ACME INC" vs "ACME, INC."), so the incumbent analysis can split one company into several.
-- TF-IDF misses synonyms (for example, "service desk" vs "help desk"). Embeddings are the natural upgrade.
-- The SAM.gov API limit (about 10 calls/day without a SAM role) makes automated attachment download impractical at scale without a registered entity account.
+Known limitations are listed in the [README](../README.md#limitations).

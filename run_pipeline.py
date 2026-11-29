@@ -2,8 +2,8 @@
 
     python run_pipeline.py ingest                        # download SAM.gov bulk file -> data/notices.sqlite
     python run_pipeline.py make-demo                     # write the small committed sample from the ingested data
-    python run_pipeline.py run profiles/bluefin_it.json  # weekly workflow for one company
-    python run_pipeline.py run profiles/bluefin_it.json --notices ID1 ID2   # investigate specific notices
+    python run_pipeline.py run profiles/custom_lawn_service.json  # weekly workflow for one company
+    python run_pipeline.py run profiles/custom_lawn_service.json --notices ID1 ID2   # investigate specific notices
     python run_pipeline.py fetch-attachments NOTICE_ID   # optional, needs SAM_API_KEY (about 10 calls/day)
 """
 from __future__ import annotations
@@ -28,14 +28,6 @@ def make_demo(per_profile: int = 120, other: int = 120, seed: int = 7) -> None:
         parts.append(hit.sample(min(per_profile, len(hit)), random_state=seed))
     rest = df.drop(pd.concat(parts).index, errors="ignore")
     parts.append(rest.sample(min(other, len(rest)), random_state=seed))
-    # always include every notice the team labeled, so the evaluation reproduces from the demo sample
-    labeled = set()
-    for f in (config.ROOT / "eval" / "labels").rglob("*.csv"):
-        if "notice_id" in (cols := pd.read_csv(f, nrows=0).columns):
-            labeled |= set(pd.read_csv(f, dtype=str, usecols=["notice_id"])["notice_id"])
-        elif not f.stem.endswith("_chunks"):
-            labeled.add(f.stem)  # requirements/<notice_id>.csv
-    parts.append(df[df["notice_id"].isin(labeled)])
     demo = pd.concat(parts).drop_duplicates("notice_id")
     demo = demo.drop(columns=["contact_name", "contact_email"])  # keep the public sample free of personal contacts
     out = config.DEMO_DIR / "notices_demo.csv"
