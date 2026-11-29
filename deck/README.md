@@ -13,6 +13,8 @@ The editable original is the Slides artifact: https://claude.ai/artifact/8PQrtZK
 To rebuild after editing `source/`, run:
 ```bash
 python deck/build_deck.py
-"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --no-pdf-header-footer --print-to-pdf="deck\BidScout_deck.pdf" deck\BidScout_deck.html
+# macOS (Chrome); on Windows use msedge.exe with the same flags
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer \
+  --print-to-pdf=deck/BidScout_deck.pdf deck/BidScout_deck.html
 ```
 Fonts (Space Grotesk, Inter) load from Google Fonts, so build the PDF while you're online.

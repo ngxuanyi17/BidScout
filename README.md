@@ -2,6 +2,22 @@
 
 Small janitorial, landscaping and building-maintenance firms face 100+ new federal notices a week in their industry codes, and most awards are small (median about $33K). BidScout runs the weekly screening and research overnight. It drafts a cited bid memo and compliance matrix for the best few opportunities, and the owner makes every decision.
 
+**Quick look, no model needed:** `pip install -r requirements.txt && streamlit run app.py`, then pick the committed example run in the sidebar's **Run** menu.
+
+## Results (live run, Nov 23, 2026)
+One weekly run for Custom Lawn Service, a real DC/MD/VA landscaping firm (profile built from public records). Full detail: [docs/results.md](docs/results.md); output: [examples/](examples/).
+
+| Measure | Result |
+|---|---|
+| Funnel | 27,886 open notices → 45 pass the rules → 10 screened by the model (6 skipped as out of area) → 3 investigated |
+| Recommendations | 1 bid, 2 needs human review |
+| Memo citations | 24 of 26 claims cite a source the agent actually retrieved |
+| Price check | Comparable recent awards $5K–$74K, which is realistic for the job |
+| Time and cost | 28.7 min of model time on a laptop CPU, $0; about $0.008 on Claude Haiku 5.5 |
+| Failures | 17 logged in testing, each with a root cause and fix status: [eval/failure_log.md](eval/failure_log.md) |
+
+Not yet measured: triage precision/recall and compliance-matrix recall. The harness is built (see Evaluation), but the hand-label sheets are empty.
+
 ## Architecture
 `monitor → filter (rules) → rank (TF-IDF) → triage (LLM facts + rules) → investigate (tool-using agent) → brief (structured output) → guardrails (code) → drafts / escalate to human`
 
@@ -25,10 +41,10 @@ Design rationale and diagram: [docs/architecture.md](docs/architecture.md).
 
 ## Setup
 ```bash
-python -m venv .venv && .venv\Scripts\activate        # macOS/Linux: source .venv/bin/activate
+python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-copy .env.example .env                                  # macOS/Linux: cp
-python -m pytest tests -q                               # offline end-to-end test, no model needed
+cp .env.example .env                                    # Windows: copy
+python -m pytest tests -q                               # rule unit tests + offline end-to-end test, no model needed
 ollama pull qwen3:4b-instruct                           # after installing Ollama (ollama.com); ~2.5 GB, CPU is fine
 ```
 It runs out of the box on `data/demo/` (520 real notices, with dates pinned to the snapshot). For live data: `python run_pipeline.py ingest` (about 200 MB). If the repository sits in OneDrive or Dropbox, keep the virtual environment and `BIDSCOUT_LOCAL_DATA` outside the synced folder.
@@ -49,7 +65,7 @@ A run takes about 30 minutes on a laptop processor. To see output immediately, o
 | Time per opportunity and API-equivalent cost | `python eval/run_eval.py cost <run_dir>` |
 | Agreement with the owner's decisions | `python eval/run_eval.py decisions <run_dir>` |
 
-Label sheets: `eval/make_label_sheets.py`. Smoke-test results: [docs/results.md](docs/results.md). Hours-saved estimate: [docs/hours_estimate.md](docs/hours_estimate.md). Failures with root causes and fixes: [eval/failure_log.md](eval/failure_log.md).
+`citations`, `cost` and `decisions` run on any run folder. `triage` and `matrix` need hand labels: generate sheets with `eval/make_label_sheets.py`, fill `label_fit` (0/1), then run. Run results: [docs/results.md](docs/results.md). Hours-saved estimate: [docs/hours_estimate.md](docs/hours_estimate.md). Failures with root causes and fixes: [eval/failure_log.md](eval/failure_log.md).
 
 ## Limitations
 - The bulk file has no attachments, so the agent sees only the synopsis and escalates when that matters.
