@@ -8,8 +8,6 @@
 | `source/` | Copy of the deck's files: `deck.json` (slide order), `deck.css` (shared styles), `slides/*.html` |
 | `build_deck.py` | Rebuilds the HTML and the notes from `source/` |
 
-The editable original is the Slides artifact: https://claude.ai/artifact/8PQrtZKdht1WRhMJnqbF69. It is private until shared from its Share menu, and it can export to PowerPoint or PDF itself.
-
 To rebuild after editing `source/`, run:
 ```bash
 python deck/build_deck.py

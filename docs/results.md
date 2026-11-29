@@ -1,6 +1,6 @@
 # Results so far
 
-These are smoke tests, not the evaluation. Accuracy against hand labels comes from `eval/run_eval.py` once the label sheets in `eval/labels/` are filled in. Every run used Qwen3 4B Instruct on a laptop processor (Intel Core 7 150U, 16 GB, no graphics card), at $0 model cost.
+Development runs on a fictional profile, then one live run for a real firm. Each run is checked automatically: citation validity, quote verification, time and cost. Triage precision/recall needs ground-truth labels, which the proposed pilot collects from the owner's decisions. Every run used Qwen3 4B Instruct on a laptop processor (Intel Core 7 150U, 16 GB, no graphics card), at $0 model cost.
 
 ## Development runs (fictional profile `profiles/fictional/keystone_facilities.json`, data from Nov 17, 2026)
 | Run | Change | Result |

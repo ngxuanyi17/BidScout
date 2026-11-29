@@ -22,7 +22,7 @@ Four design choices make a small, free model usable for a decision that matters.
 
 ## 6. 27,886 notices to 3 memos in 29 minutes, for $0
 
-This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six that were outside its region; the agent investigated three. It recommended bidding on one and flagged two for human review. 24 of 26 memo claims cited a real source; the other two cited the company profile and the agent’s notes rather than a document. It took 29 minutes on a laptop and cost nothing.
+This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six outside its region, all with a blank location field the rules could not use; of the four that fit, the agent investigated the top three. It recommended bidding on one and flagged two for human review. 24 of 26 memo claims cited a real source; the other two cited the company profile and the agent’s notes rather than a document. It took 29 minutes on a laptop and cost nothing.
 
 ## 7. Example memo: invasive plant treatment, Colonial National Historical Park
 

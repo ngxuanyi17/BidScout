@@ -15,7 +15,7 @@
 
 ## Before you record
 - **Don’t run the workflow live.** A run takes about 30 minutes on a laptop. Record from the existing run instead.
-- Start the app: `C:\Users\ngxua\.venvs\bidscout\Scripts\streamlit.exe run app.py` from the `Project2-BidScout` folder. In the sidebar:
+- Start the app: `streamlit run app.py` from the repository folder. In the sidebar:
   - **Run:** `20261123-101903_custom_lawn_service`
   - **Opportunity:** `F--19636 COLO INVASIVES TREATMENT`
 - Zoom the browser to about 125% so the memo text is readable on video. Hide bookmarks and other tabs.

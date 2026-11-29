@@ -211,9 +211,9 @@ tr.total { background: var(--orange-tint); }
 <x-connector class="arrow" head="end"></x-connector>
 <div class="card"><p class="num">45</p><p class="label">pass its rules: industry, set-aside, DC/MD/VA</p></div>
 <x-connector class="arrow" head="end"></x-connector>
-<div class="card"><p class="num">10</p><p class="label">screened by the model, 6 skipped as out of area</p></div>
+<div class="card"><p class="num">10</p><p class="label">screened by the model: 6 out of area, 4 fit</p></div>
 <x-connector class="arrow" head="end"></x-connector>
-<div class="card"><p class="num acc">3</p><p class="label">investigated: 1 bid, 2 for your review</p></div>
+<div class="card"><p class="num acc">3</p><p class="label">top fits investigated: 1 bid, 2 for your review</p></div>
 </div>
 <div class="row" style="margin-top:28px">
 <div class="card"><p class="num">24 of 26</p><p class="label">memo claims cite a source the agent actually read</p></div>
@@ -221,7 +221,7 @@ tr.total { background: var(--orange-tint); }
 <div class="card"><p class="num">≈ $0.01</p><p class="label">what the same run would cost on a hosted model (Claude Haiku)</p></div>
 </div>
 <div class="foot"><p class="src">Profile built from public USAspending records; the company is not affiliated · Qwen3 4B Instruct on a laptop, no graphics card</p><div class="pn"></div></div>
-<aside>This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six that were outside its region; the agent investigated three. It recommended bidding on one and flagged two for human review. 24 of 26 memo claims cited a real source; the other two cited the company profile and the agent’s notes rather than a document. It took 29 minutes on a laptop and cost nothing.</aside>
+<aside>This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six outside its region, all with a blank location field the rules could not use; of the four that fit, the agent investigated the top three. It recommended bidding on one and flagged two for human review. 24 of 26 memo claims cited a real source; the other two cited the company profile and the agent’s notes rather than a document. It took 29 minutes on a laptop and cost nothing.</aside>
 </section>
 <section id="memo" class="alt">
 <p class="eyebrow">WHAT YOU RECEIVE</p>
@@ -261,7 +261,7 @@ tr.total { background: var(--orange-tint); }
 <h2>What it’s worth to you</h2>
 <div class="row">
 <div class="card"><p class="tag">TIME BACK</p><p class="num">~10 h</p><p class="desc">a week for a regional landscaping firm; 15 to 25 hours for firms that bid nationwide, which face 2–4× more notices.</p></div>
-<div class="card"><p class="tag">MORE BIDS</p><p class="num acc">+2</p><p class="desc">opportunities a week taken to a full bid decision with the time saved, at about 4.5 hours each by hand today.</p></div>
+<div class="card"><p class="tag">MORE BIDS</p><p class="num acc">+2</p><p class="desc">opportunities a week taken to a full bid decision with the time saved, at about 4.5 hours per opportunity researched by hand.</p></div>
 <div class="card"><p class="tag">COST</p><p class="num">$0</p><p class="desc">on your own laptop. About $0.01 per weekly run if you switch to a hosted model for sharper judgment.</p></div>
 </div>
 <p class="statement">These are estimates. The pilot measures the real hours saved and how often the owner agrees with the recommendation.</p>

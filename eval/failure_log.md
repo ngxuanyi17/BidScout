@@ -1,6 +1,6 @@
 # Failure log
 
-Record every failure you see while testing: one entry each. The deck's "failure modes" slide comes from here.
+Every failure seen in testing, with its root cause and fix. Slide 8 of the deck summarizes the four that matter most to an owner.
 
 | # | Notice / run | Stage | What happened | Root cause | Fix or mitigation | Fixed? |
 |---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Record every failure you see while testing: one entry each. The deck's "failure 
 | 16 | Final run, "Snow Removal Services WFO Johnston" (Keystone) | triage | The model placed the National Weather Service "WFO Johnston" in Johnston, West Virginia (inside the company's area). That office is most likely in Johnston, Iowa | The model fills a blank location from world knowledge and is confidently wrong | Every memo whose place-of-performance field is blank now escalates with the model's guessed location, so the owner confirms it. Still open: validating place names against a gazetteer | Contained (escalated) |
 | 17 | All runs before Nov 23 | investigate / memo | Competitor "median award" and price ranges were inflated (e.g. "$6.2M median" for a grounds-maintenance job) | The award search sorted by amount (largest first) and summarized the top 50, so the median described the biggest contracts, not typical ones | Summarize the 100 most recent comparable awards instead | Yes |
 
-Failure types to look for:
+Failure types we check for in new runs:
 - **Missed requirement**: the requirement is in the attachment, but only the synopsis was read
 - **Invented requirement**: the quote isn't in the source (the `verified` column catches most of these)
 - **Wrong incumbent**: the same company appears under several names in USAspending, or the award matched on keywords only
