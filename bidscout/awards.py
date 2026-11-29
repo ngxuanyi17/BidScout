@@ -4,11 +4,9 @@ from __future__ import annotations
 import hashlib
 import json
 import statistics
-from datetime import date
-
 import requests
 
-from . import config
+from . import config, sam
 
 CONTRACT_TYPES = ["A", "B", "C", "D"]  # definitive contracts, purchase orders, delivery orders, BPA calls
 FIELDS = ["Award ID", "Recipient Name", "Award Amount", "Awarding Agency", "Awarding Sub Agency",
@@ -44,7 +42,7 @@ def toptier_agency_name(cgac: str) -> str | None:
 def search_awards(naics: str | None = None, agency: str | None = None,
                   keywords: list[str] | None = None, years: int = config.AWARD_LOOKBACK_YEARS,
                   limit: int = 100) -> list[dict]:
-    end = date.today()
+    end = sam.today().date()  # pinned as-of date in demo mode, so the window and the cache key stay reproducible
     filters: dict = {
         "award_type_codes": CONTRACT_TYPES,
         "time_period": [{"start_date": f"{end.year - years}-{end.month:02d}-01", "end_date": end.isoformat()}],

@@ -194,15 +194,18 @@ def _anthropic_tool_loop(system, user, tools, execute, budget, model, ledger, st
     calls = 0
     while True:
         t0 = time.time()
+        offer_tools = calls < budget  # past the budget, tools stay defined (history has tool calls) but can't be used
         resp = _anthropic_client().messages.create(model=model, max_tokens=16000, system=system,
-                                                   tools=[{**t, "strict": True} for t in tools], messages=messages)
+                                                   tools=[{**t, "strict": True} for t in tools],
+                                                   tool_choice={"type": "auto" if offer_tools else "none"},
+                                                   messages=messages)
         ledger.add(step, notice_id, model, resp.usage.input_tokens, resp.usage.output_tokens, time.time() - t0,
                    {"stop_reason": resp.stop_reason})
         messages.append({"role": "assistant", "content": resp.content})  # append-only history
         if resp.stop_reason == "refusal":
             raise RuntimeError(f"Model declined {step} for {notice_id}")
         uses = [b for b in resp.content if b.type == "tool_use"]
-        if not uses or calls >= budget + 4:
+        if not uses or not offer_tools:  # done (or out of budget)
             return "\n".join(b.text for b in resp.content if b.type == "text")
         results = []
         for u in uses:

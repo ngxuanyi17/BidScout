@@ -1,12 +1,14 @@
-ollama>=0.5          # default backend: free local model, no API key
-anthropic>=1.0       # optional backend: Claude via API
-streamlit>=1.40
-pandas>=2.2
-requests>=2.32
-openpyxl>=3.1
-pypdf>=5.0
-python-docx>=1.1
-scikit-learn>=1.5
-pydantic>=2.8
-python-dotenv>=1.0
-rapidfuzz>=3.9
+# Versions tested on Python 3.14 (macOS). Newer versions will likely work too.
+ollama==0.6.3          # default backend: free local model, no API key
+anthropic==2.14.0      # optional backend: Claude via API
+streamlit==1.67.0
+pandas==3.1.1
+requests==2.34.2
+openpyxl==3.1.5
+pypdf==7.2.0
+python-docx==1.2.0
+scikit-learn==1.9.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+rapidfuzz==3.14.6
+pytest==9.2.0          # tests only

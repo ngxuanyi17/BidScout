@@ -7,12 +7,11 @@ to ask the contracting officer). This keeps behavior bounded and debuggable.
 from __future__ import annotations
 
 import json
+import re
 
 from rapidfuzz import fuzz
 
 from . import awards, config, llm, retrieval, sam
-import re
-
 from .schemas import (BidMemo, CompanyProfile, MemoDecision, MemoEvidence, RequirementList, TriageDecision,
                       TriageFacts)
 
