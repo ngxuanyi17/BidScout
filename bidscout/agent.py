@@ -182,14 +182,18 @@ def investigate(inv: Investigation, ledger: llm.Ledger) -> str:
 
 MEMO_SYSTEM = """You write the evidence section of a bid/no-bid memo for the owner of a small federal contractor.
 Use ONLY the research notes, notice chunks and awards provided. Cite chunk ids exactly as shown (C1, C2, ...) or award ids exactly as shown (AWARD:<id>)
-for every key fact, reason, risk and competitor statement. Never invent a citation.
+for every key fact, reason, risk and competitor statement. Cite PROFILE for facts about the company itself.
+Never invent a citation; your research notes are not a source.
 Include eligibility and location problems among the reasons and risks.
 Write plainly and briefly for a busy business owner. A notice with no text cannot be cited: say so instead. A missing deadline means unknown, not 'no deadline'."""
 
 
 DECIDE_SYSTEM = """You make the bid/no-bid call for a small federal contractor from a memo's written evidence.
 bid: clear fit, eligible, evidence is solid. no_bid: a blocker or poor fit. needs_human_review: evidence is thin
-or uncited, key information (attachments, deadline, location) is missing, or the call is close."""
+or uncited, key information (attachments, deadline, location) is missing, or the call is close.
+A Sources Sought or Presolicitation notice is not a bid yet: answering it with a capability statement is how a small
+firm gets on the buyer's radar and can steer the work toward a small-business set-aside. If the work fits,
+recommend bid (meaning: respond), not no_bid."""
 
 
 def write_memo(inv: Investigation, notes: str, ledger: llm.Ledger) -> BidMemo:
@@ -208,7 +212,7 @@ def write_memo(inv: Investigation, notes: str, ledger: llm.Ledger) -> BidMemo:
     ev = llm.parse(MemoEvidence, MEMO_SYSTEM, user, model=config.INVESTIGATE_MODEL, ledger=ledger,
                    step="memo", notice_id=nid)
     dec = llm.parse(MemoDecision, DECIDE_SYSTEM,
-                    f"COMPANY: {inv.profile.name}\nMEMO EVIDENCE\n{ev.model_dump_json(indent=1)}",
+                    f"COMPANY: {inv.profile.name}\nNOTICE TYPE: {inv.notice.get('base_type') or inv.notice['notice_type']}\nMEMO EVIDENCE\n{ev.model_dump_json(indent=1)}",
                     model=config.INVESTIGATE_MODEL, ledger=ledger, step="decide", notice_id=nid, max_tokens=200)
     return BidMemo(**ev.model_dump(), **dec.model_dump())
 
@@ -251,6 +255,8 @@ def verify_requirements(reqs: list[dict], chunks: list[dict]) -> list[dict]:
 def normalize_citation(c: str) -> str:
     """Accept harmless format slips ('C#3', '[c3]', 'AWARD: X') but never change which source is cited."""
     c = c.strip().strip("[]()")
+    if re.fullmatch(r"(?i)(company[\s_]*)?profile", c):
+        return "PROFILE"
     m = re.fullmatch(r"(?i)c#?\s*(\d+)", c)
     if m:
         return f"C{m.group(1)}"
@@ -261,7 +267,7 @@ def normalize_citation(c: str) -> str:
 def check_citations(memo: BidMemo, inv: Investigation) -> list[dict]:
     """Every cited id must exist in what the agent actually retrieved. Returns one row per claim."""
     chunk_ids = {c["chunk_id"] for c in inv.chunks}
-    award_ids = {f"AWARD:{k}" for k in inv.awards_seen}
+    award_ids = {f"AWARD:{k}" for k in inv.awards_seen} | {"PROFILE"}  # the profile is always in the memo prompt
     rows = []
     for section in ("key_facts", "reasons", "risks", "competitor_view"):
         for claim in getattr(memo, section):

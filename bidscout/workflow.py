@@ -70,9 +70,15 @@ def rule_filter(notices: pd.DataFrame, profile: CompanyProfile, now: datetime | 
     return out
 
 
-def escalations_for(notice: dict, memo, citation_rows: list[dict], reqs: list[dict]) -> list[str]:
+def escalations_for(notice: dict, memo, citation_rows: list[dict], reqs: list[dict],
+                    inferred_location: str = "") -> list[str]:
     """Rules for handing a decision back to a human. Deliberately conservative."""
     esc = []
+    if not notice.get("pop_state"):
+        # The data has no place of performance, so triage's location came from the model's world knowledge,
+        # which can be confidently wrong (failure log #16).
+        esc.append(f"Place of performance is blank in the data; the model inferred '{inferred_location or 'unknown'}': "
+                   "confirm the location on SAM.gov")
     d = sam.days_to_deadline(notice.get("response_deadline", ""))
     if d is not None and d < config.URGENT_DAYS:
         esc.append(f"Deadline in {d:.0f} days")
@@ -159,7 +165,7 @@ def run(profile_path: str | Path, notice_ids: list[str] | None = None, top_n: in
             memo = agent.write_memo(inv, notes, ledger)
             cites = agent.check_citations(memo, inv)
             reqs = agent.extract_requirements(inv, ledger)
-            esc = escalations_for(n, memo, cites, reqs)
+            esc = escalations_for(n, memo, cites, reqs, t.get("work_location", ""))
             nid = n["notice_id"]
             (run_dir / f"memo_{nid}.md").write_text(outputs.memo_markdown(n, memo, cites, esc), encoding="utf-8")
             outputs.compliance_matrix_xlsx(reqs, run_dir / f"compliance_{nid}.xlsx")

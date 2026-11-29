@@ -13,7 +13,7 @@ These are smoke tests, not the evaluation. Accuracy against hand labels comes fr
 After the fix that summarizes the most recent awards rather than the largest (#17):
 - **Funnel:** 27,886 open notices → 45 pass the rules → 10 screened by the model (6 skipped as out of area) → 3 investigated.
 - **Recommendations:** 1 bid (invasive-plant treatment, Colonial National Historical Park), 2 needs human review.
-- **Citations:** 24 of 26 memo claims cite a retrieved source. The other 2 cite "company profile" or "research notes", which aren't documents.
+- **Citations:** 24 of 26 memo claims cite a retrieved source. The other 2 cite "company profile" or "research notes". The citation check now accepts `PROFILE` as a source, because the profile is in the memo prompt, so the first would pass today. The agent's own research notes are still rejected: they aren't a source.
 - **Price check:** the comparable-award range in the memo was $5,000–$74,000, which is realistic for the job.
 - **Time and cost:** 28.7 minutes of model time; about $0.008 if the same tokens ran on Claude Haiku 5.5.
 

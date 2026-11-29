@@ -119,10 +119,11 @@ def eval_citations(run_dir: str):
             continue
         chunks = {c["chunk_id"]: c["text"] for c in r["chunks"]}
         awards_by_id = {f"AWARD:{a['Award ID']}": a for a in r.get("awards", [])}
+        profile = json.dumps(run["summary"]["profile"])
         for c in r["citations"]:
             row = {"notice_id": r["notice"]["notice_id"], **c}
             if c["status"] == "ok":
-                ev = [chunks.get(i) or json.dumps({k: awards_by_id[i].get(k) for k in
+                ev = [chunks.get(i) or (profile if i == "PROFILE" else None) or json.dumps({k: awards_by_id[i].get(k) for k in
                       ("Recipient Name", "Award Amount", "Awarding Sub Agency", "Start Date", "End Date", "Description")})
                       for i in c["citations"]]
                 v = llm.parse(Verdict, JUDGE_SYSTEM, f"CLAIM: {c['claim']}\n\nEVIDENCE:\n" + "\n---\n".join(ev),
