@@ -30,7 +30,7 @@ Here is what the owner receives. For an invasive-plant treatment job at Colonial
 
 ## 8. Where it fails, and what we did
 
-We logged every failure we saw: seventeen in all. Four matter most to an owner. The model invented citations when a notice had no text; our code check caught all nine and escalated them. The agent researched a contract that had already been awarded; we fixed the filter. Our competitor price statistics were inflated because they used the largest past awards; they now use the most recent ones. And the model can guess the wrong location when the field is blank; we recommend flagging guessed locations for review. The other open issue is that the model undervalues sources-sought notices.
+We logged every failure we saw: seventeen in all. Four matter most to an owner. The model invented citations when a notice had no text; our code check caught all nine and escalated them. The agent researched a contract that had already been awarded; we fixed the filter. Our competitor price statistics were inflated because they used the largest past awards; they now use the most recent ones. And the model can guess the wrong location when the field is blank; every memo with a blank location now flags the model’s guess for the owner to confirm. We also changed the prompt so the model no longer undervalues sources-sought notices; that fix still needs a re-test.
 
 ## 9. What it’s worth to you
 
@@ -38,4 +38,4 @@ For a regional firm like Custom Lawn Service, we estimate about ten hours a week
 
 ## 10. Run a six-week shadow pilot with one small facilities contractor
 
-We recommend a six-week shadow pilot with one small facilities contractor. BidScout runs alongside the current process; the owner records every decision and the hours spent, and we log every miss. At week six we decide on three measures: at least eight hours back per week, zero missed mandatory requirements, and agreement with eight in ten recommendations. Before scaling, we would add attachment reading, flag guessed locations, and coach the model on sources-sought notices.
+We recommend a six-week shadow pilot with one small facilities contractor. BidScout runs alongside the current process; the owner records every decision and the hours spent, and we log every miss. At week six we decide on three measures: at least eight hours back per week, zero missed mandatory requirements, and agreement with eight in ten recommendations. Before scaling, we would add attachment reading, check guessed locations against a list of place names, and re-test the sources-sought fix.

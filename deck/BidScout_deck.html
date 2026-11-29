@@ -251,10 +251,10 @@ tr.total { background: var(--orange-tint); }
 <tr><td>Cited passages that don’t exist (the notice had no text)</td><td>Small models invent citations</td><td>Code checks every citation: 9 of 9 caught and sent to you</td></tr>
 <tr><td>Researched a contract already awarded</td><td>Filter read the first version, not the latest</td><td>Filter on the latest version: 1,436 closed notices removed</td></tr>
 <tr><td>Overstated typical contract size</td><td>Price stats used the 50 largest past awards</td><td>Use the 100 most recent comparable awards</td></tr>
-<tr><td>Guessed the wrong state for a job site</td><td>Location field blank; model guessed</td><td>Open: flag guessed locations for review</td></tr>
+<tr><td>Guessed the wrong state for a job site</td><td>Location field blank; model guessed</td><td>Every memo with a blank location now flags the model’s guess for review</td></tr>
 </table>
-<div class="foot"><p class="src">17 failures logged in testing: 13 fixed or contained, 2 partly, 2 open · full log in the repository</p><div class="pn"></div></div>
-<aside>We logged every failure we saw: seventeen in all. Four matter most to an owner. The model invented citations when a notice had no text; our code check caught all nine and escalated them. The agent researched a contract that had already been awarded; we fixed the filter. Our competitor price statistics were inflated because they used the largest past awards; they now use the most recent ones. And the model can guess the wrong location when the field is blank; we recommend flagging guessed locations for review. The other open issue is that the model undervalues sources-sought notices.</aside>
+<div class="foot"><p class="src">17 failures logged in testing: 14 fixed or contained, 2 partly, 1 fixed but not yet re-tested · full log in the repository</p><div class="pn"></div></div>
+<aside>We logged every failure we saw: seventeen in all. Four matter most to an owner. The model invented citations when a notice had no text; our code check caught all nine and escalated them. The agent researched a contract that had already been awarded; we fixed the filter. Our competitor price statistics were inflated because they used the largest past awards; they now use the most recent ones. And the model can guess the wrong location when the field is blank; every memo with a blank location now flags the model’s guess for the owner to confirm. We also changed the prompt so the model no longer undervalues sources-sought notices; that fix still needs a re-test.</aside>
 </section>
 <section id="impact" class="alt">
 <p class="eyebrow">BUSINESS IMPACT · ESTIMATE</p>
@@ -264,7 +264,7 @@ tr.total { background: var(--orange-tint); }
 <div class="card"><p class="tag">MORE BIDS</p><p class="num acc">+2</p><p class="desc">opportunities a week taken to a full bid decision with the time saved, at about 4.5 hours each by hand today.</p></div>
 <div class="card"><p class="tag">COST</p><p class="num">$0</p><p class="desc">on your own laptop. About $0.01 per weekly run if you switch to a hosted model for sharper judgment.</p></div>
 </div>
-<p class="statement">These are estimates. The pilot measures the real hours saved and the accuracy against hand-labeled notices.</p>
+<p class="statement">These are estimates. The pilot measures the real hours saved and how often the owner agrees with the recommendation.</p>
 <div class="foot"><p class="src">Hours from the estimate on slide 3 · notice volumes measured for three real facilities firms, Nov 2026</p><div class="pn"></div></div>
 <aside>For a regional firm like Custom Lawn Service, we estimate about ten hours a week back. Firms that bid nationwide see two to four times more eligible notices, so the savings are larger, fifteen to twenty-five hours, although in reality those firms simply cannot screen everything today. The time saved is enough to take about two more opportunities a week to a full bid decision, which matters in a market where the median award is small and firms win by bidding often. And it costs nothing to run.</aside>
 </section>
@@ -276,7 +276,7 @@ tr.total { background: var(--orange-tint); }
 <p class="item"><b>Weeks 1–2.</b> Set up your company profile; BidScout runs next to your current process.</p>
 <p class="item"><b>Weeks 3–6.</b> You review every memo and record bid or no-bid; we log every miss and your hours.</p>
 <p class="item"><b>Week 6.</b> Go or no-go on the three measures at right.</p>
-<p class="item"><b>Before scaling.</b> Read attachments, flag guessed locations, coach the model on sources-sought notices.</p>
+<p class="item"><b>Before scaling.</b> Read attachments, check guessed locations against a list of place names, and re-test the sources-sought fix.</p>
 </div>
 <div class="measures">
 <p class="eyebrow">SUCCESS LOOKS LIKE</p>
@@ -286,6 +286,6 @@ tr.total { background: var(--orange-tint); }
 </div>
 </div>
 <div class="foot"><p class="src">You sign off on every bid · outputs arrive in email, Excel and your calendar · data stays on your machine</p><div class="pn"></div></div>
-<aside>We recommend a six-week shadow pilot with one small facilities contractor. BidScout runs alongside the current process; the owner records every decision and the hours spent, and we log every miss. At week six we decide on three measures: at least eight hours back per week, zero missed mandatory requirements, and agreement with eight in ten recommendations. Before scaling, we would add attachment reading, flag guessed locations, and coach the model on sources-sought notices.</aside>
+<aside>We recommend a six-week shadow pilot with one small facilities contractor. BidScout runs alongside the current process; the owner records every decision and the hours spent, and we log every miss. At week six we decide on three measures: at least eight hours back per week, zero missed mandatory requirements, and agreement with eight in ten recommendations. Before scaling, we would add attachment reading, check guessed locations against a list of place names, and re-test the sources-sought fix.</aside>
 </section>
 </body></html>
