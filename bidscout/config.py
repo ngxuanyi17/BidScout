@@ -54,6 +54,7 @@ REFERENCE_MODEL = "claude-haiku-5-5"
 # Defaults are smaller for a local model on a laptop CPU (each call takes seconds to minutes).
 _LOCAL = BACKEND == "ollama"
 MIN_DAYS_TO_DEADLINE = 5        # skip notices due sooner than this (too little time to bid)
+MAX_AGE_NO_DEADLINE_DAYS = 365  # no deadline and posted longer ago than this: stale (failure log #18)
 TRIAGE_SHORTLIST = int(os.getenv("BIDSCOUT_TRIAGE_SHORTLIST", 10 if _LOCAL else 25))  # notices sent to model triage
 INVESTIGATE_TOP_N = int(os.getenv("BIDSCOUT_TOP_N", 3 if _LOCAL else 5))  # notices investigated in depth
 AGENT_MAX_TOOL_CALLS = 8 if _LOCAL else 12   # hard budget per investigation, keeps behavior bounded

@@ -55,6 +55,10 @@ def rule_filter(notices: pd.DataFrame, profile: CompanyProfile, now: datetime | 
         d = sam.days_to_deadline(n.get("response_deadline", ""), now)
         if d is not None and d < config.MIN_DAYS_TO_DEADLINE:
             why.append("deadline_too_close")
+        if d is None:  # e.g. a 2018 presolicitation still flagged active in SAM.gov's file
+            posted = sam.parse_deadline(str(n.get("posted_date") or ""))
+            if posted and (now - posted).days > config.MAX_AGE_NO_DEADLINE_DAYS:
+                why.append("stale_no_deadline")
         country = (n.get("pop_country") or "").upper()
         if country and country not in ("USA", "US", "UNITED STATES"):
             why.append("outside_us")

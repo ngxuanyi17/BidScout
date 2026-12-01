@@ -42,10 +42,12 @@ def test_rule_filter_reasons():
             {**base, "pop_state": "TX"},
             {**base, "pop_country": "KOR"},
             {**base, "title": "Snow removal"},
-            {**base, "notice_type": "Award Notice"}]
+            {**base, "notice_type": "Award Notice"},
+            {**base, "response_deadline": "", "posted_date": "2018-12-19 15:45:08"},  # no deadline, years old
+            {**base, "response_deadline": "", "posted_date": "2026-11-20 09:00:00"}]  # no deadline, recent: passes
     got = workflow.rule_filter(pd.DataFrame(rows), profile, now=now)["filter_reason"].tolist()
     assert got == ["", "naics_mismatch", "", "set_aside_WOSB", "", "deadline_too_close", "outside_states",
-                   "outside_us", "excluded_keyword", "not_open"]
+                   "outside_us", "excluded_keyword", "not_open", "stale_no_deadline", ""]
 
 
 def test_normalize_citation_fixes_format_not_source():
