@@ -1,0 +1,2 @@
+notice_id,title,similarity,work_location,location_in_company_area,set_aside_eligible,work_matches_capabilities,sole_source_to_other_firm,reasons,fit_score,disqualifiers,decision
+8739896b380c459aad094fb1cf090a45,RSFMS Sources Sought Notice RFI,0.054874162013861985,"Charlottesville, VA",yes,not_applicable,yes,False,"[""Work location in Charlottesville, VA is within company's listed states (VA)"", 'Company has past performance in GSA and NPS sites in DC, MD, VA', 'Company capabilities include grounds maintenance and turf repair']",5,[],investigate

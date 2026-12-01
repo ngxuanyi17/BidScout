@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BidScout//EN
+BEGIN:VEVENT
+UID:36fc60de3521484fbd7d4e5577650668-DUE@bidscout
+DTSTAMP:20261201T045754Z
+DTSTART:20261211T160000Z
+SUMMARY:[DUE] Custodial Services for NE036 (MS: 003, 023, and 024)
+URL:https://sam.gov/workspace/contract/opp/36fc60de3521484fbd7d4e5577650668/view
+END:VEVENT
+BEGIN:VEVENT
+UID:36fc60de3521484fbd7d4e5577650668-3daystodeadline@bidscout
+DTSTAMP:20261201T045754Z
+DTSTART:20261208T160000Z
+SUMMARY:[3 days to deadline] Custodial Services for NE036 (MS: 003, 023, and 024)
+URL:https://sam.gov/workspace/contract/opp/36fc60de3521484fbd7d4e5577650668/view
+END:VEVENT
+BEGIN:VEVENT
+UID:09dad6132ada4dbaad883928bf1d9b62-DUE@bidscout
+DTSTAMP:20261201T045754Z
+DTSTART:20261228T160000Z
+SUMMARY:[DUE] Custodial Services for IA058 (MS: 30, 47)
+URL:https://sam.gov/workspace/contract/opp/09dad6132ada4dbaad883928bf1d9b62/view
+END:VEVENT
+BEGIN:VEVENT
+UID:09dad6132ada4dbaad883928bf1d9b62-3daystodeadline@bidscout
+DTSTAMP:20261201T045754Z
+DTSTART:20261225T160000Z
+SUMMARY:[3 days to deadline] Custodial Services for IA058 (MS: 30, 47)
+URL:https://sam.gov/workspace/contract/opp/09dad6132ada4dbaad883928bf1d9b62/view
+END:VEVENT
+END:VCALENDAR

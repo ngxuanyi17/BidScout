@@ -1,0 +1,992 @@
+{
+ "summary": {
+  "profile": {
+   "name": "Custom Lawn Service, Inc. (Bowie, MD)",
+   "naics_codes": [
+    "561730",
+    "561210"
+   ],
+   "certifications": [
+    "SBA"
+   ],
+   "states": [
+    "DC",
+    "MD",
+    "VA"
+   ],
+   "capabilities": "Small business. Landscaping, turf maintenance and turf repair, grounds maintenance, seasonal planting and planters, landscape improvements and related facilities support for National Park Service sites and General Services Administration buildings in Washington DC, Maryland and Virginia.",
+   "past_performance": [
+    "National Mall turf maintenance, National Park Service National Capital Region ($4.5M)",
+    "Landscaping services at multiple DC, MD and VA locations, GSA Public Buildings Service ($3.2M)",
+    "Turf repair, National Mall and Memorial Parks, National Park Service (2026)",
+    "Landscape improvements to deter pests, GSA Public Buildings Service (2026)"
+   ],
+   "max_contract_value": 6000000.0,
+   "keywords_exclude": []
+  },
+  "profile_file": "profiles/custom_lawn_service.json",
+  "started": "20261201-045020",
+  "n_notices": 28596,
+  "mode": "fixed_notices",
+  "digest": "BidScout weekly digest for Custom Lawn Service, Inc. (Bowie, MD)\n\n- [NEEDS HUMAN REVIEW] RSFMS Sources Sought Notice RFI (due 2026-12-05)\n    ! Deadline in 5 days\n    ! Agent is unsure (needs_human_review, confidence medium)\n    ! 4 memo statements failed the citation check\n\nModel cost for this run: $0.000 (a local model costs $0)\nOpen the BidScout app to review memos and approve decisions.",
+  "n_shortlisted": 1,
+  "n_investigated": 1,
+  "cost_usd": 0.0,
+  "model_seconds": 166.0,
+  "backend": "ollama",
+  "model": "qwen3:4b-instruct",
+  "api_equiv_usd": 0.0019,
+  "finished": "20261201-045310"
+ },
+ "triage": [
+  {
+   "notice_id": "8739896b380c459aad094fb1cf090a45",
+   "title": "RSFMS Sources Sought Notice RFI",
+   "similarity": 0.054874162013861985,
+   "work_location": "Charlottesville, VA",
+   "location_in_company_area": "yes",
+   "set_aside_eligible": "not_applicable",
+   "work_matches_capabilities": "yes",
+   "sole_source_to_other_firm": false,
+   "reasons": [
+    "Work location in Charlottesville, VA is within company's listed states (VA)",
+    "Company has past performance in GSA and NPS sites in DC, MD, VA",
+    "Company capabilities include grounds maintenance and turf repair"
+   ],
+   "fit_score": 5,
+   "disqualifiers": [],
+   "decision": "investigate"
+  }
+ ],
+ "results": [
+  {
+   "notice": {
+    "notice_id": "8739896b380c459aad094fb1cf090a45",
+    "title": "RSFMS Sources Sought Notice RFI",
+    "solicitation_number": "W50NH925RNUGC",
+    "department": "DEPT OF DEFENSE",
+    "cgac": "021",
+    "sub_tier": "DEPT OF THE ARMY",
+    "office": "W6QK ACC- DTA",
+    "posted_date": "2026-11-05 14:23:54",
+    "notice_type": "Sources Sought",
+    "base_type": "Sources Sought",
+    "set_aside_code": "",
+    "set_aside": "",
+    "response_deadline": "2026-12-05T17:00:00-05:00",
+    "naics": "561210",
+    "psc": "",
+    "pop_city": "Charlottesville",
+    "pop_state": "VA",
+    "pop_country": "USA",
+    "active": "Yes",
+    "link": "https://sam.gov/workspace/contract/opp/8739896b380c459aad094fb1cf090a45/view",
+    "description": "The National Ground Intelligence Center (NGIC) seeks information from qualified sources capable of satisfying the government\ufffds Rivanna Station Facilities Maintenance Services (RSFMS) maintenance support requirements. This sources sought notice is a means of conducting market research to identify interested parties with the capability to support the government\ufffds requirements. Please see the attached documents.",
+    "n_versions": 1
+   },
+   "triage": {
+    "notice_id": "8739896b380c459aad094fb1cf090a45",
+    "title": "RSFMS Sources Sought Notice RFI",
+    "similarity": 0.054874162013861985,
+    "work_location": "Charlottesville, VA",
+    "location_in_company_area": "yes",
+    "set_aside_eligible": "not_applicable",
+    "work_matches_capabilities": "yes",
+    "sole_source_to_other_firm": false,
+    "reasons": [
+     "Work location in Charlottesville, VA is within company's listed states (VA)",
+     "Company has past performance in GSA and NPS sites in DC, MD, VA",
+     "Company capabilities include grounds maintenance and turf repair"
+    ],
+    "fit_score": 5,
+    "disqualifiers": [],
+    "decision": "investigate"
+   },
+   "notes": "- Scope: RSFMS maintenance support at Rivanna Station, Virginia; focused on facilities upkeep (C1).  \n- Eligibility: Open to qualified sources; Custom Lawn Service, Inc. is eligible per NAICS 561210 and SBA certification (C1, company profile).  \n- Deadlines: Response due December 5, 2026 (C1).  \n- Evaluation factors: Not specified in notice; likely includes capability, experience, and cost (inferred from past awards).  \n- Competitive landscape: PRIDE INDUSTRIES is top recipient with 4 awards totaling $30.6M; others include CMI MANAGEMENT, SOUTHDAC, and SKOOKUM (C2).  \n- Price range: Median award $523K; top award $6.2M; suggests range of $89K\u2013$1.7M (C2).  \n- Risks: No attachments available; notice lacks detail on technical requirements or evaluation criteria (C1).  \n- Open questions: No specific technical specs or performance metrics provided; unclear if RSFMS is a recurring or one-time need; no mention of past performance for RSFMS or similar facilities (C1, C2).",
+   "memo": {
+    "recommendation": "needs_human_review",
+    "confidence": "medium",
+    "fit_score": 3,
+    "summary": "The government seeks facilities maintenance support at Rivanna Station, Virginia; Custom Lawn Service, Inc. is eligible and has relevant experience, but key details are missing.",
+    "key_facts": [
+     {
+      "text": "Scope: Facilities maintenance support at Rivanna Station, Virginia",
+      "citations": [
+       "NOTICE"
+      ]
+     },
+     {
+      "text": "NAICS: 561210",
+      "citations": [
+       "NOTICE"
+      ]
+     },
+     {
+      "text": "Place of performance: Charlottesville, VA",
+      "citations": [
+       "NOTICE"
+      ]
+     },
+     {
+      "text": "Response deadline: 2026-12-05",
+      "citations": [
+       "NOTICE"
+      ]
+     }
+    ],
+    "reasons": [
+     {
+      "text": "Eligible under NAICS 561210 and SBA certification; has relevant experience with GSA and NPS facilities in DC, MD, VA",
+      "citations": [
+       "PROFILE",
+       "NOTICE"
+      ]
+     },
+     {
+      "text": "Past performance includes turf maintenance and landscape improvements at federal buildings, aligning with RSFMS needs",
+      "citations": [
+       "C2"
+      ]
+     },
+     {
+      "text": "Notice is open to qualified sources with no set-aside",
+      "citations": [
+       "NOTICE"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "text": "No attachments available; full scope and technical requirements not visible",
+      "citations": [
+       "C1"
+      ]
+     },
+     {
+      "text": "Notice lacks evaluation criteria or performance metrics",
+      "citations": [
+       "C1"
+      ]
+     },
+     {
+      "text": "No past performance for RSFMS or similar facilities",
+      "citations": [
+       "C1"
+      ]
+     }
+    ],
+    "competitor_view": [
+     {
+      "text": "PRIDE INDUSTRIES is top recipient with 4 awards totaling $30.6M; others include CMI MANAGEMENT, SOUTHDAC, and SKOOKUM",
+      "citations": [
+       "C2"
+      ]
+     },
+     {
+      "text": "Median award $523K; top award $6.2M; suggests price range of $89K\u2013$1.7M",
+      "citations": [
+       "C2"
+      ]
+     },
+     {
+      "text": "Frontline Enterprises has multiple awards with U.S. Coast Guard for mobile facilities maintenance",
+      "citations": [
+       "C2"
+      ]
+     }
+    ],
+    "questions_for_contracting_officer": [
+     "What are the specific technical requirements for facilities maintenance at Rivanna Station?",
+     "What evaluation criteria will be used to assess proposals?",
+     "Is this a recurring or one-time requirement?"
+    ],
+    "missing_information": [
+     "Attachments not reviewed",
+     "No technical specifications or performance metrics provided",
+     "No past performance data for RSFMS or similar facilities"
+    ]
+   },
+   "citations": [
+    {
+     "section": "key_facts",
+     "claim": "Scope: Facilities maintenance support at Rivanna Station, Virginia",
+     "citations": [
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "NAICS: 561210",
+     "citations": [
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "Place of performance: Charlottesville, VA",
+     "citations": [
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "Response deadline: 2026-12-05",
+     "citations": [
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Eligible under NAICS 561210 and SBA certification; has relevant experience with GSA and NPS facilities in DC, MD, VA",
+     "citations": [
+      "PROFILE",
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Past performance includes turf maintenance and landscape improvements at federal buildings, aligning with RSFMS needs",
+     "citations": [
+      "C2"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "C2"
+     ]
+    },
+    {
+     "section": "reasons",
+     "claim": "Notice is open to qualified sources with no set-aside",
+     "citations": [
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No attachments available; full scope and technical requirements not visible",
+     "citations": [
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "Notice lacks evaluation criteria or performance metrics",
+     "citations": [
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No past performance for RSFMS or similar facilities",
+     "citations": [
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "PRIDE INDUSTRIES is top recipient with 4 awards totaling $30.6M; others include CMI MANAGEMENT, SOUTHDAC, and SKOOKUM",
+     "citations": [
+      "C2"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "C2"
+     ]
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Median award $523K; top award $6.2M; suggests price range of $89K\u2013$1.7M",
+     "citations": [
+      "C2"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "C2"
+     ]
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Frontline Enterprises has multiple awards with U.S. Coast Guard for mobile facilities maintenance",
+     "citations": [
+      "C2"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "C2"
+     ]
+    }
+   ],
+   "requirements": [],
+   "escalations": [
+    "Deadline in 5 days",
+    "Agent is unsure (needs_human_review, confidence medium)",
+    "4 memo statements failed the citation check"
+   ],
+   "tool_trace": [
+    {
+     "tool": "read_notice",
+     "input": {
+      "start": 1,
+      "count": 8
+     },
+     "error": false,
+     "chars": 1052
+    },
+    {
+     "tool": "search_notice",
+     "input": {
+      "query": "RSFMS maintenance support requirements"
+     },
+     "error": false,
+     "chars": 509
+    },
+    {
+     "tool": "award_history",
+     "input": {
+      "naics": "561210",
+      "same_agency": true,
+      "keywords": [
+       "facilities maintenance",
+       "RSFMS"
+      ]
+     },
+     "error": false,
+     "chars": 3625
+    },
+    {
+     "tool": "company_profile",
+     "input": {},
+     "error": false,
+     "chars": 853
+    }
+   ],
+   "chunks": [
+    {
+     "chunk_id": "C1",
+     "source": "SAM.gov notice description",
+     "text": "The National Ground Intelligence Center (NGIC) seeks information from qualified sources capable of satisfying the government\ufffds Rivanna Station Facilities Maintenance Services (RSFMS) maintenance support requirements. This sources sought notice is a means of conducting market research to identify interested parties with the capability to support the government\ufffds requirements. Please see the attached documents."
+    }
+   ],
+   "awards": [
+    {
+     "internal_id": 362383410,
+     "Award ID": "47PJ0026F0019",
+     "Recipient Name": "NORTHERN MANAGEMENT SERVICES, INC.",
+     "Award Amount": 1745916.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-01",
+     "End Date": "2027-10-31",
+     "Description": "OMPLETE FACILITIES MAINTENANCE OUTER PORTS LAND PORTS OF ENTRY - OPTION YR 5",
+     "generated_internal_id": "CONT_AWD_47PJ0026F0019_4740_47PL0221A0006_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ0026F0019_4740_47PL0221A0006_4740"
+    },
+    {
+     "internal_id": 361036702,
+     "Award ID": "47PG5426F0005",
+     "Recipient Name": "PEGASUS SUPPORT SERVICES LLC",
+     "Award Amount": 4771899.84,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-10-01",
+     "End Date": "2027-09-30",
+     "Description": "COMPLETE FACILITIES MAINTENANCE & MANAGEMENT SERVICES AT THE ROBERT DENNEY FEDERAL BUILDING COURTHOUSE 100 CENTENNIAL MALL NORTH LINCOLN, ROMAN HRUSKA COURTHOUSE 111 S 18TH PLAZA OMAHA, EDWARD ZORINSKY FEDERAL BUILDING 1616 CAPITOL AVE OMAHA NEBRASKA",
+     "generated_internal_id": "CONT_AWD_47PG5426F0005_4740_47PG5426A0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PG5426F0005_4740_47PG5426A0002_4740"
+    },
+    {
+     "internal_id": 363129372,
+     "Award ID": "36C10F26F50002",
+     "Recipient Name": "US&S INC",
+     "Award Amount": 485224.32,
+     "Awarding Agency": "Department of Veterans Affairs",
+     "Awarding Sub Agency": "Department of Veterans Affairs",
+     "Start Date": "2026-09-30",
+     "End Date": "2027-09-29",
+     "Description": "VAHO FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_36C10F26F50002_3600_47QSHA23D000V_4732",
+     "awarding_agency_id": 561,
+     "agency_slug": "department-of-veterans-affairs",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C10F26F50002_3600_47QSHA23D000V_4732"
+    },
+    {
+     "internal_id": 363019731,
+     "Award ID": "70Z08426FATCM0055",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 269649.8,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-28",
+     "End Date": "2026-11-28",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0055_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0055_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 361595359,
+     "Award ID": "70Z08426FDL950064",
+     "Recipient Name": "SKOOKUM EDUCATIONAL PROGRAMS",
+     "Award Amount": 6197374.16,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-28",
+     "End Date": "2027-09-27",
+     "Description": "FACILITIES MAINTENANCE SERVICES AND SUPPORT AT TRAINING CENTER (TRACEN) YORKTOWN, VIRGINIA FOR: OPTION PERIOD #2 (09/28/2026 - 09/27/2027)",
+     "generated_internal_id": "CONT_AWD_70Z08426FDL950064_7008_70Z08424DDL930003_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FDL950064_7008_70Z08424DDL930003_7008"
+    },
+    {
+     "internal_id": 362762840,
+     "Award ID": "70Z08426FATCM0054",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 62950.6,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-23",
+     "End Date": "2026-11-23",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0054_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0054_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 362762839,
+     "Award ID": "70Z08426FATCM0053",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 21930.0,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-23",
+     "End Date": "2026-11-23",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0053_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0053_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 362762838,
+     "Award ID": "70Z08426FATCM0052",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 156658.2,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-23",
+     "End Date": "2026-11-23",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0052_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0052_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 362663860,
+     "Award ID": "70Z08426FATCM0051",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 43105.15,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-23",
+     "End Date": "2026-11-23",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0051_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0051_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 362663859,
+     "Award ID": "70Z08426FATCM0050",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 274670.4,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-23",
+     "End Date": "2026-11-23",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0050_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0050_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 362663858,
+     "Award ID": "70Z08426FATCM0049",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 122312.13,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-22",
+     "End Date": "2027-09-21",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0049_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0049_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 362578689,
+     "Award ID": "140R3026F0110",
+     "Recipient Name": "ME CAPSULE, LLC",
+     "Award Amount": 2500.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "Bureau of Reclamation",
+     "Start Date": "2026-09-21",
+     "End Date": "2031-09-24",
+     "Description": "EO 14398 - LCB FACILITIES MAINTENANCE AND REPAIR IDIQ - MIN GUARANTEE",
+     "generated_internal_id": "CONT_AWD_140R3026F0110_1425_140R3026D0005_1425",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140R3026F0110_1425_140R3026D0005_1425"
+    },
+    {
+     "internal_id": 362137384,
+     "Award ID": "19GE5026F0436",
+     "Recipient Name": "PB14SRL",
+     "Award Amount": 27681.66,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2026-09-01",
+     "End Date": "2026-12-31",
+     "Description": "FACILITY MAINTENANCE SERVICES FOR U.S. CONSULATE GENERAL MILAN",
+     "generated_internal_id": "CONT_AWD_19GE5026F0436_1900_19GE5025D0090_1900",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_19GE5026F0436_1900_19GE5025D0090_1900"
+    },
+    {
+     "internal_id": 360966742,
+     "Award ID": "70Z08426FATCM0036",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 876307.51,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-01",
+     "End Date": "2027-02-28",
+     "Description": "BOSS ATC MOBILE FACILITY MAINTENANCE.",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0036_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0036_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 361775041,
+     "Award ID": "70B01C26P00000197",
+     "Recipient Name": "THE UTHE GROUP, LLC",
+     "Award Amount": 743893.97,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Customs and Border Protection",
+     "Start Date": "2026-08-25",
+     "End Date": "2026-12-31",
+     "Description": "AN UP TO 9 MONTH NM-WTX AREA FACILITIES MAINTENANCE INTERIM PURCHASE ORDER BRIDGE FOR MINOR AND INTERMEDIATE REPAIRS WHILE A PREVENTATIVE MAINTENANCE BPA CONTRACT IS AWARDED TO A NEW VENDOR THROUGH THE NEW VENDOR'S 3-MONTHS POST AWARD START-UP PERIOD",
+     "generated_internal_id": "CONT_AWD_70B01C26P00000197_7014_-NONE-_-NONE-",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26P00000197_7014_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363279033,
+     "Award ID": "W911S026PA026",
+     "Recipient Name": "GLOBAL SECURITY SERVICES LLC",
+     "Award Amount": 117000.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2027-07-31",
+     "Description": "THIS CONTRACT IS TO PROVIDE SUPPORT FOR CLASSROOM MODERNIZATION EFFORTS, BASIC FACILITY MAINTENANCE AND INSPECTIONS FOR THE MILITARY SEALIFT COMMAND (MSC) FACILITIES AND TRAINING AREAS LOCATED ON JOINT BASE LANGLEY-EUSTIS (JBLE),VIRGINIA.",
+     "generated_internal_id": "CONT_AWD_W911S026PA026_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W911S026PA026_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 362507423,
+     "Award ID": "SP800026C0008",
+     "Recipient Name": "MNS PRO COMPANIES, INC.",
+     "Award Amount": 828738.52,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Defense Logistics Agency",
+     "Start Date": "2026-08-01",
+     "End Date": "2027-07-31",
+     "Description": "FACILITY MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_SP800026C0008_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_SP800026C0008_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 360966743,
+     "Award ID": "70Z08426FATCM0037",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 6488.43,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-30",
+     "End Date": "2027-01-30",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE.",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0037_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0037_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 360873958,
+     "Award ID": "70Z08426FATCM0035",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 187409.8,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-27",
+     "End Date": "2027-01-27",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0035_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0035_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 360825880,
+     "Award ID": "70Z08426FATCM0034",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 33093.4,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-23",
+     "End Date": "2027-01-23",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0034_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0034_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 361904352,
+     "Award ID": "140D0426C0136",
+     "Recipient Name": "CMI MANAGEMENT, LLC",
+     "Award Amount": 746247.4,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "Departmental Offices",
+     "Start Date": "2026-07-21",
+     "End Date": "2027-07-30",
+     "Description": "CMI MGMT GULFPORT FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_140D0426C0136_1406_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426C0136_1406_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 360631098,
+     "Award ID": "70Z08426FATCM0032",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 20299.47,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-20",
+     "End Date": "2027-01-20",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0032_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0032_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 360430463,
+     "Award ID": "70Z08426FATCM0031",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 12481.98,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-16",
+     "End Date": "2027-01-16",
+     "Description": "BOSS ATC MOBILE FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0031_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0031_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 361658743,
+     "Award ID": "70Z08426FATCM0030",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 10449.6,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-13",
+     "End Date": "2027-01-13",
+     "Description": "ATC BOSS FACILITIES MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0030_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0030_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 360107645,
+     "Award ID": "70Z08426FATCM0029",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 16252.16,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-08",
+     "End Date": "2027-01-08",
+     "Description": "BOSS ATC MOBILE FACILITY MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0029_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0029_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 362664959,
+     "Award ID": "FA857926P0029",
+     "Recipient Name": "CHENEGA SYSTEMS, LLC",
+     "Award Amount": 403740.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2026-07-06",
+     "End Date": "2027-07-05",
+     "Description": "THIS REQUIREMENT IS TO PROVIDE ALL SUPERVISION, MANAGEMENT, LABOR, TOOLS, EQUIPMENT, PARTS, MATERIALS, AND TRANSPORTATION TO PERFORM FACILITY MAINTENANCE SERVICES AT THE SYNERGY FACILITY LOCATED AT 100 PARK PLACE DRIVE, WARNER ROBINS, GEORGIA.",
+     "generated_internal_id": "CONT_AWD_FA857926P0029_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA857926P0029_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 359811673,
+     "Award ID": "47PF5226F0010",
+     "Recipient Name": "ACTION FACILITIES MANAGEMENT INC",
+     "Award Amount": 4579851.96,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-07-01",
+     "End Date": "2027-06-30",
+     "Description": "BPA CALL 47PF5226F0010, COMPLETE FACILITIES MAINTENANCE SERVICES AT THE TED WEISS FEDERAL BUILDING (NY0350ZZ), 290 BROADWAY, NEW YORK, NY 10007, OPTION YEAR #5",
+     "generated_internal_id": "CONT_AWD_47PF5226F0010_4740_47PC0621A0001_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PF5226F0010_4740_47PC0621A0001_4740"
+    },
+    {
+     "internal_id": 359811672,
+     "Award ID": "47PF5226F0009",
+     "Recipient Name": "SOUTH DADE AIR CONDITIONING & REFRIGERATION INC",
+     "Award Amount": 4749900.12,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-07-01",
+     "End Date": "2027-06-30",
+     "Description": "COMPLETE FACILITIES MAINTENANCE AT THE ALEXANDER HAMILTON U.S. CUSTOM HOUSE (NY0131ZZ), ONE BOWLING GREEN, NEW YORK, NY 10004. OPTION YEAR #5 TASK ORDER",
+     "generated_internal_id": "CONT_AWD_47PF5226F0009_4740_47PC0621A0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PF5226F0009_4740_47PC0621A0002_4740"
+    },
+    {
+     "internal_id": 362582476,
+     "Award ID": "HQC01026FE053",
+     "Recipient Name": "PROTEC FACILITY SOLUTIONS GMBH",
+     "Award Amount": 349976.08,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Defense Commissary Agency",
+     "Start Date": "2026-06-22",
+     "End Date": "2027-06-21",
+     "Description": "CMPP INTERIM DSOB 2 - FACILITY MAINTENANCE AND REPAIR SERVICES - CALL #1 REFERENCE ATTACHMENT 5, CMPP FACILITY INVENTORY AND ATTACHMENT 6, TECHNICAL SPECIFICATIONCALL #1 PERIOD OF PERFORMANCE: 23 JUNE 2026 TO 31 MAY 2027.",
+     "generated_internal_id": "CONT_AWD_HQC01026FE053_9700_HQC01026AE009_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_HQC01026FE053_9700_HQC01026AE009_9700"
+    },
+    {
+     "internal_id": 361612487,
+     "Award ID": "W9127S26FA090",
+     "Recipient Name": "DYNAMIC-HHS JV, LLC",
+     "Award Amount": 1707557.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-06-15",
+     "End Date": "2027-06-23",
+     "Description": "DHA MEDICAL TREATMENT FACILITIES MAINTENANCE FOR EDWARDS/VANDENBERG/LOS ANGELES GTO",
+     "generated_internal_id": "CONT_AWD_W9127S26FA090_9700_W9127S24D6011_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W9127S26FA090_9700_W9127S24D6011_9700"
+    },
+    {
+     "internal_id": 361612486,
+     "Award ID": "W9127S26FA084",
+     "Recipient Name": "PEGASUS SUPPORT SERVICES LLC",
+     "Award Amount": 2386160.21,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-06-15",
+     "End Date": "2027-06-14",
+     "Description": "FACILITIES MAINTENANCE AT MEDICAL TREATMENT FACILITIES FOR FY26-FY31 TINKER/VANCE/ MCCONNELL GTO",
+     "generated_internal_id": "CONT_AWD_W9127S26FA084_9700_W9127S25D6009_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W9127S26FA084_9700_W9127S25D6009_9700"
+    },
+    {
+     "internal_id": 359149028,
+     "Award ID": "140D0426P0133",
+     "Recipient Name": "TEYA SUPPORT SERVICES LLC",
+     "Award Amount": 1461078.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "Departmental Offices",
+     "Start Date": "2026-06-11",
+     "End Date": "2027-06-14",
+     "Description": "EO 14398 - NAWC FACILITY MAINTENANCE 2026",
+     "generated_internal_id": "CONT_AWD_140D0426P0133_1406_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426P0133_1406_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 361777042,
+     "Award ID": "N6247826F0114",
+     "Recipient Name": "GMB INC",
+     "Award Amount": 234090.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-05-28",
+     "End Date": "2027-02-01",
+     "Description": "CONTRACT NO. N62478-21-D-2401, FACILITIES MAINTENANCE AND REPAIR SERVICES AT VARIOUS LOCATIONS, OAHU, HI  TASK ORDER NO. N6247826F0114 EXTEND 8 MONTHS RECURRING SERVICE (PACOM)",
+     "generated_internal_id": "CONT_AWD_N6247826F0114_9700_N6247821D2401_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N6247826F0114_9700_N6247821D2401_9700"
+    },
+    {
+     "internal_id": 361329761,
+     "Award ID": "N6247826F0103",
+     "Recipient Name": "GMB INC",
+     "Award Amount": 997681.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-05-26",
+     "End Date": "2027-02-01",
+     "Description": "CONTRACT NO. N62478-21-D-2401, FACILITIES MAINTENANCE AND REPAIR SERVICES AT VARIOUS LOCATIONS, OAHU, HI",
+     "generated_internal_id": "CONT_AWD_N6247826F0103_9700_N6247821D2401_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N6247826F0103_9700_N6247821D2401_9700"
+    },
+    {
+     "internal_id": 358673987,
+     "Award ID": "70Z08426FATCM0025",
+     "Recipient Name": "FRONTLINE ENTERPRISES LLC",
+     "Award Amount": 179553.5,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-05-26",
+     "End Date": "2026-05-27",
+     "Description": "BOSS ATC MOBILE AL FACILITIES MAINTENANCE.",
+     "generated_internal_id": "CONT_AWD_70Z08426FATCM0025_7008_70Z08425DATCM0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08426FATCM0025_7008_70Z08425DATCM0001_7008"
+    },
+    {
+     "internal_id": 361660235,
+     "Award ID": "N0017326P5820",
+     "Recipient Name": "HIGH PERFORMANCE SOLUTIONS L.L.C.",
+     "Award Amount": 111265.32,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-05-22",
+     "End Date": "2027-04-30",
+     "Description": "REGULAR FACILITY MAINTENANCE - STENNIS (GENERATOR, ICE MACHINE, AIR COMPRESSOR, DRYER)",
+     "generated_internal_id": "CONT_AWD_N0017326P5820_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N0017326P5820_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 357790021,
+     "Award ID": "7571PS26P00006",
+     "Recipient Name": "MONTECH INC",
+     "Award Amount": 148394.0,
+     "Awarding Agency": "Department of Health and Human Services",
+     "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+     "Start Date": "2026-05-12",
+     "End Date": "2027-05-11",
+     "Description": "FACILITIES MAINTENANCE MECHANIC FOR MESCALERO SERVICE UNIT",
+     "generated_internal_id": "CONT_AWD_7571PS26P00006_7571_-NONE-_-NONE-",
+     "awarding_agency_id": 806,
+     "agency_slug": "department-of-health-and-human-services",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_7571PS26P00006_7571_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 357702028,
+     "Award ID": "140R4026C0010",
+     "Recipient Name": "HOLBROOK SERVICE, LLC",
+     "Award Amount": 76820.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "Departmental Offices",
+     "Start Date": "2026-05-06",
+     "End Date": "2031-06-30",
+     "Description": "EO 14398 - PAO & PG FACILITY MAINTENANCE AND EMERGENCY CALLS",
+     "generated_internal_id": "CONT_AWD_140R4026C0010_1425_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140R4026C0010_1425_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 360936282,
+     "Award ID": "N6247826F0076",
+     "Recipient Name": "GMB INC",
+     "Award Amount": 16150.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-05-01",
+     "End Date": "2026-07-30",
+     "Description": "CONTRACT NO. N62478-21-D-2401, FACILITIES MAINTENANCE AND REPAIR SERVICES AT VARIOUS LOCATIONS, OAHU, HI  PROJECT TITLE: REMOVE AND REINSTALL SOLAR PANELS AT B1338",
+     "generated_internal_id": "CONT_AWD_N6247826F0076_9700_N6247821D2401_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N6247826F0076_9700_N6247821D2401_9700"
+    },
+    {
+     "internal_id": 360936281,
+     "Award ID": "N6247826F0075",
+     "Recipient Name": "GMB INC",
+     "Award Amount": 33500.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-05-01",
+     "End Date": "2026-05-31",
+     "Description": "CONTRACT NO. N62478-21-D-2401, FACILITIES MAINTENANCE AND REPAIR SERVICES AT VARIOUS LOCATIONS, OAHU, HI  PROJECT TITLE: REPAIR HANDICAP DOOR AT B700, CAMP SMITH, HI",
+     "generated_internal_id": "CONT_AWD_N6247826F0075_9700_N6247821D2401_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N6247826F0075_9700_N6247821D2401_9700"
+    }
+   ]
+  }
+ ]
+}

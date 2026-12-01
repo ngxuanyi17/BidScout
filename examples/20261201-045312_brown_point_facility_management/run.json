@@ -1,0 +1,2868 @@
+{
+ "summary": {
+  "profile": {
+   "name": "Brown Point Facility Management Solutions, LLC (Lincoln, RI)",
+   "naics_codes": [
+    "561210",
+    "238220",
+    "811310",
+    "562111",
+    "561710"
+   ],
+   "certifications": [
+    "SBA",
+    "WOSB"
+   ],
+   "states": [],
+   "capabilities": "Women-owned small business. Facility operations and maintenance support; electrical and mechanical maintenance; heating, ventilation and air conditioning repair, chiller, pump and motor replacement; lighting controls; trash and waste pickup; pest management; temporary labor. Serves federal research, border and office facilities, mostly in New England and also nationwide.",
+   "past_performance": [
+    "Facility maintenance support services, NOAA Fisheries Northeast Fisheries Science Center ($2.6M)",
+    "Electrical and mechanical maintenance, FEMA Maynard MERS center (task order, 2026)",
+    "Operations and maintenance services, FBI Chicago range facility ($2.4M)",
+    "Trash and waste pickup services, U.S. Customs and Border Protection ($2.6M)"
+   ],
+   "max_contract_value": 12000000.0,
+   "keywords_exclude": []
+  },
+  "profile_file": "profiles/brown_point_facility_management.json",
+  "started": "20261201-045312",
+  "n_notices": 28596,
+  "mode": "fixed_notices",
+  "digest": "BidScout weekly digest for Brown Point Facility Management Solutions, LLC (Lincoln, RI)\n\n- [BID] Z--Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island. (due )\n    ! Place of performance is blank in the data; the model inferred 'Newport, Rhode Island': confirm the location on SAM.gov\n    ! No response deadline in the data: confirm it on SAM.gov (missing does not mean none)\n    ! 1 memo statements failed the citation check\n- [BID] Facility Operations, Maintenance, and Repairs for NOAA's Southeast Fisheries Science Center (due 2026-12-09)\n    ! Deadline in 9 days\n    ! 1 memo statements failed the citation check\n- [BID] Facility Janitorial, Grounds, and Pest Management Services for NOAA's Southeast Fisheries Science Center (due 2026-12-09)\n    ! Deadline in 9 days\n    ! 2 memo statements failed the citation check\n    ! 2 requirements could not be matched to the source text\n\nModel cost for this run: $0.000 (a local model costs $0)\nOpen the BidScout app to review memos and approve decisions.",
+  "n_shortlisted": 3,
+  "n_investigated": 3,
+  "cost_usd": 0.0,
+  "model_seconds": 181.2,
+  "backend": "ollama",
+  "model": "qwen3:4b-instruct",
+  "api_equiv_usd": 0.01,
+  "finished": "20261201-045617"
+ },
+ "triage": [
+  {
+   "notice_id": "129c05d6acb09bc986799fc7f15fb03a",
+   "title": "Z--Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island.",
+   "similarity": 0.03673133902050602,
+   "work_location": "Newport, Rhode Island",
+   "location_in_company_area": "yes",
+   "set_aside_eligible": "yes",
+   "work_matches_capabilities": "yes",
+   "sole_source_to_other_firm": false,
+   "reasons": [
+    "Work is at Naval Station Newport, Rhode Island, which is in the company's service area (New England)",
+    "Company has experience in facility maintenance and operations, including for federal agencies",
+    "Company is women-owned and certified WOSB, eligible for set-aside"
+   ],
+   "fit_score": 5,
+   "disqualifiers": [],
+   "decision": "investigate"
+  },
+  {
+   "notice_id": "d32dcaeece494bb5a6d116e747a634a8",
+   "title": "Facility Operations, Maintenance, and Repairs for NOAA's Southeast Fisheries Science Center",
+   "similarity": 0.07103889361888607,
+   "work_location": "Galveston, TX",
+   "location_in_company_area": "unknown",
+   "set_aside_eligible": "not_applicable",
+   "work_matches_capabilities": "partly",
+   "sole_source_to_other_firm": false,
+   "reasons": [
+    "Work location in Galveston, TX is outside the company's stated service area (New England and nationwide, but no states listed)",
+    "NAICS code 561210 matches company's NAICS codes",
+    "Company is WOSB certified, but no set-aside applies"
+   ],
+   "fit_score": 3,
+   "disqualifiers": [],
+   "decision": "investigate"
+  },
+  {
+   "notice_id": "2c8dba20464448b7b30c5a532f0eccb2",
+   "title": "Facility Janitorial, Grounds, and Pest Management Services for NOAA's Southeast Fisheries Science Center",
+   "similarity": 0.04981326562615417,
+   "work_location": "Galveston, TX",
+   "location_in_company_area": "unknown",
+   "set_aside_eligible": "not_applicable",
+   "work_matches_capabilities": "yes",
+   "sole_source_to_other_firm": false,
+   "reasons": [
+    "Work location in Galveston, TX is outside the company's stated service area (New England and nationwide, but no states listed)",
+    "Company is women-owned and has WOSB certification, but no set-aside applies",
+    "NAICS code 561210 matches company's capabilities"
+   ],
+   "fit_score": 4,
+   "disqualifiers": [],
+   "decision": "investigate"
+  }
+ ],
+ "results": [
+  {
+   "notice": {
+    "notice_id": "129c05d6acb09bc986799fc7f15fb03a",
+    "title": "Z--Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island.",
+    "solicitation_number": "N4008519R9031",
+    "department": "DEPT OF DEFENSE",
+    "cgac": "017",
+    "sub_tier": "DEPT OF THE NAVY",
+    "office": "NAVFACSYSCOM MID-ATLANTIC",
+    "posted_date": "2018-12-19 15:45:08",
+    "notice_type": "Presolicitation",
+    "base_type": "Presolicitation",
+    "set_aside_code": "",
+    "set_aside": "",
+    "response_deadline": "",
+    "naics": "561210",
+    "psc": "Z",
+    "pop_city": "",
+    "pop_state": "",
+    "pop_country": "",
+    "active": "Yes",
+    "link": "https://sam.gov/workspace/contract/opp/129c05d6acb09bc986799fc7f15fb03a/view",
+    "description": "This is not a request for either a quote or proposal, or an invitation for bid. The intent of this pre-solicitation synopsis is to notify potential offerors of an FFP/IDIQ Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island. The contractor shall provide all labor, management, supervision, tools, material and equipment necessary to provide Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island. The work includes but is not limited to: Facilities Support Services such as Fire Protection, Supervisory Control and Data Acquisition System, Overhead Doors, Exhaust Hoods Suppression System, Dock Levelers, Swimming Pools/Equipment, Power Automatic Doors, Disabled Access Swing Doors, SCADA System for Boilers, Plymo-Vent System, Pool Operator Maintenance, Water Treatment, Maintenance and Repair of Leased Vehicles. Facility Planning and Asset Management Services including, but not limited to , work control, service call reception, Condition Based Maintenance Management (CBMM)/Infrastructure Condition Assessment Program (ICAP) support, Regional Shore Installation Plan (RSIP) support, Basic Facility Requirements (BFR) determination, Space Management Planning, Real Property Records Maintenance, Real Estate Management support and Technical Library Operation, Preventive Maintenance (PM) inspection of systems and equipment and other Restoration and Modernization (SRM) work and Base Support Vehicles and Equipment (BSVE). The work identified is to be provided by means of a combination Firm-Fixed Price/Indefinite Quantity type of contract. Source Selection procedures will be used to select the best value offeror using tradeoff analysis in accordance with FAR Part 15 \u2013 Source Selection Process. The solicitation and resulting contract award will be a performance-based service acquisition made to the responsible offeror whose proposal, conforming to the Request for Proposals (RFP), will be advantageous to the Government price and other evaluation factors considered. The offeror\u2019s proposal shall contain a response to each of the evaluation factors and shall be in the form prescribed by the solicitation. The solicitation requires the evaluation of price and the following non-price factors: Factor 1 \u2013 Management Approach, Factor 2 \u2013 Recent, Relevant Experience of the Firm, Factor 3 \u2013 Safety and Factor 4 \u2013 Past Performance. Factor 2 Corporate Experience and Factor 4 Past Performance: The Offeror shall submit projects that are similar in size, scope and complexity to the solicitation. Size: A maintenance service contract with a yearly value of at least $700,000 or greater for recurring services. Indefinite Quantity / Indefinite Delivery values for infrequent work will not be considered similar in size. Scope: Demonstrate the ability to provide maintenance and repair services to a wide variety of systems and equipment, including but not limited to electrical, mechanical, lighting, hydraulic, Fire Protection, Overhead Doors, Supervisory Control and Data Acquisition System, Dock Levelers, Swimming Pools/Equipment, or other as defined by the RFP. Demonstrate the ability to perform various miscellaneous services including, but not limited to pest control, locksmith services, and other services that may be typical of a base operating services contract. Complexity: Demonstrate the ability to respond simultaneously to service call and maintenance requirements for various types of vehicles, equipment, and systems at various locations and buildings throughout the installation and supporting annexes. Demonstrate the ability to manage competing priorities in order to support customer demands. NOTE: Offerors MUST be evaluated as technically ACCEPTABLE under factors 1, 2, 3 and 4 in order to be considered technically acceptable overall. Offers shall be submitted for the performance of work for a period of one year. However, the initial term of the contract may be for a period of less than one year. The Government has the option to extend the term of the contract services for additional periods of one to twelve months. The contract will be for a base period with four (4) one-year option periods, which, cumulatively, will not exceed sixty (60) months. The proposed procurement will be issued as a NAVFAC Mid-Atlantic Electronic Facilities Support Contract with online ordering capability using FedMall for the Indefinite Quantity Exhibit Line Item Numbers (ELINs). Acceptance of Government Purchase Credit Cards is required along with the purchase of FedMall Encrypted software. The North American Classification System (NAICS) is 561210, the size standard is $38.5M. The proposed procurement will be solicited as a full and open/unrestricted procurement. The RFP will be made available in electronic format only (Adobe Acrobat (.pdf)) and will be posted on the Navy Electronic Commence Online (NECO), and Federal Business Opportunities (FBO) websites on or about 24 January 2019. The estimated proposal due date shall be at least 30 days after the RFP is posted. (Contractors - Technical inquiries must be submitted in writing to Malita Smith (malita.smith@navy.mil) 10 days prior to the RFP due date. The site address is https://www.neco.navy.mil. Notifications of any updates or amendments to the solicitation will be posted on the website only. Contractors are encouraged to register on the NAVFAC NECO website. Only registered contractors will be notified by e-mail when amendments to the solicitation are issued. IT IS THE SOLE RESPONISBILITY OF THE OFFEROR TO CONTINUALLY VIEW THE WEBSITE FOR CHANGES. All prospective contractors are required to register in the System for Award Management (SAM) database. Failure to register in the SAM database will make an offeror ineligible for award. Offerors and contractors may obtain information on registration and annual confirmation requirements via the Internet at https://www.sam.gov/portal/SAM/ .",
+    "n_versions": 1
+   },
+   "triage": {
+    "notice_id": "129c05d6acb09bc986799fc7f15fb03a",
+    "title": "Z--Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island.",
+    "similarity": 0.03673133902050602,
+    "work_location": "Newport, Rhode Island",
+    "location_in_company_area": "yes",
+    "set_aside_eligible": "yes",
+    "work_matches_capabilities": "yes",
+    "sole_source_to_other_firm": false,
+    "reasons": [
+     "Work is at Naval Station Newport, Rhode Island, which is in the company's service area (New England)",
+     "Company has experience in facility maintenance and operations, including for federal agencies",
+     "Company is women-owned and certified WOSB, eligible for set-aside"
+    ],
+    "fit_score": 5,
+    "disqualifiers": [],
+    "decision": "investigate"
+   },
+   "notes": "- **Scope**: Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), including fire protection, SCADA systems, maintenance of equipment, and restoration/modernization work (C2, C3).  \n- **Eligibility**: Must be technically acceptable under management, experience, safety, and past performance factors (C4); must register in SAM (C8).  \n- **Deadlines**: RFP posted ~24 Jan 2019; proposal due at least 30 days after posting (C7).  \n- **Evaluation factors**: Price, Management Approach (Factor 1), Recent Experience (Factor 2), Safety (Factor 3), Past Performance (Factor 4) (C4).  \n- **Competitive landscape**: PAE Government Services, Inc. is the top recipient (39 awards, $81.8M total) and likely incumbent (award_history). Six Mile Nika JV and Pegasus Support Services also have prior awards (C5, C6).  \n- **Price range**: Median award $535K; top award $29.7M; typical recurring service value \u2265$700K/year (C4, C5).  \n- **Risks**: No direct evidence of current award; past awards at NAVSTA are limited to maintenance tasks (e.g., roof gutters, BOS task orders); no recent award at NAVSTA in 2025\u20132026 (only one BOS award in 2025 at NAVSTA).  \n- **Open questions for the contracting officer**: Is the current BOS contract at NAVSTA still active? Are there recent awards specifically at NAVSTA Newport? Does the RFP include a requirement for a firm-fixed price/IDIQ structure?  \n\n*Note: Attachments not available; company profile for Brown Point not directly tied to this notice.*",
+   "memo": {
+    "recommendation": "bid",
+    "confidence": "medium",
+    "fit_score": 3,
+    "summary": "The government is seeking Facility Investment and Facility Management services at Naval Station Newport, Rhode Island, with a base period and four one-year options. The bottom line is that Brown Point is eligible and has relevant experience, but lacks recent awards at NAVSTA and faces significant risk due to absence of current contract or recent performance.",
+    "key_facts": [
+     {
+      "text": "Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Rhode Island; includes fire protection, SCADA, maintenance, restoration/modernization; firm-fixed price/IDIQ contract; one-year base term with four one-",
+      "citations": [
+       "NOTICE",
+       "C2",
+       "C3",
+       "C4",
+       "C5",
+       "C6",
+       "C7"
+      ]
+     },
+     {
+      "text": "RFP posted ~24 January 2019; proposal due at least 30 days after posting; electronic RFP only; registration in SAM required; online ordering via FedMall; acceptance of Government Purchase Credit Cards required",
+      "citations": [
+       "NOTICE",
+       "C7"
+      ]
+     }
+    ],
+    "reasons": [
+     {
+      "text": "Brown Point is a women-owned small business with relevant experience in facility maintenance, including electrical, mechanical, HVAC, pest management, and trash pickup; past performance includes NOAA, FBI, and CBP contracts; meets size and ",
+      "citations": [
+       "C4",
+       "C5",
+       "PROFILE"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "text": "No recent awards at NAVSTA in 2025\u20132026; past awards are limited to maintenance tasks (e.g., roof gutters, BOS task orders); no evidence of current BOS contract at NAVSTA",
+      "citations": [
+       "RESEARCH NOTES"
+      ]
+     }
+    ],
+    "competitor_view": [
+     {
+      "text": "PAE Government Services, Inc. is the top recipient with 39 awards and $81.8M in total, likely incumbent. Six Mile Nika JV and Pegasus Support Services have prior awards. Most awards are task orders or maintenance services, with only one BOS",
+      "citations": [
+       "AWARD:N4008526F1002",
+       "AWARD:N4008426F4279",
+       "AWARD:N4008526F0826",
+       "AWARD:N4008426F0020",
+       "AWARD:N4008426F4349",
+       "AWARD:N4008425F0386",
+       "AWARD:HQ003425FE334",
+       "AWARD:70Z08425FKODI0006",
+       "AWARD:N4008525F0170",
+       "AWARD:N4008425F4055",
+       "AWARD:N4008425F4039",
+       "AWARD:N4008424F4730",
+       "AWARD:N4008424F4649",
+       "AWARD:N4008424F4643",
+       "AWARD:N4008424F4606",
+       "AWARD:N4008424F4595",
+       "AWARD:N4008424F4572",
+       "AWARD:N4008424F4538",
+       "AWARD:N4008424F4533"
+      ]
+     }
+    ],
+    "questions_for_contracting_officer": [
+     "Is the current BOS contract at NAVSTA still active?",
+     "Are there recent awards specifically at NAVSTA Newport?",
+     "Does the RFP include a requirement for a firm-fixed price/IDIQ structure?"
+    ],
+    "missing_information": [
+     "Attachments not reviewed",
+     "No direct evidence of current award at NAVSTA",
+     "No recent awards at NAVSTA in 2025\u20132026"
+    ]
+   },
+   "citations": [
+    {
+     "section": "key_facts",
+     "claim": "Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Rhode Island; includes fire protection, SCADA, maintenance, restoration/modernization; firm-fixed price/IDIQ contract; one-year base term with four one-",
+     "citations": [
+      "NOTICE",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "RFP posted ~24 January 2019; proposal due at least 30 days after posting; electronic RFP only; registration in SAM required; online ordering via FedMall; acceptance of Government Purchase Credit Cards required",
+     "citations": [
+      "NOTICE",
+      "C7"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Brown Point is a women-owned small business with relevant experience in facility maintenance, including electrical, mechanical, HVAC, pest management, and trash pickup; past performance includes NOAA, FBI, and CBP contracts; meets size and ",
+     "citations": [
+      "C4",
+      "C5",
+      "PROFILE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No recent awards at NAVSTA in 2025\u20132026; past awards are limited to maintenance tasks (e.g., roof gutters, BOS task orders); no evidence of current BOS contract at NAVSTA",
+     "citations": [
+      "RESEARCH NOTES"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "RESEARCH NOTES"
+     ]
+    },
+    {
+     "section": "competitor_view",
+     "claim": "PAE Government Services, Inc. is the top recipient with 39 awards and $81.8M in total, likely incumbent. Six Mile Nika JV and Pegasus Support Services have prior awards. Most awards are task orders or maintenance services, with only one BOS",
+     "citations": [
+      "AWARD:N4008526F1002",
+      "AWARD:N4008426F4279",
+      "AWARD:N4008526F0826",
+      "AWARD:N4008426F0020",
+      "AWARD:N4008426F4349",
+      "AWARD:N4008425F0386",
+      "AWARD:HQ003425FE334",
+      "AWARD:70Z08425FKODI0006",
+      "AWARD:N4008525F0170",
+      "AWARD:N4008425F4055",
+      "AWARD:N4008425F4039",
+      "AWARD:N4008424F4730",
+      "AWARD:N4008424F4649",
+      "AWARD:N4008424F4643",
+      "AWARD:N4008424F4606",
+      "AWARD:N4008424F4595",
+      "AWARD:N4008424F4572",
+      "AWARD:N4008424F4538",
+      "AWARD:N4008424F4533"
+     ],
+     "status": "ok",
+     "invalid": []
+    }
+   ],
+   "requirements": [
+    {
+     "req_id": "R1",
+     "quote": "The offeror\u2019s proposal shall contain a response to each of the evaluation factors and shall be in the form prescribed by the solicitation. The solicitation requires the evaluation of price and the following non-price factors: Factor 1 \u2013 Management Approach, Factor 2 \u2013 Recent, Relevant Experience of ",
+     "chunk_id": "C4",
+     "category": "technical",
+     "proposal_section": "Proposal Volume/Section: Management Approach, Recent Experience, Safety, Past Performance",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R2",
+     "quote": "All prospective contractors are required to register in the System for Award Management (SAM) database. Failure to register in the SAM database will make an offeror ineligible for award.",
+     "chunk_id": "C8",
+     "category": "eligibility",
+     "proposal_section": "Registration and Eligibility",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R3",
+     "quote": "Only registered contractors will be notified by e-mail when amendments to the solicitation are issued. IT IS THE SOLE RESPONSIBILITY OF THE OFFEROR TO CONTINUALLY VIEW THE WEBSITE FOR CHANGES.",
+     "chunk_id": "C8",
+     "category": "eligibility",
+     "proposal_section": "Contractor Registration and Notifications",
+     "mandatory": true,
+     "match_score": 99.47916666666666,
+     "verified": true
+    },
+    {
+     "req_id": "R4",
+     "quote": "The work identified is to be provided by means of a combination Firm-Fixed Price/Indefinite Quantity type of contract. Source Selection procedures will be used to select the best value offeror using tradeoff analysis in accordance with FAR Part 15 \u2013 Source Selection Process.",
+     "chunk_id": "C3",
+     "category": "management",
+     "proposal_section": "Facility Planning and Asset Management Services",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R5",
+     "quote": "The solicitation requires the evaluation of price and the following non-price factors: Factor 1 \u2013 Management Approach, Factor 2 \u2013 Recent, Relevant Experience of the Firm, Factor 3 \u2013 Safety and Factor 4 \u2013 Past Performance. Factor 2 Corporate Experience and Factor 4 Past Performance: The Offeror shall",
+     "chunk_id": "C4",
+     "category": "pricing",
+     "proposal_section": "Evaluation Factors",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R6",
+     "quote": "The RFP will be made available in electronic format only (Adobe Acrobat (.pdf)) and will be posted on the Navy Electronic Commence Online (NECO), and Federal Business Opportunities (FBO) websites on or about 24 January 2019.",
+     "chunk_id": "C7",
+     "category": "eligibility",
+     "proposal_section": "Solicitation Availability and Registration",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R7",
+     "quote": "The estimated proposal due date shall be at least 30 days after the RFP is posted.",
+     "chunk_id": "C7",
+     "category": "submission",
+     "proposal_section": "Proposal Submission and Due Date",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R8",
+     "quote": "Contractors - Technical inquiries must be submitted in writing to Malita Smith (malita.smith@navy.mil) 10 days prior to the RFP due date. The site address is https://www.neco.navy.mil. Notifications of any updates or amendments to the solicitation will be posted on the website only.",
+     "chunk_id": "C8",
+     "category": "eligibility",
+     "proposal_section": "Technical Inquiries and Website Access",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R9",
+     "quote": "The North American Classification System (NAICS) is 561210, the size standard is $38.5M.",
+     "chunk_id": "C7",
+     "category": "eligibility",
+     "proposal_section": "NAICS and Size Standard",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R10",
+     "quote": "Demonstrate the ability to respond simultaneously to service call and maintenance requirements for various types of vehicles, equipment, and systems at various locations and buildings throughout the installation and supporting annexes. Demonstrate the ability to manage competing priorities in order ",
+     "chunk_id": "C6",
+     "category": "management",
+     "proposal_section": "Service Call and Priority Management",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    }
+   ],
+   "escalations": [
+    "Place of performance is blank in the data; the model inferred 'Newport, Rhode Island': confirm the location on SAM.gov",
+    "No response deadline in the data: confirm it on SAM.gov (missing does not mean none)",
+    "1 memo statements failed the citation check"
+   ],
+   "tool_trace": [
+    {
+     "tool": "read_notice",
+     "input": {
+      "start": 1,
+      "count": 8
+     },
+     "error": false,
+     "chars": 7318
+    },
+    {
+     "tool": "search_notice",
+     "input": {
+      "query": "incumbent contractor for Base Operation and Support at Naval Station Newport"
+     },
+     "error": false,
+     "chars": 4006
+    },
+    {
+     "tool": "award_history",
+     "input": {
+      "naics": "561210",
+      "same_agency": true,
+      "keywords": [
+       "Base Operation and Support",
+       "Naval Station Newport"
+      ]
+     },
+     "error": false,
+     "chars": 4301
+    },
+    {
+     "tool": "company_profile",
+     "input": {},
+     "error": false,
+     "chars": 978
+    }
+   ],
+   "chunks": [
+    {
+     "chunk_id": "C1",
+     "source": "SAM.gov notice description",
+     "text": "This is not a request for either a quote or proposal, or an invitation for bid. The intent of this pre-solicitation synopsis is to notify potential offerors of an FFP/IDIQ Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island. The contractor shall provide all labor, management, supervision, tools, material and equipment necessary to provide Base Operation and Support (BOS) for Facility Investment and Facility Management services at Naval Station Newport (NAVSTA), Newport, Rhode Island. The work includes but is not limited to:"
+    },
+    {
+     "chunk_id": "C2",
+     "source": "SAM.gov notice description",
+     "text": "Facilities Support Services such as Fire Protection, Supervisory Control and Data Acquisition System, Overhead Doors, Exhaust Hoods Suppression System, Dock Levelers, Swimming Pools/Equipment, Power Automatic Doors, Disabled Access Swing Doors, SCADA System for Boilers, Plymo-Vent System, Pool Operator Maintenance, Water Treatment, Maintenance and Repair of Leased Vehicles."
+    },
+    {
+     "chunk_id": "C3",
+     "source": "SAM.gov notice description",
+     "text": "Facility Planning and Asset Management Services including, but not limited to , work control, service call reception, Condition Based Maintenance Management (CBMM)/Infrastructure Condition Assessment Program (ICAP) support, Regional Shore Installation Plan (RSIP) support, Basic Facility Requirements (BFR) determination, Space Management Planning, Real Property Records Maintenance, Real Estate Management support and Technical Library Operation, Preventive Maintenance (PM) inspection of systems and equipment and other Restoration and Modernization (SRM) work and Base Support Vehicles and Equipment (BSVE). The work identified is to be provided by means of a combination Firm-Fixed Price/Indefinite Quantity type of contract. Source Selection procedures will be used to select the best value offeror using tradeoff analysis in accordance with FAR Part 15 \u2013 Source Selection Process."
+    },
+    {
+     "chunk_id": "C4",
+     "source": "SAM.gov notice description",
+     "text": "The solicitation and resulting contract award will be a performance-based service acquisition made to the responsible offeror whose proposal, conforming to the Request for Proposals (RFP), will be advantageous to the Government price and other evaluation factors considered. The offeror\u2019s proposal shall contain a response to each of the evaluation factors and shall be in the form prescribed by the solicitation. The solicitation requires the evaluation of price and the following non-price factors: Factor 1 \u2013 Management Approach, Factor 2 \u2013 Recent, Relevant Experience of the Firm, Factor 3 \u2013 Safety and Factor 4 \u2013 Past Performance. Factor 2 Corporate Experience and Factor 4 Past Performance: The Offeror shall submit projects that are similar in size, scope and complexity to the solicitation. Size:"
+    },
+    {
+     "chunk_id": "C5",
+     "source": "SAM.gov notice description",
+     "text": "A maintenance service contract with a yearly value of at least $700,000 or greater for recurring services. Indefinite Quantity / Indefinite Delivery values for infrequent work will not be considered similar in size. Scope: Demonstrate the ability to provide maintenance and repair services to a wide variety of systems and equipment, including but not limited to electrical, mechanical, lighting, hydraulic, Fire Protection, Overhead Doors, Supervisory Control and Data Acquisition System, Dock Levelers, Swimming Pools/Equipment, or other as defined by the RFP. Demonstrate the ability to perform various miscellaneous services including, but not limited to pest control, locksmith services, and other services that may be typical of a base operating services contract. Complexity:"
+    },
+    {
+     "chunk_id": "C6",
+     "source": "SAM.gov notice description",
+     "text": "Demonstrate the ability to respond simultaneously to service call and maintenance requirements for various types of vehicles, equipment, and systems at various locations and buildings throughout the installation and supporting annexes. Demonstrate the ability to manage competing priorities in order to support customer demands. NOTE: Offerors MUST be evaluated as technically ACCEPTABLE under factors 1, 2, 3 and 4 in order to be considered technically acceptable overall. Offers shall be submitted for the performance of work for a period of one year. However, the initial term of the contract may be for a period of less than one year. The Government has the option to extend the term of the contract services for additional periods of one to twelve months. The contract will be for a base period with four (4) one-year option periods, which, cumulatively, will not exceed sixty (60) months."
+    },
+    {
+     "chunk_id": "C7",
+     "source": "SAM.gov notice description",
+     "text": "The proposed procurement will be issued as a NAVFAC Mid-Atlantic Electronic Facilities Support Contract with online ordering capability using FedMall for the Indefinite Quantity Exhibit Line Item Numbers (ELINs). Acceptance of Government Purchase Credit Cards is required along with the purchase of FedMall Encrypted software. The North American Classification System (NAICS) is 561210, the size standard is $38.5M. The proposed procurement will be solicited as a full and open/unrestricted procurement. The RFP will be made available in electronic format only (Adobe Acrobat (.pdf)) and will be posted on the Navy Electronic Commence Online (NECO), and Federal Business Opportunities (FBO) websites on or about 24 January 2019. The estimated proposal due date shall be at least 30 days after the RFP is posted."
+    },
+    {
+     "chunk_id": "C8",
+     "source": "SAM.gov notice description",
+     "text": "(Contractors - Technical inquiries must be submitted in writing to Malita Smith (malita.smith@navy.mil) 10 days prior to the RFP due date. The site address is https://www.neco.navy.mil. Notifications of any updates or amendments to the solicitation will be posted on the website only. Contractors are encouraged to register on the NAVFAC NECO website. Only registered contractors will be notified by e-mail when amendments to the solicitation are issued. IT IS THE SOLE RESPONISBILITY OF THE OFFEROR TO CONTINUALLY VIEW THE WEBSITE FOR CHANGES. All prospective contractors are required to register in the System for Award Management (SAM) database. Failure to register in the SAM database will make an offeror ineligible for award. Offerors and contractors may obtain information on registration and annual confirmation requirements via the Internet at https://www.sam.gov/portal/SAM/ ."
+    }
+   ],
+   "awards": [
+    {
+     "internal_id": 361908540,
+     "Award ID": "N4008526F1002",
+     "Recipient Name": "T&H SERVICES, LLC",
+     "Award Amount": 8463970.22,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-06-01",
+     "End Date": "2027-05-31",
+     "Description": "BASE OPERATION AND SUPPORT SERVICES BRIDGE OPTION YEAR - RECURRING FUNDING",
+     "generated_internal_id": "CONT_AWD_N4008526F1002_9700_N4008518D9738_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008526F1002_9700_N4008518D9738_9700"
+    },
+    {
+     "internal_id": 361230223,
+     "Award ID": "N4008426F4279",
+     "Recipient Name": "MITOMO CO., LTD.",
+     "Award Amount": 250000.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-05-12",
+     "End Date": "2026-09-30",
+     "Description": "BLANKET TASK ORDER FOR COMMANDER, NAVY INSTALLATIONS COMMAND (CNIC) EMERGENCY REPAIRS FY2026 UNDER N40084-24-D-0052, BASE OPERATION AND SUPPORT (BOS) CONTRACT FOR COMMANDER FLEET ACTIVITIES OKINAWA (CFAO), JAPAN",
+     "generated_internal_id": "CONT_AWD_N4008426F4279_9700_N4008424D0052_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008426F4279_9700_N4008424D0052_9700"
+    },
+    {
+     "internal_id": 361230238,
+     "Award ID": "N4008526F0826",
+     "Recipient Name": "BRYMAK & ASSOCIATES, INC.",
+     "Award Amount": 15151.13,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2026-05-11",
+     "End Date": "2026-08-31",
+     "Description": "BUILDING 27 NAVAL WAR COLLEGE ROOF GUTTERS AND DRAINAGE MAINTENANCE, NAVAL STATION NEWPORT, NEWPORT, RI",
+     "generated_internal_id": "CONT_AWD_N4008526F0826_9700_N4008525D0006_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008526F0826_9700_N4008525D0006_9700"
+    },
+    {
+     "internal_id": 356546851,
+     "Award ID": "N4008426F0020",
+     "Recipient Name": "MITOMO CO., LTD.",
+     "Award Amount": 250000.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2025-12-22",
+     "End Date": "2026-09-30",
+     "Description": "BLANKET TASK ORDER (BTO) FOR COMMANDER, NAVY INSTALLATIONS COMMAND (CNIC) EMERGENCY REPAIRS FY2026 UNDER N40084-24-D-0052, BASE OPERATION AND SUPPORT (BOS) CONTRACT FOR COMMANDER FLEET ACTIVITIES OKINAWA (CFAO), JAPAN",
+     "generated_internal_id": "CONT_AWD_N4008426F0020_9700_N4008424D0052_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008426F0020_9700_N4008424D0052_9700"
+    },
+    {
+     "internal_id": 362057673,
+     "Award ID": "N4008426F4349",
+     "Recipient Name": "KBR DIEGO GARCIA, LLC",
+     "Award Amount": 224793.5,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2025-12-03",
+     "End Date": "2026-06-30",
+     "Description": "BASE OPERATIONS AND SUPPORT CONTRACT FOR NAVAL SUPPORT FACILITIES DIEGO GARCIA, UNDEFINITIZED CONTRACT ACTION, IN SUPPORT OF QC5311 -1908484 - PERFORM REPAIRS TO DAMAGED POWER POLES, F-200065.",
+     "generated_internal_id": "CONT_AWD_N4008426F4349_9700_N6274217D3600_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008426F4349_9700_N6274217D3600_9700"
+    },
+    {
+     "internal_id": 353915734,
+     "Award ID": "N4008425F0386",
+     "Recipient Name": "MITOMO CO., LTD.",
+     "Award Amount": 50000.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2025-09-26",
+     "End Date": "2026-09-29",
+     "Description": "BLANKET TASK ORDER (BTO) FOR NGIS UNDER N40084-24-D-0052, BASE OPERATION AND SUPPORT (BOS) CONTRACT FOR COMMANDER FLEET ACTIVITIES OKINAWA (CFAO), JAPAN. NON-APPROPRIATED FUND",
+     "generated_internal_id": "CONT_AWD_N4008425F0386_9700_N4008424D0052_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008425F0386_9700_N4008424D0052_9700"
+    },
+    {
+     "internal_id": 353008178,
+     "Award ID": "HQ003425FE334",
+     "Recipient Name": "KIRA AVIATION SERVICES LLC",
+     "Award Amount": 2529715.2,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Washington Headquarters Services",
+     "Start Date": "2025-09-01",
+     "End Date": "2026-08-31",
+     "Description": "BASE OPERATIONS AND SUPPORT SERVICES",
+     "generated_internal_id": "CONT_AWD_HQ003425FE334_9700_HQ003421D0015_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_HQ003425FE334_9700_HQ003421D0015_9700"
+    },
+    {
+     "internal_id": 291339734,
+     "Award ID": "70Z08425FKODI0006",
+     "Recipient Name": "SIX MILE NIKA JV, LLC",
+     "Award Amount": 29688540.4,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2025-08-18",
+     "End Date": "2026-06-30",
+     "Description": "BASE OPERATIONS AND SUPPORT SERVICES, ORDERING PERIOD #2 STANDING WORK AUGUST 18, 2025 - JUNE 30, 2026",
+     "generated_internal_id": "CONT_AWD_70Z08425FKODI0006_7008_70Z08424DKODI0002_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08425FKODI0006_7008_70Z08424DKODI0002_7008"
+    },
+    {
+     "internal_id": 310558096,
+     "Award ID": "N4008525F0170",
+     "Recipient Name": "BRYMAK & ASSOCIATES, INC.",
+     "Award Amount": 618000.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2025-06-30",
+     "End Date": "2026-06-29",
+     "Description": "FACILITY INVESTMENT SERVICES FOR NAVSTA NEWPORT COMPLEX AREA, FACILITIES, AND INSTALLED EQUIPMENT AND SYSTEMS AT NAVAL STATION NEWPORT, NEWPORT RHODE ISLAND.",
+     "generated_internal_id": "CONT_AWD_N4008525F0170_9700_N4008525D0006_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008525F0170_9700_N4008525D0006_9700"
+    },
+    {
+     "internal_id": 310529636,
+     "Award ID": "N4008425F4055",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 582692.3,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-12-20",
+     "End Date": "2025-06-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008425F4055, BOSC, 3OPT, HOUSING BTO",
+     "generated_internal_id": "CONT_AWD_N4008425F4055_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008425F4055_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529620,
+     "Award ID": "N4008425F4039",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 1059162.08,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-12-06",
+     "End Date": "2025-06-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008425F4039, STATION BTO",
+     "generated_internal_id": "CONT_AWD_N4008425F4039_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008425F4039_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529270,
+     "Award ID": "N4008424F4730",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 274217.91,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-09-26",
+     "End Date": "2025-02-23",
+     "Description": "N4008421D0060 BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4730, CHILLER B1333",
+     "generated_internal_id": "CONT_AWD_N4008424F4730_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4730_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310698476,
+     "Award ID": "N6146324FLH0134",
+     "Recipient Name": "CENTRAL ASSOCIATION FOR THE BLIND, INC.",
+     "Award Amount": 14745.06,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-09-06",
+     "End Date": "2024-10-28",
+     "Description": "CONSUMABLE SUPPLIES FOR THE GALLEY AT NAVAL STATION NEWPORT",
+     "generated_internal_id": "CONT_AWD_N6146324FLH0134_9700_N0018918DG004_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N6146324FLH0134_9700_N0018918DG004_9700"
+    },
+    {
+     "internal_id": 310529193,
+     "Award ID": "N4008424F4649",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 1164611.41,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-08-23",
+     "End Date": "2025-01-20",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, VARIOUS FACILITY INVESTMENT ISSUES",
+     "generated_internal_id": "CONT_AWD_N4008424F4649_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4649_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529187,
+     "Award ID": "N4008424F4643",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 47431.67,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-08-19",
+     "End Date": "2024-12-17",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4643, NON-RECURRING WORK FOR DODEA",
+     "generated_internal_id": "CONT_AWD_N4008424F4643_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4643_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529152,
+     "Award ID": "N4008424F4606",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 38713.69,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-08-14",
+     "End Date": "2025-02-11",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, NON-RECURRING TASK ORDER FOR DLA - FACILITY INVESTMENT",
+     "generated_internal_id": "CONT_AWD_N4008424F4606_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4606_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529141,
+     "Award ID": "N4008424F4595",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 467845.84,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-07-25",
+     "End Date": "2024-09-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4595, BOSC OY-3 FAMILY HOUSING BTO (BP-13 / BP-21)",
+     "generated_internal_id": "CONT_AWD_N4008424F4595_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4595_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529119,
+     "Award ID": "N4008424F4572",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 526285.1,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-07-24",
+     "End Date": "2024-09-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4572,BOSC FY24: OY-3 STATION BTO",
+     "generated_internal_id": "CONT_AWD_N4008424F4572_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4572_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529087,
+     "Award ID": "N4008424F4538",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 4220255.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-07-09",
+     "End Date": "2025-05-05",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4538, REPLACE FREQUENCY CONVERTERS",
+     "generated_internal_id": "CONT_AWD_N4008424F4538_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4538_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310529082,
+     "Award ID": "N4008424F4533",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 735784.42,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-07-02",
+     "End Date": "2024-10-01",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008421F4533, REPLACE FILTERS IN HANGAR BAY X 4 EACH",
+     "generated_internal_id": "CONT_AWD_N4008424F4533_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4533_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528845,
+     "Award ID": "N4008424F4290",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 16540067.2,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-07-01",
+     "End Date": "2025-06-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4290, THIRD OPTION PERIOD - RECURRING WORK, FUNDING TASK ORDER",
+     "generated_internal_id": "CONT_AWD_N4008424F4290_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4290_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 291316313,
+     "Award ID": "70Z04525FKODI0003",
+     "Recipient Name": "SIX MILE NIKA JV, LLC",
+     "Award Amount": 165791.58,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2024-07-01",
+     "End Date": "2025-01-22",
+     "Description": "USCG BASE KODIAK BASE OPERATIONS AND SUPPORT SERVICES AWARD FEE FOR PERIOD #1 (JULY 1, 2024, THROUGH DECEMBER 31, 2024)",
+     "generated_internal_id": "CONT_AWD_70Z04525FKODI0003_7008_70Z08424DKODI0002_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z04525FKODI0003_7008_70Z08424DKODI0002_7008"
+    },
+    {
+     "internal_id": 310529037,
+     "Award ID": "N4008424F4486",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 451983.2,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-06-18",
+     "End Date": "2025-05-31",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4486, UMCS UPGRADE PROJECT",
+     "generated_internal_id": "CONT_AWD_N4008424F4486_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4486_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 291316210,
+     "Award ID": "70Z04524FKODI0052",
+     "Recipient Name": "CHOCTAW DEFENSE SERVICES INC",
+     "Award Amount": 35433.0,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2024-05-01",
+     "End Date": "2024-06-30",
+     "Description": "USCG BASE KODIAK BASE OPERATIONS AND SUPPORT SERVICES - 10 STANDARD WORK ORDERS ORDERED BY US NAVY.",
+     "generated_internal_id": "CONT_AWD_70Z04524FKODI0052_7008_70Z08423DKODI0001_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z04524FKODI0052_7008_70Z08423DKODI0001_7008"
+    },
+    {
+     "internal_id": 291338796,
+     "Award ID": "70Z08424FKODI0003",
+     "Recipient Name": "SIX MILE NIKA JV, LLC",
+     "Award Amount": 2085180.43,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2024-04-01",
+     "End Date": "2025-08-31",
+     "Description": "USCG BASE KODIAK BASE OPERATIONS AND SUPPORT SERVICES (BOSS)",
+     "generated_internal_id": "CONT_AWD_70Z08424FKODI0003_7008_70Z08424DKODI0002_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08424FKODI0003_7008_70Z08424DKODI0002_7008"
+    },
+    {
+     "internal_id": 310528753,
+     "Award ID": "N4008424F4193",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 634582.19,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2024-01-29",
+     "End Date": "2024-05-29",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4193, CHILLER UNIT RENEWAL B#600",
+     "generated_internal_id": "CONT_AWD_N4008424F4193_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4193_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528604,
+     "Award ID": "N4008424F4036",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 340993.16,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-11-17",
+     "End Date": "2024-05-15",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4036, REPLACE FILTERS NORTH BAY 5300",
+     "generated_internal_id": "CONT_AWD_N4008424F4036_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4036_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528589,
+     "Award ID": "N4008424F4021",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 838582.36,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-11-09",
+     "End Date": "2024-06-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4021 HOUSING BLANKET TASK ORDER",
+     "generated_internal_id": "CONT_AWD_N4008424F4021_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4021_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528597,
+     "Award ID": "N4008424F4029",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 495207.54,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-11-07",
+     "End Date": "2024-05-06",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4029, ASSET TAGGING PHASE 3",
+     "generated_internal_id": "CONT_AWD_N4008424F4029_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4029_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528579,
+     "Award ID": "N4008424F4010",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 2160537.76,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-11-07",
+     "End Date": "2024-06-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008424F4010, BLANKET TASK ORDER (STATION)",
+     "generated_internal_id": "CONT_AWD_N4008424F4010_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008424F4010_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528428,
+     "Award ID": "N4008423F4802",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 423336.23,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-09-25",
+     "End Date": "2024-05-23",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4802, ECO-CUTE RENEWAL EQUIPMENT INSTALLATION BLDG 9500",
+     "generated_internal_id": "CONT_AWD_N4008423F4802_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4802_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528422,
+     "Award ID": "N4008423F4794",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 457371.97,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-09-13",
+     "End Date": "2024-03-12",
+     "Description": "N4008420D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4794, REPLACE FILTERS HANGAR BAY",
+     "generated_internal_id": "CONT_AWD_N4008423F4794_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4794_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528424,
+     "Award ID": "N4008423F4796",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 243259.65,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-09-12",
+     "End Date": "2023-10-31",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4794 STANDBY SPILL RESPONSE",
+     "generated_internal_id": "CONT_AWD_N4008423F4796_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4796_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528274,
+     "Award ID": "N4008423F4640",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 161334.02,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-07-20",
+     "End Date": "2023-09-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4640, HOUSING BLANKET TASK ORDER",
+     "generated_internal_id": "CONT_AWD_N4008423F4640_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4640_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528243,
+     "Award ID": "N4008423F4609",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 440945.72,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-07-20",
+     "End Date": "2024-07-20",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4609, NON-RECURRING WORK TASK ORDER",
+     "generated_internal_id": "CONT_AWD_N4008423F4609_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4609_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528246,
+     "Award ID": "N4008423F4612",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 693560.44,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-07-13",
+     "End Date": "2023-09-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4612, SECOND OPTION PERIOD IDIQ, BLANKET TASK ORDER (STATION)",
+     "generated_internal_id": "CONT_AWD_N4008423F4612_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4612_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310528237,
+     "Award ID": "N4008423F4603",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 208420.32,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-07-13",
+     "End Date": "2023-09-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4603, SECOND OPTION PERIOD IDIQ, BLANKET TASK ORDER FOR DODEA",
+     "generated_internal_id": "CONT_AWD_N4008423F4603_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4603_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 349385454,
+     "Award ID": "W911S823C0010",
+     "Recipient Name": "AKIMA FACILITIES OPERATIONS LLC",
+     "Award Amount": 2763014.63,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2023-07-01",
+     "End Date": "2024-09-30",
+     "Description": "BASE OPERATIONS AND SUPPORT SERVICES",
+     "generated_internal_id": "CONT_AWD_W911S823C0010_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W911S823C0010_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 310528083,
+     "Award ID": "N4008423F4446",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 19322517.9,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-07-01",
+     "End Date": "2024-06-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MCAS IWAKUNI, JAPAN, TASK ORDER N4008423F4446, SECOND OPTION PERIOD - RECURRING WORK, FUNDING TASK ORDER",
+     "generated_internal_id": "CONT_AWD_N4008423F4446_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008423F4446_9700_N4008421D0060_9700"
+    },
+    {
+     "internal_id": 310527320,
+     "Award ID": "N4008422F4481",
+     "Recipient Name": "PAE GOVERNMENT SERVICES, INC.",
+     "Award Amount": 21555120.51,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Navy",
+     "Start Date": "2023-06-30",
+     "End Date": "2023-06-30",
+     "Description": "N4008421D0060, BASE OPERATION AND SUPPORT (BOS) CONTRACT AT U.S. MARINE CORPS AIR STATION (MCAS) IWAKUNI, JAPAN, TASK ORDER N4008422F4481, FIRST OPTION PERIOD - RECURRING WORK FUNDING TASK ORDER",
+     "generated_internal_id": "CONT_AWD_N4008422F4481_9700_N4008421D0060_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_N4008422F4481_9700_N4008421D0060_9700"
+    }
+   ]
+  },
+  {
+   "notice": {
+    "notice_id": "d32dcaeece494bb5a6d116e747a634a8",
+    "title": "Facility Operations, Maintenance, and Repairs for NOAA's Southeast Fisheries Science Center",
+    "solicitation_number": "REQUIREMENTS-27-0082-1",
+    "department": "COMMERCE, DEPARTMENT OF",
+    "cgac": "013",
+    "sub_tier": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+    "office": "DEPT OF COMMERCE NOAA",
+    "posted_date": "2026-11-25 16:20:23",
+    "notice_type": "Sources Sought",
+    "base_type": "Sources Sought",
+    "set_aside_code": "",
+    "set_aside": "",
+    "response_deadline": "2026-12-09T14:00:00-08:00",
+    "naics": "561210",
+    "psc": "",
+    "pop_city": "Galveston",
+    "pop_state": "TX",
+    "pop_country": "USA",
+    "active": "Yes",
+    "link": "https://sam.gov/workspace/contract/opp/d32dcaeece494bb5a6d116e747a634a8/view",
+    "description": "SOURCES SOUGHT NOTICE FOR FACILITY OPERATIONS, MAINTENANCE, AND REPAIR SERVICES This notice is not a solicitation and is being used for the purpose of market research only. This is not a Request for Quote (RFQ), Invitation for Bid (IFB), Request for Proposal (RFP), Request for Application (RFA) or announcement of a solicitation, and does not assume the Government will award a contract or proceed with any of the above solicitation efforts in the near future. This request is for information purposes only and does not constitute a commitment, implied or otherwise, that a procurement action will be issued or awarded. No entitlement to payment of direct or indirect cost or charges by the Government will arise as a result of the submission of information. All information considered proprietary shall be marked accordingly. The Government shall not be liable for or suffer any consequential damages for improperly identified proprietary information. Properly identified proprietary information will be safeguarded in accordance with federal regulations. The purpose of this announcement is solely to gather information from the marketplace, and any responses received will be used to inform potential acquisition strategies and to support a determination about whether or not to set-aside the acquisition. Any responses received will neither be considered an offer by the responding party nor returned to the responding party. No telephone inquiries will be accepted, and requests for solicitation packages will not be honored at this time as no solicitation has been prepared. PROJECT SUMMARY: The National Oceanic and Atmospheric Administration (NOAA) Fisheries, Southeast Fisheries Science Center (SEFSC) has a need for facility operations, maintenance, and repair services in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX. A draft Performance Work Statement (PWS) is attached for reference only; the final PWS may change. The contractor shall provide all labor, supervision, equipment, and materials (except as otherwise indicated) required for facility maintenance, facility operations, work order management, facility repairs, emergency responses, tenant support, hazardous waste safety services, and emergency repairs in accordance with the PWS. The anticipated NAICS code is 561210 Facilities Support Services. The contractor shall demonstrate their ability to provide licensed and/or certified staff as required by the PWS. Equivalent documented work experience is acceptable. The contractor shall demonstrate their familiarity and ability to comply with Occupational Safety and Health Administration (OSHA) regulations and Environmental Protection Agency (EPA) regulations. INFORMATION REQUESTED: NOAA may utilize responses to this notice to conduct additional market research. Information obtained from this notice, and any subsequent communication with vendors, may be utilized to assist NOAA in developing a formal solicitation. Please include the following: Name and address of firm Point of contact \ufffd address, phone number, and email address Size of business (e.g. small, 8(a) program small disadvantaged business, woman owned, etc.) Experiences that are applicable to the scope of the PWS Indication of if your company is likely to offer, should a solicitation arise from this market research SUBMITTAL REQUIREMENTS: Only emailed responses will be accepted. Telephone responses are not solicited and will not be accepted. No solicitation exists at this time. This synopsis is not to be construed as commitment by the Government to award a contract, nor will the Government pay for the solicited information. Please submit your responses to the Contract Specialist, Novelle Key, at novelle.key@noaa.gov no later than December 9, 2026 at 2:00 PM Pacific Time. Each response shall be no more than eight (8) pages (excluding the cover page).",
+    "n_versions": 1
+   },
+   "triage": {
+    "notice_id": "d32dcaeece494bb5a6d116e747a634a8",
+    "title": "Facility Operations, Maintenance, and Repairs for NOAA's Southeast Fisheries Science Center",
+    "similarity": 0.07103889361888607,
+    "work_location": "Galveston, TX",
+    "location_in_company_area": "unknown",
+    "set_aside_eligible": "not_applicable",
+    "work_matches_capabilities": "partly",
+    "sole_source_to_other_firm": false,
+    "reasons": [
+     "Work location in Galveston, TX is outside the company's stated service area (New England and nationwide, but no states listed)",
+     "NAICS code 561210 matches company's NAICS codes",
+     "Company is WOSB certified, but no set-aside applies"
+    ],
+    "fit_score": 3,
+    "disqualifiers": [],
+    "decision": "investigate"
+   },
+   "notes": "- **Scope**: Facility operations, maintenance, and repairs at NOAA's Southeast Fisheries Science Center (SEFSC) sites in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX. Services include emergency responses, hazardous waste safety, and tenant support (C3).  \n- **Eligibility**: Open to all firms; no set-aside (C1). Must demonstrate OSHA/EPA compliance and ability to provide licensed/certified staff (C3).  \n- **Deadlines**: Responses due by December 9, 2026, at 2:00 PM Pacific Time (C5). No solicitation exists yet.  \n- **Evaluation factors**: Not specified; likely based on experience, capability, and compliance with OSHA/EPA (C3).  \n- **Competitive landscape**: INSTALLATION SERVICES LLC is the top performer with 36 awards totaling $3.47M in 561210 NAICS (award_history). AKTARIUS LLC and ARK CONSTRUCTION MANAGEMENT LLC also have multiple awards (award_history).  \n- **Price range**: Median award $73,641.55; top award $23.2M (KCORP-DEAN, LLC); most recent awards range from $14K to $556K (award_history).  \n- **Risks**: No incumbent identified for SEFSC; past performance data for SEFSC sites is absent. Response is non-binding and not a solicitation (C1).  \n- **Open questions for the contracting officer**:  \n  - Is there a current incumbent at SEFSC for facility operations?  \n  - Will a formal solicitation follow this notice?  \n  - How will the final PWS be determined, and what are the key performance metrics?  \n  - What is the expected contract value range for this acquisition?  \n\n*Note: Attachments unavailable; company profile for Brown Point Facility Management Solutions, LLC shows relevant experience but not at SEFSC sites (company_profile).*",
+   "memo": {
+    "recommendation": "bid",
+    "confidence": "medium",
+    "fit_score": 4,
+    "summary": "NOAA's Southeast Fisheries Science Center needs facility operations, maintenance, and repairs in Florida, Mississippi, and Texas; this is a non-binding market research notice with no contract commitment or award.",
+    "key_facts": [
+     {
+      "text": "Facility operations, maintenance, and repairs at NOAA's Southeast Fisheries Science Center in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX.",
+      "citations": [
+       "NOTICE",
+       "C3"
+      ]
+     },
+     {
+      "text": "Response deadline: December 9, 2026, at 2:00 PM Pacific Time.",
+      "citations": [
+       "NOTICE",
+       "C5"
+      ]
+     },
+     {
+      "text": "This is a Sources Sought notice, not a solicitation; no contract will be awarded, and no entitlement to payment arises.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "NAICS code: 561210; contractor must demonstrate OSHA and EPA compliance and ability to provide licensed/certified staff.",
+      "citations": [
+       "NOTICE",
+       "C3"
+      ]
+     }
+    ],
+    "reasons": [
+     {
+      "text": "This is a Sources Sought notice, not a solicitation, and does not commit the government to award a contract.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Brown Point is a woman-owned small business with relevant capabilities in facility maintenance and OSHA/EPA compliance.",
+      "citations": [
+       "PROFILE"
+      ]
+     },
+     {
+      "text": "Brown Point has demonstrated past performance in facility maintenance at federal sites, including electrical and lighting systems.",
+      "citations": [
+       "AWARD:1331L526F13OS1128",
+       "AWARD:1331L526F13OS1311"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "text": "No incumbent identified for SEFSC; past performance data for SEFSC sites is absent.",
+      "citations": [
+       "RESEARCH NOTES"
+      ]
+     },
+     {
+      "text": "No entitlement to payment or contract award arises from this notice; responses are not binding.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Response deadline is December 9, 2026; failure to respond by this date will result in no opportunity to participate in a future solicitation.",
+      "citations": [
+       "NOTICE",
+       "C5"
+      ]
+     }
+    ],
+    "competitor_view": [
+     {
+      "text": "Brown Point has a history of providing facility maintenance services at federal sites, including OSHA/EPA-compliant work like lighting control and electrical restoration, with recent awards totaling $36,252.",
+      "citations": [
+       "AWARD:1331L526F13OS1311",
+       "AWARD:1331L526F13OS1128"
+      ]
+     },
+     {
+      "text": "Elevated Technologies and Integriward have provided specialized maintenance at NIST, suggesting capability in technical facility operations.",
+      "citations": [
+       "AWARD:1333ND26FNB190280",
+       "AWARD:1333ND26FNB190260"
+      ]
+     },
+     {
+      "text": "Meridian Systems and Siemens have provided HVAC and automation maintenance at NOAA, indicating experience in facility operations and systems.",
+      "citations": [
+       "AWARD:1305M326C0023",
+       "AWARD:1305M326P0145"
+      ]
+     }
+    ],
+    "questions_for_contracting_officer": [
+     "Is there a current incumbent at NOAA's Southeast Fisheries Science Center for facility operations?",
+     "Will a formal solicitation follow this market research notice?",
+     "What are the key performance metrics and expected contract value range for this acquisition?"
+    ],
+    "missing_information": [
+     "No attachments reviewed",
+     "No past performance data for NOAA SEFSC sites",
+     "No incumbent identified for SEFSC facility operations"
+    ]
+   },
+   "citations": [
+    {
+     "section": "key_facts",
+     "claim": "Facility operations, maintenance, and repairs at NOAA's Southeast Fisheries Science Center in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX.",
+     "citations": [
+      "NOTICE",
+      "C3"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "Response deadline: December 9, 2026, at 2:00 PM Pacific Time.",
+     "citations": [
+      "NOTICE",
+      "C5"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "This is a Sources Sought notice, not a solicitation; no contract will be awarded, and no entitlement to payment arises.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "NAICS code: 561210; contractor must demonstrate OSHA and EPA compliance and ability to provide licensed/certified staff.",
+     "citations": [
+      "NOTICE",
+      "C3"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "This is a Sources Sought notice, not a solicitation, and does not commit the government to award a contract.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Brown Point is a woman-owned small business with relevant capabilities in facility maintenance and OSHA/EPA compliance.",
+     "citations": [
+      "PROFILE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Brown Point has demonstrated past performance in facility maintenance at federal sites, including electrical and lighting systems.",
+     "citations": [
+      "AWARD:1331L526F13OS1128",
+      "AWARD:1331L526F13OS1311"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No incumbent identified for SEFSC; past performance data for SEFSC sites is absent.",
+     "citations": [
+      "RESEARCH NOTES"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "RESEARCH NOTES"
+     ]
+    },
+    {
+     "section": "risks",
+     "claim": "No entitlement to payment or contract award arises from this notice; responses are not binding.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "Response deadline is December 9, 2026; failure to respond by this date will result in no opportunity to participate in a future solicitation.",
+     "citations": [
+      "NOTICE",
+      "C5"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Brown Point has a history of providing facility maintenance services at federal sites, including OSHA/EPA-compliant work like lighting control and electrical restoration, with recent awards totaling $36,252.",
+     "citations": [
+      "AWARD:1331L526F13OS1311",
+      "AWARD:1331L526F13OS1128"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Elevated Technologies and Integriward have provided specialized maintenance at NIST, suggesting capability in technical facility operations.",
+     "citations": [
+      "AWARD:1333ND26FNB190280",
+      "AWARD:1333ND26FNB190260"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Meridian Systems and Siemens have provided HVAC and automation maintenance at NOAA, indicating experience in facility operations and systems.",
+     "citations": [
+      "AWARD:1305M326C0023",
+      "AWARD:1305M326P0145"
+     ],
+     "status": "ok",
+     "invalid": []
+    }
+   ],
+   "requirements": [
+    {
+     "req_id": "R1",
+     "quote": "Only emailed responses will be accepted. Telephone responses are not solicited and will not be accepted. No solicitation exists at this time. This synopsis is not to be construed as commitment by the Government to award a contract, nor will the Government pay for the solicited information. Please\u63d0\u4ea4 ",
+     "chunk_id": "C5",
+     "category": "submission",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 99.66555183946488,
+     "verified": true
+    },
+    {
+     "req_id": "R2",
+     "quote": "Please submit your responses to the Contract Specialist, Novelle Key, at novelle.key@noaa.gov no later than December 9, 2026 at 2:00 PM Pacific Time. Each response shall be no more than eight (8) pages (excluding the cover page).",
+     "chunk_id": "C5",
+     "category": "submission",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R3",
+     "quote": "The contractor shall demonstrate their ability to provide licensed and/or certified staff as required by the PWS.",
+     "chunk_id": "C3",
+     "category": "eligibility",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R4",
+     "quote": "The contractor shall provide all labor, supervision, equipment, and materials (except as otherwise indicated) required for facility maintenance, facility operations, work order management, facility repairs, emergency responses, tenant support, hazardous waste safety services, and emergency repairsin",
+     "chunk_id": "C3",
+     "category": "technical",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 99.66666666666667,
+     "verified": true
+    },
+    {
+     "req_id": "R5",
+     "quote": "The contractor shall demonstrate their familiarity and ability to comply with Occupational Safety and Health Administration (OSHA) regulations and Environmental Protection Agency (EPA) regulations.",
+     "chunk_id": "C4",
+     "category": "compliance",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R6",
+     "quote": "Equivalent documented work experience is acceptable.",
+     "chunk_id": "C4",
+     "category": "eligibility",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    }
+   ],
+   "escalations": [
+    "Deadline in 9 days",
+    "1 memo statements failed the citation check"
+   ],
+   "tool_trace": [
+    {
+     "tool": "read_notice",
+     "input": {
+      "start": 1,
+      "count": 8
+     },
+     "error": false,
+     "chars": 4891
+    },
+    {
+     "tool": "search_notice",
+     "input": {
+      "query": "incumbent contractor facility operations maintenance NOAA SEFSC"
+     },
+     "error": false,
+     "chars": 3456
+    },
+    {
+     "tool": "award_history",
+     "input": {
+      "naics": "561210",
+      "same_agency": true,
+      "keywords": [
+       "facility operations",
+       "maintenance",
+       "NOAA SEFSC"
+      ]
+     },
+     "error": false,
+     "chars": 3504
+    },
+    {
+     "tool": "company_profile",
+     "input": {},
+     "error": false,
+     "chars": 978
+    }
+   ],
+   "chunks": [
+    {
+     "chunk_id": "C1",
+     "source": "SAM.gov notice description",
+     "text": "SOURCES SOUGHT NOTICE FOR FACILITY OPERATIONS, MAINTENANCE, AND REPAIR SERVICES This notice is not a solicitation and is being used for the purpose of market research only. This is not a Request for Quote (RFQ), Invitation for Bid (IFB), Request for Proposal (RFP), Request for Application (RFA) or announcement of a solicitation, and does not assume the Government will award a contract or proceed with any of the above solicitation efforts in the near future. This request is for information purposes only and does not constitute a commitment, implied or otherwise, that a procurement action will be issued or awarded. No entitlement to payment of direct or indirect cost or charges by the Government will arise as a result of the submission of information. All information considered proprietary shall be marked accordingly."
+    },
+    {
+     "chunk_id": "C2",
+     "source": "SAM.gov notice description",
+     "text": "The Government shall not be liable for or suffer any consequential damages for improperly identified proprietary information. Properly identified proprietary information will be safeguarded in accordance with federal regulations. The purpose of this announcement is solely to gather information from the marketplace, and any responses received will be used to inform potential acquisition strategies and to support a determination about whether or not to set-aside the acquisition. Any responses received will neither be considered an offer by the responding party nor returned to the responding party. No telephone inquiries will be accepted, and requests for solicitation packages will not be honored at this time as no solicitation has been prepared. PROJECT SUMMARY:"
+    },
+    {
+     "chunk_id": "C3",
+     "source": "SAM.gov notice description",
+     "text": "The National Oceanic and Atmospheric Administration (NOAA) Fisheries, Southeast Fisheries Science Center (SEFSC) has a need for facility operations, maintenance, and repair services in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX. A draft Performance Work Statement (PWS) is attached for reference only; the final PWS may change. The contractor shall provide all labor, supervision, equipment, and materials (except as otherwise indicated) required for facility maintenance, facility operations, work order management, facility repairs, emergency responses, tenant support, hazardous waste safety services, and emergency repairs in accordance with the PWS. The anticipated NAICS code is 561210 Facilities Support Services. The contractor shall demonstrate their ability to provide licensed and/or certified staff as required by the PWS."
+    },
+    {
+     "chunk_id": "C4",
+     "source": "SAM.gov notice description",
+     "text": "Equivalent documented work experience is acceptable. The contractor shall demonstrate their familiarity and ability to comply with Occupational Safety and Health Administration (OSHA) regulations and Environmental Protection Agency (EPA) regulations. INFORMATION REQUESTED: NOAA may utilize responses to this notice to conduct additional market research. Information obtained from this notice, and any subsequent communication with vendors, may be utilized to assist NOAA in developing a formal solicitation. Please include the following: Name and address of firm Point of contact \ufffd address, phone number, and email address Size of business (e.g. small, 8(a) program small disadvantaged business, woman owned, etc.) Experiences that are applicable to the scope of the PWS Indication of if your company is likely to offer, should a solicitation arise from this market research SUBMITTAL REQUIREMENTS:"
+    },
+    {
+     "chunk_id": "C5",
+     "source": "SAM.gov notice description",
+     "text": "Only emailed responses will be accepted. Telephone responses are not solicited and will not be accepted. No solicitation exists at this time. This synopsis is not to be construed as commitment by the Government to award a contract, nor will the Government pay for the solicited information. Please submit your responses to the Contract Specialist, Novelle Key, at novelle.key@noaa.gov no later than December 9, 2026 at 2:00 PM Pacific Time. Each response shall be no more than eight (8) pages (excluding the cover page)."
+    }
+   ],
+   "awards": [
+    {
+     "internal_id": 362598971,
+     "Award ID": "1331L526F13OS1310",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 473576.97,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2027-07-23",
+     "End Date": "2027-10-04",
+     "Description": "INSTALLATION",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1310_1301_1331L526A13OS0007_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1310_1301_1331L526A13OS0007_1301"
+    },
+    {
+     "internal_id": 361643890,
+     "Award ID": "1331L526F13OS1225",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 381603.97,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2027-05-21",
+     "End Date": "2027-06-30",
+     "Description": "INSTALLATIONS SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1225_1301_1331L526A13OS0007_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1225_1301_1331L526A13OS0007_1301"
+    },
+    {
+     "internal_id": 361462027,
+     "Award ID": "1331L526F13OS1213",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 17844.02,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2027-05-21",
+     "End Date": "2027-08-31",
+     "Description": "INSTALLATION SERVICES.",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1213_1301_1331L526A13OS0007_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1213_1301_1331L526A13OS0007_1301"
+    },
+    {
+     "internal_id": 362649606,
+     "Award ID": "1333ND26FNB190280",
+     "Recipient Name": "ELEVATED TECHNOLOGIES SERVICES, LLC",
+     "Award Amount": 556100.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Institute of Standards and Technology",
+     "Start Date": "2026-10-01",
+     "End Date": "2027-09-30",
+     "Description": "SITE WIDE ELEVATOR MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_1333ND26FNB190280_1341_47QSHA19D005X_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1333ND26FNB190280_1341_47QSHA19D005X_4732"
+    },
+    {
+     "internal_id": 362491507,
+     "Award ID": "1333ND26PNB190492",
+     "Recipient Name": "PERGRAVIS LLC",
+     "Award Amount": 7745.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Institute of Standards and Technology",
+     "Start Date": "2026-10-01",
+     "End Date": "2027-09-30",
+     "Description": "OU19-FY26-434-NEW UPS PM AND REPAIR, NIST, BOULDER, CO",
+     "generated_internal_id": "CONT_AWD_1333ND26PNB190492_1341_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1333ND26PNB190492_1341_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 362649537,
+     "Award ID": "1331L526F13OS1317",
+     "Recipient Name": "SUSTAINABLE FACILITIES MANAGEMENT SERVICES, LLC",
+     "Award Amount": 18680.48,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-09-30",
+     "End Date": "2027-03-31",
+     "Description": "INSTALL AND INTEGRATE A CENTRALIZED ARCHITECTURAL LIGHTING CONTROL SYSTEM",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1317_1301_47QSHA22D0007_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1317_1301_47QSHA22D0007_4732"
+    },
+    {
+     "internal_id": 362598972,
+     "Award ID": "1331L526F13OS1311",
+     "Recipient Name": "BROWN POINT FACILITY MANAGEMENT SOLUTIONS, LLC",
+     "Award Amount": 14012.5,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-09-30",
+     "End Date": "2027-03-31",
+     "Description": "LUTRON LIGHTNING CONTROL SERVER",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1311_1301_47QSHA21D002K_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1311_1301_47QSHA21D002K_4732"
+    },
+    {
+     "internal_id": 362228896,
+     "Award ID": "1331L526F13OS1280",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 111163.87,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-09-30",
+     "End Date": "2027-09-29",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1280_1301_1331L526A13OS0007_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1280_1301_1331L526A13OS0007_1301"
+    },
+    {
+     "internal_id": 362170167,
+     "Award ID": "1331L526F13OS1267",
+     "Recipient Name": "SUSTAINABLE FACILITIES MANAGEMENT SERVICES, LLC",
+     "Award Amount": 58190.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-09-30",
+     "End Date": "2027-03-31",
+     "Description": "ELECTRICAL SERVICES FOR THE SAFE REMOVAL AND REPLACEMENT OF TWO OUTDATED AND HAZARDOUS FEDERAL PACIFIC ELECTRICAL PANELS.",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1267_1301_47QSHA22D0007_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1267_1301_47QSHA22D0007_4732"
+    },
+    {
+     "internal_id": 362599018,
+     "Award ID": "1333ND26FNB190260",
+     "Recipient Name": "INTEGRIWARD, LLC",
+     "Award Amount": 66549.44,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Institute of Standards and Technology",
+     "Start Date": "2026-09-22",
+     "End Date": "2027-09-21",
+     "Description": "WINDOW FACADE MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_1333ND26FNB190260_1341_GS21F176AA_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1333ND26FNB190260_1341_GS21F176AA_4732"
+    },
+    {
+     "internal_id": 362013153,
+     "Award ID": "1305M326C0023",
+     "Recipient Name": "MERIDIAN SYSTEMS, INCORPORATED",
+     "Award Amount": 123172.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2026-09-12",
+     "End Date": "2027-09-11",
+     "Description": "AUKE BAY LABORATORIES - AUTOMATED LOGIC BUILDING AUTOMATION SYSTEM (BAS) MONITORING, MAINTENANCE, AND REPAIR. (OR-FY26-01267 APPROVAL ON 3/19/26).",
+     "generated_internal_id": "CONT_AWD_1305M326C0023_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M326C0023_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 361742045,
+     "Award ID": "1305M326P0145",
+     "Recipient Name": "SIEMENS INDUSTRY INC",
+     "Award Amount": 31728.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2026-09-01",
+     "End Date": "2027-08-31",
+     "Description": "SIEMENS COMPREHENSIVE MAINTENANCE PROGRAM ON THE SIEMENS DESIGO CC HVAC BAS/ENERGY MANAGEMENT CONTROL SYSTEM (EMCS) LOCATED AT THE NOAA MISSISSIPPI LABORATORY",
+     "generated_internal_id": "CONT_AWD_1305M326P0145_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M326P0145_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 361119375,
+     "Award ID": "1331L526F13OS1193",
+     "Recipient Name": "QUALITY ELEVATOR CO., LLC",
+     "Award Amount": 949560.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-08-05",
+     "End Date": "2027-08-04",
+     "Description": "ELEVATOR MAINTENANCE SUPPORT SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1193_1301_47QSHA21D001D_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1193_1301_47QSHA21D001D_4732"
+    },
+    {
+     "internal_id": 359070057,
+     "Award ID": "1331L526F13OS1138",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 54392.21,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-12-30",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1138_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1138_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 360076790,
+     "Award ID": "1305M326C0015",
+     "Recipient Name": "SMNC SOLUTIONS, LLC",
+     "Award Amount": 1407678.92,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2026-07-07",
+     "End Date": "2027-07-06",
+     "Description": "NWFSC FACILITY OPERATIONS, MAINTENANCE, AND REPAIR SERVICES. OR APPROVAL OR-FY26-00963.",
+     "generated_internal_id": "CONT_AWD_1305M326C0015_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M326C0015_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 359935098,
+     "Award ID": "1331L526F13OS1160",
+     "Recipient Name": "U.S. ELECTRICAL TESTING, LLC",
+     "Award Amount": 1064404.78,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-07-01",
+     "End Date": "2031-06-30",
+     "Description": "ELECTRICAL EQUIPMENT AND GENERATOR MAINTENANCE.",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1160_1301_47QSMS24D0077_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1160_1301_47QSMS24D0077_4732"
+    },
+    {
+     "internal_id": 277627046,
+     "Award ID": "1331L525F13OS1217",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 97795.25,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-06-19",
+     "End Date": "2026-06-19",
+     "Description": "TRASH REMOVAL AND DEBRIS DISPOSAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L525F13OS1217_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L525F13OS1217_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 359008231,
+     "Award ID": "1331L526F13OS1136",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 105509.65,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-06-15",
+     "End Date": "2027-04-30",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1136_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1136_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 359008230,
+     "Award ID": "1331L526F13OS1134",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 12782.36,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-06-08",
+     "End Date": "2026-06-16",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1134_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1134_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 358869172,
+     "Award ID": "1331L526F13OS1128",
+     "Recipient Name": "BROWN POINT FACILITY MANAGEMENT SOLUTIONS, LLC",
+     "Award Amount": 22250.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-06-01",
+     "End Date": "2026-11-30",
+     "Description": "BRONZE RESTORATION",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1128_1301_47QSHA21D002K_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1128_1301_47QSHA21D002K_4732"
+    },
+    {
+     "internal_id": 357493715,
+     "Award ID": "1331L526F13OS1100",
+     "Recipient Name": "MEDIA PLUMBING & HEATING INC",
+     "Award Amount": 295304.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-05-01",
+     "End Date": "2031-01-31",
+     "Description": "FIRE ALARM MAINTENANCE AND SUPPORT SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1100_1301_47QSHA23D001F_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1100_1301_47QSHA23D001F_4732"
+    },
+    {
+     "internal_id": 360162677,
+     "Award ID": "1331L526F13OS1105",
+     "Recipient Name": "BROWN POINT FACILITY MANAGEMENT SOLUTIONS, LLC",
+     "Award Amount": 197211.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-04-29",
+     "End Date": "2031-04-29",
+     "Description": "AUTOMATIC DOOR MAINTENANCE",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS1105_1301_47QSHA21D002K_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS1105_1301_47QSHA21D002K_4732"
+    },
+    {
+     "internal_id": 357308574,
+     "Award ID": "1331L526F13OS0183",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 16160.39,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-04-20",
+     "End Date": "2026-12-30",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS0183_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS0183_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 356756845,
+     "Award ID": "1331L526P13OS0014",
+     "Recipient Name": "EAGLE MAT & FLOOR PRODUCTS INC",
+     "Award Amount": 4843.8,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-04-01",
+     "End Date": "2027-03-31",
+     "Description": "ELEVATOR MAT CLEANING SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526P13OS0014_1301_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526P13OS0014_1301_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 356734639,
+     "Award ID": "1331L526F13OS0113",
+     "Recipient Name": "BROWN POINT FACILITY MANAGEMENT SOLUTIONS, LLC",
+     "Award Amount": 385759.25,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-04-01",
+     "End Date": "2031-03-31",
+     "Description": "TRADE SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS0113_1301_47QSHA19D000N_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS0113_1301_47QSHA19D000N_4732"
+    },
+    {
+     "internal_id": 356718645,
+     "Award ID": "1331L526F13OS0086",
+     "Recipient Name": "GCR-DEAN LLC",
+     "Award Amount": 528777.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-04-01",
+     "End Date": "2026-09-30",
+     "Description": "ELECTRICAL FEEDER REPAIR SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS0086_1301_47QSHA19D000T_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS0086_1301_47QSHA19D000T_4732"
+    },
+    {
+     "internal_id": 354913805,
+     "Award ID": "1331L526F13OS0062",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 35162.94,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-02-09",
+     "End Date": "2026-03-20",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS0062_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS0062_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 354716982,
+     "Award ID": "1331L526F13OS0059",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 49608.48,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-02-02",
+     "End Date": "2026-09-13",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS0059_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS0059_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 354304238,
+     "Award ID": "1331L526F13OS0048",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 89916.37,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2026-02-02",
+     "End Date": "2026-03-31",
+     "Description": "INSTALLATION",
+     "generated_internal_id": "CONT_AWD_1331L526F13OS0048_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13OS0048_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 277627030,
+     "Award ID": "1331L525F13OS1171",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 85513.25,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2025-12-19",
+     "End Date": "2026-02-27",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L525F13OS1171_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L525F13OS1171_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 277651229,
+     "Award ID": "1333ND25CNB190030",
+     "Recipient Name": "PERGRAVIS LLC",
+     "Award Amount": 979867.69,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Institute of Standards and Technology",
+     "Start Date": "2025-10-01",
+     "End Date": "2027-09-30",
+     "Description": "[OU19-25-NEW-026] 1333ND25CNB190030 SITEWIDE UPS PMS AND REPAIRS, NIST, GAITHERSBURG, MD.",
+     "generated_internal_id": "CONT_AWD_1333ND25CNB190030_1341_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1333ND25CNB190030_1341_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277593642,
+     "Award ID": "1305M325F0135",
+     "Recipient Name": "BROWN POINT FACILITY MANAGEMENT SOLUTIONS, LLC",
+     "Award Amount": 48759.12,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2025-10-01",
+     "End Date": "2026-09-30",
+     "Description": "SUPPORT AND MAINTENANCE, ALONG WITH A PREVENTATIVE MAINTENANCE CONTRACT ON OUR THREE (3) MISSION-CRITICAL CATERPILLAR GENERATORS, TWO (2) AUTOMATIC TRANSFER SWITCHES, AND ONE (1) PARALLELING SWITCH GEAR.",
+     "generated_internal_id": "CONT_AWD_1305M325F0135_1330_47QSHA19D000N_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M325F0135_1330_47QSHA19D000N_4732"
+    },
+    {
+     "internal_id": 277593514,
+     "Award ID": "1305M325C0037",
+     "Recipient Name": "BROWN POINT FACILITY MANAGEMENT SOLUTIONS, LLC",
+     "Award Amount": 1124659.44,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2025-09-30",
+     "End Date": "2027-05-29",
+     "Description": "OR-25-03087 APPROVED ON 08/11/2025. NORTHEAST FISHERIES SCIENCE CENTER (NEFSC) FACILITY MAINTENANCE SUPPORT SERVICES",
+     "generated_internal_id": "CONT_AWD_1305M325C0037_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M325C0037_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277593921,
+     "Award ID": "1305M325P0220",
+     "Recipient Name": "DELONG PLUMBING TWO, INC.",
+     "Award Amount": 13708.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2025-08-11",
+     "End Date": "2025-09-30",
+     "Description": "SERVICES FOR REPAIRS AND MAINTENANCE ON THE LIFT STATION SYSTEM AT WEATHER FORECAST OFFICE SPRINGFIELD, MO",
+     "generated_internal_id": "CONT_AWD_1305M325P0220_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M325P0220_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277626794,
+     "Award ID": "1331L525F13OS0099",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 61343.12,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2025-08-08",
+     "End Date": "2025-09-05",
+     "Description": "FACILITIES SUPPORT",
+     "generated_internal_id": "CONT_AWD_1331L525F13OS0099_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L525F13OS0099_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 277626779,
+     "Award ID": "1331L525F13OS0081",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 154048.4,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2025-08-08",
+     "End Date": "2025-08-18",
+     "Description": "FACILITIES SUPPORT",
+     "generated_internal_id": "CONT_AWD_1331L525F13OS0081_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L525F13OS0081_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 277626819,
+     "Award ID": "1331L525F13OS0139",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 7162.51,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2025-08-01",
+     "End Date": "2025-11-03",
+     "Description": "INSTALLATION SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L525F13OS0139_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L525F13OS0139_1301_1331L521A13OS0019_1301"
+    },
+    {
+     "internal_id": 277593915,
+     "Award ID": "1305M325P0210",
+     "Recipient Name": "DESIGN MECHANICAL INC",
+     "Award Amount": 7765.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2025-07-29",
+     "End Date": "2025-08-26",
+     "Description": "SERVICES FOR EMERGENCY MAINTENANCE ON THE AWC LIEBERT COMPUTER ROOM AIR CONDITIONING (CRAC) UNIT",
+     "generated_internal_id": "CONT_AWD_1305M325P0210_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M325P0210_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277587646,
+     "Award ID": "1305M225P0089",
+     "Recipient Name": "ARK CONSTRUCTION MANAGEMENT LLC",
+     "Award Amount": 2158446.88,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2025-07-01",
+     "End Date": "2027-06-30",
+     "Description": "PROVIDE FACILITIES OPERATIONS SUPPORT SERVICES FOR ALL NCCOS LOCATIONS. OR-25-00065 APPROVED.",
+     "generated_internal_id": "CONT_AWD_1305M225P0089_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M225P0089_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277626812,
+     "Award ID": "1331L525F13OS0122",
+     "Recipient Name": "INSTALLATION SERVICES LLC",
+     "Award Amount": 16000.71,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "Office of the Secretary",
+     "Start Date": "2025-06-20",
+     "End Date": "2026-06-19",
+     "Description": "FACILITY MAINTENANCE AND REPAIR SERVICES",
+     "generated_internal_id": "CONT_AWD_1331L525F13OS0122_1301_1331L521A13OS0019_1301",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1331L525F13OS0122_1301_1331L521A13OS0019_1301"
+    }
+   ]
+  },
+  {
+   "notice": {
+    "notice_id": "2c8dba20464448b7b30c5a532f0eccb2",
+    "title": "Facility Janitorial, Grounds, and Pest Management Services for NOAA's Southeast Fisheries Science Center",
+    "solicitation_number": "REQUIREMENTS-27-0082-3",
+    "department": "COMMERCE, DEPARTMENT OF",
+    "cgac": "013",
+    "sub_tier": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+    "office": "DEPT OF COMMERCE NOAA",
+    "posted_date": "2026-11-25 17:11:26",
+    "notice_type": "Sources Sought",
+    "base_type": "Sources Sought",
+    "set_aside_code": "",
+    "set_aside": "",
+    "response_deadline": "2026-12-09T14:00:00-08:00",
+    "naics": "561210",
+    "psc": "",
+    "pop_city": "Galveston",
+    "pop_state": "TX",
+    "pop_country": "USA",
+    "active": "Yes",
+    "link": "https://sam.gov/workspace/contract/opp/2c8dba20464448b7b30c5a532f0eccb2/view",
+    "description": "SOURCES SOUGHT NOTICE FOR FACILITY JANITORIAL, GROUNDSKEEPING, AND PEST MANAGEMENT SERVICES This notice is not a solicitation and is being used for the purpose of market research only. This is not a Request for Quote (RFQ), Invitation for Bid (IFB), Request for Proposal (RFP), Request for Application (RFA) or announcement of a solicitation, and does not assume the Government will award a contract or proceed with any of the above solicitation efforts in the near future. This request is for information purposes only and does not constitute a commitment, implied or otherwise, that a procurement action will be issued or awarded. No entitlement to payment of direct or indirect cost or charges by the Government will arise as a result of the submission of information. All information considered proprietary shall be marked accordingly. The Government shall not be liable for or suffer any consequential damages for improperly identified proprietary information. Properly identified proprietary information will be safeguarded in accordance with federal regulations. The purpose of this announcement is solely to gather information from the marketplace, and any responses received will be used to inform potential acquisition strategies and to support a determination about whether or not to set-aside the acquisition. Any responses received will neither be considered an offer by the responding party nor returned to the responding party. No telephone inquiries will be accepted, and requests for solicitation packages will not be honored at this time as no solicitation has been prepared. PROJECT SUMMARY: The National Oceanic and Atmospheric Administration (NOAA) Fisheries, Southeast Fisheries Science Center (SEFSC) has a need for facility janitorial, groundskeeping, and pest management services in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX. A draft Performance Work Statement (PWS) is attached for reference only; the final PWS may change. The contractor shall provide all labor, supervision, equipment, and materials (except as otherwise indicated) required for facility grounds maintenance, pest management, and comprehensive janitorial services in accordance with the PWS. The anticipated NAICS code is 561210 Facilities Support Services. The contractor shall demonstrate their ability to provide licensed and/or certified staff as required by the PWS. Equivalent documented work experience is acceptable. The contractor shall demonstrate their familiarity and ability to comply with Occupational Safety and Health Administration (OSHA) regulations and Environmental Protection Agency (EPA) regulations. INFORMATION REQUESTED: NOAA may utilize responses to this notice to conduct additional market research. Information obtained from this notice, and any subsequent communication with vendors, may be utilized to assist NOAA in developing a formal solicitation. Please include the following: Name and address of firm Point of contact \ufffd address, phone number, and email address Size of business (e.g. small, 8(a) program small disadvantaged business, woman owned, etc.) Experiences that are applicable to the scope of the PWS Indication of if your company is likely to offer, should a solicitation arise from this market research SUBMITTAL REQUIREMENTS: Only emailed responses will be accepted. Telephone responses are not solicited and will not be accepted. No solicitation exists at this time. This synopsis is not to be construed as commitment by the Government to award a contract, nor will the Government pay for the solicited information. Please submit your responses to the Contract Specialist, Novelle Key, at novelle.key@noaa.gov no later than December 9, 2026 at 2:00 PM Pacific Time. Each response shall be no more than eight (8) pages (excluding the cover page).",
+    "n_versions": 1
+   },
+   "triage": {
+    "notice_id": "2c8dba20464448b7b30c5a532f0eccb2",
+    "title": "Facility Janitorial, Grounds, and Pest Management Services for NOAA's Southeast Fisheries Science Center",
+    "similarity": 0.04981326562615417,
+    "work_location": "Galveston, TX",
+    "location_in_company_area": "unknown",
+    "set_aside_eligible": "not_applicable",
+    "work_matches_capabilities": "yes",
+    "sole_source_to_other_firm": false,
+    "reasons": [
+     "Work location in Galveston, TX is outside the company's stated service area (New England and nationwide, but no states listed)",
+     "Company is women-owned and has WOSB certification, but no set-aside applies",
+     "NAICS code 561210 matches company's capabilities"
+    ],
+    "fit_score": 4,
+    "disqualifiers": [],
+    "decision": "investigate"
+   },
+   "notes": "- **Scope**: Facility janitorial, groundskeeping, and pest management services at NOAA SEFSC locations (Panama City, FL; Miami, FL; Pascagoula, MS; Galveston, TX) under NAICS 561210 (Facilities Support Services).  \n- **Eligibility**: Open to all firms; small business, 8(a), WOSB, or other set-aside eligible; must demonstrate licensed/certified staff and compliance with OSHA/EPA regulations.  \n- **Deadlines**: Responses due by December 9, 2026, 2:00 PM Pacific Time; no solicitation exists yet; responses are for market research only.  \n- **Evaluation factors**: Work experience, ability to provide licensed/certified staff, compliance with OSHA/EPA, and demonstrated capability in similar services.  \n- **Competitive landscape**: AHTNA Environmental, Inc. (2 awards, $3.6M total) and PDO-AIT JV LLC (1 award, $3.1M) are top recipients; GENCO and NINETY FIVE SOUTH have multiple awards; median award is $108K.  \n- **Price range**: Based on past awards, median is $108K; top award is $3.1M (PDO-AIT JV), but likely not for SEFSC; smaller contracts (e.g., $37K\u2013$128K) are common.  \n- **Risks**: No formal solicitation exists; responses are not binding; no entitlement to payment; market research only; no assurance of future award.  \n- **Open questions for the contracting officer**: Whether a formal solicitation will follow; if SEFSC will set-aside awards; if past performance at NOAA or similar agencies will be prioritized; if the draft PWS will be finalized and shared.  \n\n*Note: Attachments not available; company profile for Brown Point Facility Management Solutions, LLC (WOSB) shows relevant capabilities and past performance at NOAA, FEMA, and FBI facilities.*",
+   "memo": {
+    "recommendation": "bid",
+    "confidence": "high",
+    "fit_score": 5,
+    "summary": "NOAA's Southeast Fisheries Science Center needs janitorial, groundskeeping, and pest management services in Florida, Mississippi, and Texas; no contract will be awarded based on this notice, and no payment is guaranteed.",
+    "key_facts": [
+     {
+      "text": "Facility janitorial, groundskeeping, and pest management services at NOAA SEFSC in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX, under NAICS 561210.",
+      "citations": [
+       "NOTICE",
+       "C3"
+      ]
+     },
+     {
+      "text": "Response deadline is December 9, 2026, at 2:00 PM Pacific Time; only emailed responses accepted.",
+      "citations": [
+       "NOTICE",
+       "C5"
+      ]
+     },
+     {
+      "text": "This is a Sources Sought notice, not a solicitation, and does not constitute a commitment to award a contract or proceed with a formal solicitation.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Contractor must demonstrate ability to provide licensed and certified staff and compliance with OSHA and EPA regulations.",
+      "citations": [
+       "NOTICE",
+       "C4"
+      ]
+     }
+    ],
+    "reasons": [
+     {
+      "text": "This is a Sources Sought notice, not a solicitation, and does not commit the government to award a contract.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Brown Point is a WOSB, eligible for set-aside, and has relevant past performance at NOAA, FEMA, and FBI facilities.",
+      "citations": [
+       "PROFILE",
+       "certifications"
+      ]
+     },
+     {
+      "text": "Past NOAA awards show a market for smaller janitorial services, suggesting potential for a smaller contract.",
+      "citations": [
+       "AWARD:1305M226F0364",
+       "AWARD:1305M226F0140"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "text": "No entitlement to payment or contract award arises from this notice.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Responses are not binding and will not be returned or considered an offer.",
+      "citations": [
+       "NOTICE",
+       "C5"
+      ]
+     },
+     {
+      "text": "No formal solicitation exists; no assurance of future award; market research only.",
+      "citations": [
+       "RESEARCH NOTES"
+      ]
+     }
+    ],
+    "competitor_view": [
+     {
+      "text": "AHTNA Environmental, Inc. and PDO-AIT JV LLC have significant past performance at NOAA, with AHTNA having two awards totaling $3.6M and PDO-AIT having one award of $3.1M; GENCO and NINETY FIVE SOUTH have multiple awards, with median award $",
+      "citations": [
+       "AWARD:1305M322FNFFN0184",
+       "AWARD:1305M223PNWWG0141",
+       "AWARD:1332KP23FNAAA0040"
+      ]
+     },
+     {
+      "text": "Marfran Cleaning LLC and Hamhed LLC have held smaller NOAA janitorial contracts, with awards ranging from $10K to $38K, indicating a market for smaller-scale services.",
+      "citations": [
+       "AWARD:1305M226F0364",
+       "AWARD:1305M226F0140",
+       "AWARD:1333BJ26F00052005"
+      ]
+     },
+     {
+      "text": "PDO-AIT JV and GENCO have held large contracts at NOAA, suggesting potential for larger-scale or specialized services, though not necessarily for SEFSC.",
+      "citations": [
+       "AWARD:1305M423CNAAJ0007",
+       "AWARD:1305M322FNFFN0184"
+      ]
+     }
+    ],
+    "questions_for_contracting_officer": [
+     "Will a formal solicitation follow this market research?",
+     "Will the SEFSC set-aside awards for small businesses or women-owned firms?",
+     "Will the draft PWS be finalized and shared with vendors?"
+    ],
+    "missing_information": [
+     "Attachments not reviewed",
+     "No formal solicitation exists",
+     "No draft Performance Work Statement (PWS) available for review"
+    ]
+   },
+   "citations": [
+    {
+     "section": "key_facts",
+     "claim": "Facility janitorial, groundskeeping, and pest management services at NOAA SEFSC in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX, under NAICS 561210.",
+     "citations": [
+      "NOTICE",
+      "C3"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "Response deadline is December 9, 2026, at 2:00 PM Pacific Time; only emailed responses accepted.",
+     "citations": [
+      "NOTICE",
+      "C5"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "This is a Sources Sought notice, not a solicitation, and does not constitute a commitment to award a contract or proceed with a formal solicitation.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "Contractor must demonstrate ability to provide licensed and certified staff and compliance with OSHA and EPA regulations.",
+     "citations": [
+      "NOTICE",
+      "C4"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "This is a Sources Sought notice, not a solicitation, and does not commit the government to award a contract.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Brown Point is a WOSB, eligible for set-aside, and has relevant past performance at NOAA, FEMA, and FBI facilities.",
+     "citations": [
+      "PROFILE",
+      "certifications"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "certifications"
+     ]
+    },
+    {
+     "section": "reasons",
+     "claim": "Past NOAA awards show a market for smaller janitorial services, suggesting potential for a smaller contract.",
+     "citations": [
+      "AWARD:1305M226F0364",
+      "AWARD:1305M226F0140"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No entitlement to payment or contract award arises from this notice.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "Responses are not binding and will not be returned or considered an offer.",
+     "citations": [
+      "NOTICE",
+      "C5"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No formal solicitation exists; no assurance of future award; market research only.",
+     "citations": [
+      "RESEARCH NOTES"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "RESEARCH NOTES"
+     ]
+    },
+    {
+     "section": "competitor_view",
+     "claim": "AHTNA Environmental, Inc. and PDO-AIT JV LLC have significant past performance at NOAA, with AHTNA having two awards totaling $3.6M and PDO-AIT having one award of $3.1M; GENCO and NINETY FIVE SOUTH have multiple awards, with median award $",
+     "citations": [
+      "AWARD:1305M322FNFFN0184",
+      "AWARD:1305M223PNWWG0141",
+      "AWARD:1332KP23FNAAA0040"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Marfran Cleaning LLC and Hamhed LLC have held smaller NOAA janitorial contracts, with awards ranging from $10K to $38K, indicating a market for smaller-scale services.",
+     "citations": [
+      "AWARD:1305M226F0364",
+      "AWARD:1305M226F0140",
+      "AWARD:1333BJ26F00052005"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "PDO-AIT JV and GENCO have held large contracts at NOAA, suggesting potential for larger-scale or specialized services, though not necessarily for SEFSC.",
+     "citations": [
+      "AWARD:1305M423CNAAJ0007",
+      "AWARD:1305M322FNFFN0184"
+     ],
+     "status": "ok",
+     "invalid": []
+    }
+   ],
+   "requirements": [
+    {
+     "req_id": "R1",
+     "quote": "Please submit your responses to the Contract Specialist, Novelle Key, at novelle.key@noaa.gov no later than December 9, 2026 at 2:00 PM Pacific Time. Each response shall be no more than eight (8) pages (excluding the cover page).",
+     "chunk_id": "C5",
+     "category": "submission",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R2",
+     "quote": "Only emailed responses will be accepted.",
+     "chunk_id": "C4",
+     "category": "submission",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R3",
+     "quote": "The contractor shall demonstrate their ability to provide licensed and/or certified staff as required by the PWS. Equivalent documented work experience is acceptable.",
+     "chunk_id": "C3",
+     "category": "eligibility",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 100.0,
+     "verified": true
+    },
+    {
+     "req_id": "R4",
+     "quote": "The contractor shall demonstrate their familiarity and ability to comply with Occupational Safety and Health Administration (OSHA) regulations and Environmental Protection Agency (EPA) regulations.",
+     "chunk_id": "C3",
+     "category": "compliance",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 55.09641873278237,
+     "verified": false
+    },
+    {
+     "req_id": "R5",
+     "quote": "The contractor shall demonstrate their familiarity and ability to comply with Occupational Safety and Health Administration (OSHA) regulations and Environmental Protection Agency (EPA) regulations.",
+     "chunk_id": "C3",
+     "category": "eligibility",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 55.09641873278237,
+     "verified": false
+    }
+   ],
+   "escalations": [
+    "Deadline in 9 days",
+    "2 memo statements failed the citation check",
+    "2 requirements could not be matched to the source text"
+   ],
+   "tool_trace": [
+    {
+     "tool": "read_notice",
+     "input": {
+      "start": 1,
+      "count": 8
+     },
+     "error": false,
+     "chars": 4837
+    },
+    {
+     "tool": "search_notice",
+     "input": {
+      "query": "incumbent contractor for facility janitorial or grounds services at NOAA SEFSC"
+     },
+     "error": false,
+     "chars": 3389
+    },
+    {
+     "tool": "award_history",
+     "input": {
+      "naics": "561210",
+      "same_agency": true,
+      "keywords": [
+       "janitorial",
+       "grounds",
+       "pest management",
+       "NOAA SEFSC"
+      ]
+     },
+     "error": false,
+     "chars": 4040
+    },
+    {
+     "tool": "company_profile",
+     "input": {},
+     "error": false,
+     "chars": 978
+    }
+   ],
+   "chunks": [
+    {
+     "chunk_id": "C1",
+     "source": "SAM.gov notice description",
+     "text": "SOURCES SOUGHT NOTICE FOR FACILITY JANITORIAL, GROUNDSKEEPING, AND PEST MANAGEMENT SERVICES This notice is not a solicitation and is being used for the purpose of market research only. This is not a Request for Quote (RFQ), Invitation for Bid (IFB), Request for Proposal (RFP), Request for Application (RFA) or announcement of a solicitation, and does not assume the Government will award a contract or proceed with any of the above solicitation efforts in the near future. This request is for information purposes only and does not constitute a commitment, implied or otherwise, that a procurement action will be issued or awarded. No entitlement to payment of direct or indirect cost or charges by the Government will arise as a result of the submission of information. All information considered proprietary shall be marked accordingly."
+    },
+    {
+     "chunk_id": "C2",
+     "source": "SAM.gov notice description",
+     "text": "The Government shall not be liable for or suffer any consequential damages for improperly identified proprietary information. Properly identified proprietary information will be safeguarded in accordance with federal regulations. The purpose of this announcement is solely to gather information from the marketplace, and any responses received will be used to inform potential acquisition strategies and to support a determination about whether or not to set-aside the acquisition. Any responses received will neither be considered an offer by the responding party nor returned to the responding party. No telephone inquiries will be accepted, and requests for solicitation packages will not be honored at this time as no solicitation has been prepared. PROJECT SUMMARY:"
+    },
+    {
+     "chunk_id": "C3",
+     "source": "SAM.gov notice description",
+     "text": "The National Oceanic and Atmospheric Administration (NOAA) Fisheries, Southeast Fisheries Science Center (SEFSC) has a need for facility janitorial, groundskeeping, and pest management services in Panama City, FL; Miami, FL; Pascagoula, MS; and Galveston, TX. A draft Performance Work Statement (PWS) is attached for reference only; the final PWS may change. The contractor shall provide all labor, supervision, equipment, and materials (except as otherwise indicated) required for facility grounds maintenance, pest management, and comprehensive janitorial services in accordance with the PWS. The anticipated NAICS code is 561210 Facilities Support Services. The contractor shall demonstrate their ability to provide licensed and/or certified staff as required by the PWS. Equivalent documented work experience is acceptable."
+    },
+    {
+     "chunk_id": "C4",
+     "source": "SAM.gov notice description",
+     "text": "The contractor shall demonstrate their familiarity and ability to comply with Occupational Safety and Health Administration (OSHA) regulations and Environmental Protection Agency (EPA) regulations. INFORMATION REQUESTED: NOAA may utilize responses to this notice to conduct additional market research. Information obtained from this notice, and any subsequent communication with vendors, may be utilized to assist NOAA in developing a formal solicitation. Please include the following: Name and address of firm Point of contact \ufffd address, phone number, and email address Size of business (e.g. small, 8(a) program small disadvantaged business, woman owned, etc.) Experiences that are applicable to the scope of the PWS Indication of if your company is likely to offer, should a solicitation arise from this market research SUBMITTAL REQUIREMENTS: Only emailed responses will be accepted."
+    },
+    {
+     "chunk_id": "C5",
+     "source": "SAM.gov notice description",
+     "text": "Telephone responses are not solicited and will not be accepted. No solicitation exists at this time. This synopsis is not to be construed as commitment by the Government to award a contract, nor will the Government pay for the solicited information. Please submit your responses to the Contract Specialist, Novelle Key, at novelle.key@noaa.gov no later than December 9, 2026 at 2:00 PM Pacific Time. Each response shall be no more than eight (8) pages (excluding the cover page)."
+    }
+   ],
+   "awards": [
+    {
+     "internal_id": 361090906,
+     "Award ID": "1305M226F0364",
+     "Recipient Name": "MARFRAN CLEANING LLC",
+     "Award Amount": 37200.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2026-08-13",
+     "End Date": "2027-08-12",
+     "Description": "THE FLOWER GARDEN BANKS NATIONAL MARINE SANCTUARY HAS A REQUIREMENT FOR A JANITORIAL SERVICES CONTRACT. BASE YEAR",
+     "generated_internal_id": "CONT_AWD_1305M226F0364_1330_47QSHA22D0017_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M226F0364_1330_47QSHA22D0017_4732"
+    },
+    {
+     "internal_id": 356847586,
+     "Award ID": "1305M226F0140",
+     "Recipient Name": "HAMHED LLC",
+     "Award Amount": 10980.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2026-04-07",
+     "End Date": "2027-04-06",
+     "Description": "JANITORIAL SERVICES TO BE PERFORMED AT THE NATIONAL GEODETIC SURVEY (NGS), TESTING AND TRAINING CENTER (TTC), 15351 OFFICE DRIVE, WOODFORD, VA 22580.   BASE YEAR",
+     "generated_internal_id": "CONT_AWD_1305M226F0140_1330_GS21F0185X_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M226F0140_1330_GS21F0185X_4732"
+    },
+    {
+     "internal_id": 355883888,
+     "Award ID": "1333BJ26F00052005",
+     "Recipient Name": "UNIQUE CLEANING SERVICE, INC.",
+     "Award Amount": 128280.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "U.S. Patent and Trademark Office",
+     "Start Date": "2026-04-01",
+     "End Date": "2027-03-31",
+     "Description": "SAN JOSE JANITORIAL SERVICE. THE PURPOSE OF THIS ORDER IS TO OBTAIN JANITORIAL SERVICE FOR THE SAN JOSE REGIONAL OFFICE.",
+     "generated_internal_id": "CONT_AWD_1333BJ26F00052005_1344_GS21F036CA_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ26F00052005_1344_GS21F036CA_4732"
+    },
+    {
+     "internal_id": 354913793,
+     "Award ID": "1305M326P0026",
+     "Recipient Name": "RIOMAR GROUP VENTURES, INC.",
+     "Award Amount": 80000.4,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2026-03-02",
+     "End Date": "2027-03-01",
+     "Description": "BASE YEAR SERVICES, NON-PERSONAL FOR JANITORIAL AND GROUNDS KEEPING FACILITIES SUPPORT SERVICES AT THE NATIONAL WEATHER SERVICE (NWS) IN CAROLINA, PR",
+     "generated_internal_id": "CONT_AWD_1305M326P0026_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M326P0026_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277587509,
+     "Award ID": "1305M225F0361",
+     "Recipient Name": "MARFRAN CLEANING LLC",
+     "Award Amount": 38552.32,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2025-08-14",
+     "End Date": "2026-08-13",
+     "Description": "THE PURPOSE OF THIS REQUIREMENT IS TO ESTABLISH JANITORIAL SERVICES AT FGBNMS GALVESTON - BLDG. 216 AND BLDG. 303",
+     "generated_internal_id": "CONT_AWD_1305M225F0361_1330_47QSHA22D0017_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M225F0361_1330_47QSHA22D0017_4732"
+    },
+    {
+     "internal_id": 277628349,
+     "Award ID": "1332KP23FNAAA0040",
+     "Recipient Name": "NINETY FIVE SOUTH, INC",
+     "Award Amount": 369360.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2023-08-01",
+     "End Date": "2027-07-31",
+     "Description": "JANITORIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1332KP23FNAAA0040_1330_GS21F041BA_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1332KP23FNAAA0040_1330_GS21F041BA_4732"
+    },
+    {
+     "internal_id": 277586389,
+     "Award ID": "1305M223PNWWG0141",
+     "Recipient Name": "N&S PROPERTY SERVICES LLC",
+     "Award Amount": 415900.32,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2023-04-26",
+     "End Date": "2027-04-25",
+     "Description": "JANITORIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1305M223PNWWG0141_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M223PNWWG0141_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277595176,
+     "Award ID": "1305M423CNAAJ0007",
+     "Recipient Name": "PDO - AIT JV LLC",
+     "Award Amount": 3142057.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2023-01-01",
+     "End Date": "2026-12-31",
+     "Description": "CUSTODIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1305M423CNAAJ0007_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M423CNAAJ0007_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277590629,
+     "Award ID": "1305M322FNFFN0184",
+     "Recipient Name": "GENCO GENERAL CONTRACTORS OF PUERTO RICO CORP",
+     "Award Amount": 2613121.24,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2022-09-01",
+     "End Date": "2027-02-28",
+     "Description": "SEFCS MAINTENANCE, GROUNDS KEEPING AND JANITORIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1305M322FNFFN0184_1330_1305M322DNFFN0014_1330",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M322FNFFN0184_1330_1305M322DNFFN0014_1330"
+    },
+    {
+     "internal_id": 277584810,
+     "Award ID": "1305M222FNCNR0092",
+     "Recipient Name": "ADVANCED TECHNOLOGY LOGISTICS, INC.",
+     "Award Amount": 124636.73,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2022-08-15",
+     "End Date": "2026-04-27",
+     "Description": "JANITORIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1305M222FNCNR0092_1330_GS21F062BA_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M222FNCNR0092_1330_GS21F062BA_4732"
+    },
+    {
+     "internal_id": 277635394,
+     "Award ID": "1333MD22FNEEA0007",
+     "Recipient Name": "COMP ENVIRONMENTAL, INC.",
+     "Award Amount": 15000.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2022-06-15",
+     "End Date": "2023-06-14",
+     "Description": "COVID 19 DISINFECTING CLEAN UP",
+     "generated_internal_id": "CONT_AWD_1333MD22FNEEA0007_1330_1333MD22ANEEA0001_1330",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1333MD22FNEEA0007_1330_1333MD22ANEEA0001_1330"
+    },
+    {
+     "internal_id": 277635393,
+     "Award ID": "1333MD22FNEEA0006",
+     "Recipient Name": "COMP ENVIRONMENTAL, INC.",
+     "Award Amount": 91840.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2022-05-18",
+     "End Date": "2022-08-30",
+     "Description": "DEEP CLEANING RODENT DISINFECTION",
+     "generated_internal_id": "CONT_AWD_1333MD22FNEEA0006_1330_1333MD22ANEEA0001_1330",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1333MD22FNEEA0006_1330_1333MD22ANEEA0001_1330"
+    },
+    {
+     "internal_id": 277591306,
+     "Award ID": "1305M322PNWWP0120",
+     "Recipient Name": "INTERNATIONAL SUPPORT GROUP LLC",
+     "Award Amount": 80707.2,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2022-02-23",
+     "End Date": "2026-03-31",
+     "Description": "NONPERSONAL GROUNDS KEEPING SERVICES FOR WFO SAN JUAN/CAROLINA, PUERTO RICO.",
+     "generated_internal_id": "CONT_AWD_1305M322PNWWP0120_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M322PNWWP0120_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277583937,
+     "Award ID": "1305M221FNCNL0062",
+     "Recipient Name": "HAMHED LLC",
+     "Award Amount": 51436.05,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2021-04-01",
+     "End Date": "2026-03-31",
+     "Description": "JANITORIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1305M221FNCNL0062_1330_GS21F0185X_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M221FNCNL0062_1330_GS21F0185X_4732"
+    },
+    {
+     "internal_id": 277583829,
+     "Award ID": "1305M220PNWWN0215",
+     "Recipient Name": "FACILITIES SUPPORT GROUP, LLC",
+     "Award Amount": 56874.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2020-04-06",
+     "End Date": "2025-04-30",
+     "Description": "GROUND MAINTENANCE SERVICES FOR WFO AND HODGDON BUILDING IN CARIBOU, ME.",
+     "generated_internal_id": "CONT_AWD_1305M220PNWWN0215_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M220PNWWN0215_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277588373,
+     "Award ID": "1305M319FNFFR0040",
+     "Recipient Name": "AHTNA ENVIRONMENTAL, INC.",
+     "Award Amount": 269235.65,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2019-02-27",
+     "End Date": "2023-09-02",
+     "Description": "IGF::OT::IGF SANTA CRUZ JANITORIAL SERVICES BASE PLUS 4 OPTION YEARS",
+     "generated_internal_id": "CONT_AWD_1305M319FNFFR0040_1330_DOCAB133W17CQ0008_1330",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M319FNFFR0040_1330_DOCAB133W17CQ0008_1330"
+    },
+    {
+     "internal_id": 277581142,
+     "Award ID": "1305M218CNCNS0060",
+     "Recipient Name": "JARDON & HOWARD TECHNOLOGIES LLC",
+     "Award Amount": 605876.64,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2018-07-18",
+     "End Date": "2023-07-31",
+     "Description": "IGF::OT::IGF JANITORIAL SERVICES FOR THE BEAUFORT LABORATORY IN BEAUFORT, NORTH CAROLINA",
+     "generated_internal_id": "CONT_AWD_1305M218CNCNS0060_1330_-NONE-_-NONE-",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M218CNCNS0060_1330_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 277627739,
+     "Award ID": "1332KP18FNAAA0013",
+     "Recipient Name": "NINETY FIVE SOUTH, INC",
+     "Award Amount": 442756.52,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2018-06-20",
+     "End Date": "2023-07-31",
+     "Description": "IGF:OT::IGF CUSTODIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1332KP18FNAAA0013_1330_GS21F041BA_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1332KP18FNAAA0013_1330_GS21F041BA_4732"
+    },
+    {
+     "internal_id": 296868470,
+     "Award ID": "DOCT0001",
+     "Recipient Name": "AHTNA ENVIRONMENTAL, INC.",
+     "Award Amount": 3360459.88,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2017-12-30",
+     "End Date": "2022-12-31",
+     "Description": "IGF::OT::IGF  TASK ORDER TO PROCURE JANITORIAL SERVICES AT THE WRC",
+     "generated_internal_id": "CONT_AWD_DOCT0001_1330_DOCAB133W17CQ0008_1330",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_DOCT0001_1330_DOCAB133W17CQ0008_1330"
+    },
+    {
+     "internal_id": 296774459,
+     "Award ID": "DOCEA133C16NC1458",
+     "Recipient Name": "JARDON & HOWARD TECHNOLOGIES LLC",
+     "Award Amount": 523277.15,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2016-09-14",
+     "End Date": "2021-09-18",
+     "Description": "IGF::OT::IGF FACILITIES AND GROUNDS MAINTENANCE FOR THE CCFHR",
+     "generated_internal_id": "CONT_AWD_DOCEA133C16NC1458_1330_GS06F0102S_4730",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_DOCEA133C16NC1458_1330_GS06F0102S_4730"
+    },
+    {
+     "internal_id": 296824048,
+     "Award ID": "DOCRA133W15NC0289",
+     "Recipient Name": "TAYLOR ENTERPRISES LLC",
+     "Award Amount": 51678.0,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2015-03-24",
+     "End Date": "2020-03-31",
+     "Description": "IGF::OT::IGF JANITORIAL SERVICES FOR NWS IN SPOKANE, WA",
+     "generated_internal_id": "CONT_AWD_DOCRA133W15NC0289_1330_GS21F063AA_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_DOCRA133W15NC0289_1330_GS21F063AA_4732"
+    },
+    {
+     "internal_id": 296754230,
+     "Award ID": "DOCAB133W15NC0207",
+     "Recipient Name": "BLACKWELL SONDRA",
+     "Award Amount": 16975.95,
+     "Awarding Agency": "Department of Commerce",
+     "Awarding Sub Agency": "National Oceanic and Atmospheric Administration",
+     "Start Date": "2015-02-19",
+     "End Date": "2019-09-30",
+     "Description": "IGF::OT::IGF LAWN CARE AND MAINTENANCE SERVICES",
+     "generated_internal_id": "CONT_AWD_DOCAB133W15NC0207_1330_GS21F0039Y_4732",
+     "awarding_agency_id": 183,
+     "agency_slug": "department-of-commerce",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_DOCAB133W15NC0207_1330_GS21F0039Y_4732"
+    }
+   ]
+  }
+ ]
+}

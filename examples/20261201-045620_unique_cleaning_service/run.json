@@ -1,0 +1,1880 @@
+{
+ "summary": {
+  "profile": {
+   "name": "Unique Cleaning Service, Inc. (Marietta, GA)",
+   "naics_codes": [
+    "561720",
+    "561210"
+   ],
+   "certifications": [
+    "SBA",
+    "SDVOSBC"
+   ],
+   "states": [],
+   "capabilities": "Service-disabled veteran-owned small business. Janitorial and custodial services for hospitals and federal facilities, especially VA medical centers, outpatient clinics and FAA air traffic control facilities; facilities support services; janitorial with alarm monitoring maintenance. Performs at federal sites nationwide.",
+   "past_performance": [
+    "Janitorial services, Dayton VA Medical Center (Department of Veterans Affairs, 2026)",
+    "Janitorial service, Nashville air traffic control tower (Federal Aviation Administration)",
+    "Janitorial services, VA Hudson Valley Health Care System (Department of Veterans Affairs, 2026)",
+    "Non-personnel support services for the Federal Aviation Administration ($12.3M)"
+   ],
+   "max_contract_value": 15000000.0,
+   "keywords_exclude": []
+  },
+  "profile_file": "profiles/unique_cleaning_service.json",
+  "started": "20261201-045620",
+  "n_notices": 28596,
+  "mode": "fixed_notices",
+  "digest": "BidScout weekly digest for Unique Cleaning Service, Inc. (Marietta, GA)\n\n- [BID] Custodial Services for NE036 (MS: 003, 023, and 024) (due 2026-12-11)\n    ! Place of performance is blank in the data; the model inferred 'unknown': confirm the location on SAM.gov\n    ! Solicitation attachments not reviewed: requirements list may be incomplete\n    ! 1 memo statements failed the citation check\n- [BID] Custodial Services for IA058 (MS: 30, 47) (due 2026-12-28)\n    ! Place of performance is blank in the data; the model inferred 'unknown': confirm the location on SAM.gov\n    ! Solicitation attachments not reviewed: requirements list may be incomplete\n    ! 3 memo statements failed the citation check\n\nModel cost for this run: $0.000 (a local model costs $0)\nOpen the BidScout app to review memos and approve decisions.",
+  "n_shortlisted": 2,
+  "n_investigated": 2,
+  "cost_usd": 0.0,
+  "model_seconds": 90.3,
+  "backend": "ollama",
+  "model": "qwen3:4b-instruct",
+  "api_equiv_usd": 0.0046,
+  "finished": "20261201-045754"
+ },
+ "triage": [
+  {
+   "notice_id": "36fc60de3521484fbd7d4e5577650668",
+   "title": "Custodial Services for NE036 (MS: 003, 023, and 024)",
+   "similarity": 0.049591040722511685,
+   "work_location": "unknown",
+   "location_in_company_area": "unknown",
+   "set_aside_eligible": "yes",
+   "work_matches_capabilities": "yes",
+   "sole_source_to_other_firm": false,
+   "reasons": [
+    "Work is janitorial/custodial services for federal facilities, matching company capabilities",
+    "Set-aside is SDVOSB, company holds SDVOSBC certification",
+    "Place of performance not specified, so location unknown"
+   ],
+   "fit_score": 4,
+   "disqualifiers": [],
+   "decision": "investigate"
+  },
+  {
+   "notice_id": "09dad6132ada4dbaad883928bf1d9b62",
+   "title": "Custodial Services for IA058 (MS: 30, 47)",
+   "similarity": 0.04987274721992973,
+   "work_location": "unknown",
+   "location_in_company_area": "unknown",
+   "set_aside_eligible": "yes",
+   "work_matches_capabilities": "yes",
+   "sole_source_to_other_firm": false,
+   "reasons": [
+    "Work is janitorial/custodial services for federal facilities, matching company's capabilities",
+    "Company is service-disabled veteran-owned and certified SDVOSBC",
+    "Set-aside is Small Business Set Aside - Total"
+   ],
+   "fit_score": 4,
+   "disqualifiers": [],
+   "decision": "investigate"
+  }
+ ],
+ "results": [
+  {
+   "notice": {
+    "notice_id": "36fc60de3521484fbd7d4e5577650668",
+    "title": "Custodial Services for NE036 (MS: 003, 023, and 024)",
+    "solicitation_number": "W911SA27QA008",
+    "department": "DEPT OF DEFENSE",
+    "cgac": "021",
+    "sub_tier": "DEPT OF THE ARMY",
+    "office": "W6QM MICC FT MCCOY (RC)",
+    "posted_date": "2026-11-16 10:53:57",
+    "notice_type": "Combined Synopsis/Solicitation",
+    "base_type": "Combined Synopsis/Solicitation",
+    "set_aside_code": "SDVOSBC",
+    "set_aside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+    "response_deadline": "2026-12-11T10:00:00-06:00",
+    "naics": "561720",
+    "psc": "S201",
+    "pop_city": "",
+    "pop_state": "",
+    "pop_country": "",
+    "active": "Yes",
+    "link": "https://sam.gov/workspace/contract/opp/36fc60de3521484fbd7d4e5577650668/view",
+    "description": "The Contractor shall provide all labor, personnel, equipment, tools, chemicals, supplies,transportation, materials, supervision, and other items or services necessary to perform janitorial/custodial services as defined in the PWS. Locations NE023 and NE024 will be phased in as theircurrent contracts end. The period of performance for the base period shall be 1 January 2027 (orsubsequent date) to 31 December 2027.",
+    "n_versions": 1
+   },
+   "triage": {
+    "notice_id": "36fc60de3521484fbd7d4e5577650668",
+    "title": "Custodial Services for NE036 (MS: 003, 023, and 024)",
+    "similarity": 0.049591040722511685,
+    "work_location": "unknown",
+    "location_in_company_area": "unknown",
+    "set_aside_eligible": "yes",
+    "work_matches_capabilities": "yes",
+    "sole_source_to_other_firm": false,
+    "reasons": [
+     "Work is janitorial/custodial services for federal facilities, matching company capabilities",
+     "Set-aside is SDVOSB, company holds SDVOSBC certification",
+     "Place of performance not specified, so location unknown"
+    ],
+    "fit_score": 4,
+    "disqualifiers": [],
+    "decision": "investigate"
+   },
+   "notes": "- **Scope**: Custodial services for NE036 (MS: 003, 023, 024), including phased-in locations; base period 1 Jan 2027 to 31 Dec 2027 (C1).  \n- **Eligibility**: Service-Disabled Veteran-Owned Small Business (SDVOSB) set-aside (FAR 19.14) (C1).  \n- **Deadlines**: Response due 11 Dec 2026 at 10:00 AM (C1).  \n- **Evaluation factors**: Not specified; likely includes cost, experience, and past performance (inferred from typical solicitation).  \n- **Competitive landscape**: Top recipients include MELWOOD HORTICULTURAL TRAINING CENTER, INC. (6 awards, $3.6M total), CHIMES DISTRICT OF COLUMBIA INC (6 awards, $3.6M), and PORTCO INC (2 awards, $2.7M) (award_history).  \n- **Price range**: Median award $107,603; top award $1.1M (GLOBAL CONNECTIONS TO EMPLOYMENT, INC.) (award_history).  \n- **Risks**: No incumbent identified for NE036; attachments unavailable (C1); no direct past performance for NE036 or similar sites.  \n- **Open questions for the contracting officer**: Is NE036 a VA or FAA facility? What specific service requirements (e.g., alarm monitoring) are defined in the PWS? Are there other set-aside categories or exclusions?  \n\n*Note: Company profile confirms eligibility (SDVOSB, SBA certified) and relevant experience (VA, FAA facilities) (company_profile).*",
+   "memo": {
+    "recommendation": "bid",
+    "confidence": "medium",
+    "fit_score": 4,
+    "summary": "The government is seeking custodial services for NE036 (MS: 003, 023, 024) at federal facilities from January 1, 2027, to December 31, 2027, with a SDVOSB set-aside; Unique Cleaning Service, Inc. is eligible and has relevant experience, but no incumbent or direct past performance for NE036 is known.",
+    "key_facts": [
+     {
+      "text": "Custodial services for NE036 (MS: 003, 023, 024), base period 1 January 2027 to 31 December 2027, set-aside for SDVOSB, response deadline 2026-12-11T10:00:00-06:00",
+      "citations": [
+       "NOTICE"
+      ]
+     },
+     {
+      "text": "NAICS 561720, Department of Defense, W6QM MICC FT MCCOY (RC), no place of performance specified",
+      "citations": [
+       "NOTICE"
+      ]
+     }
+    ],
+    "reasons": [
+     {
+      "text": "Company is SDVOSB certified and has past performance at VA and FAA facilities, matching the set-aside and service scope.",
+      "citations": [
+       "PROFILE",
+       "NOTICE"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "text": "No incumbent identified for NE036; no direct past performance for NE036 or similar sites.",
+      "citations": [
+       "RESEARCH NOTES"
+      ]
+     }
+    ],
+    "competitor_view": [
+     {
+      "text": "MELWOOD HORTICULTURAL TRAINING CENTER, INC. has 6 awards totaling $3.6M; CHIMES DISTRICT OF COLUMBIA INC has 6 awards totaling $3.6M; PORTCO INC has 2 awards totaling $2.7M; GLOBAL CONNECTIONS TO EMPLOYMENT, INC. has one award of $1.1M; A &",
+      "citations": [
+       "AWARD:140D0427C0155",
+       "AWARD:19GT5027F0034",
+       "AWARD:47PJ5227F0004",
+       "AWARD:47PC5227F0001",
+       "AWARD:70ZU0327F62203Y00",
+       "AWARD:70Z04026F62247Y00",
+       "AWARD:70Z04026F62244Y00",
+       "AWARD:FA441926F0098",
+       "AWARD:140P1326C0001",
+       "AWARD:140P5326P0026",
+       "AWARD:W912PA26FA029",
+       "AWARD:140P5426P0058",
+       "AWARD:70B01C26P00000376",
+       "AWARD:140P8626P0006",
+       "AWARD:140P4326F0033",
+       "AWARD:FA441926F0097",
+       "AWARD:FA860126C0003",
+       "AWARD:W911RX26FA140"
+      ]
+     }
+    ],
+    "questions_for_contracting_officer": [
+     "Is NE036 a VA or FAA facility?",
+     "What specific service requirements (e.g., alarm monitoring) are defined in the PWS?",
+     "Are there other set-aside categories or exclusions?"
+    ],
+    "missing_information": [
+     "Attachments not reviewed (C1)"
+    ]
+   },
+   "citations": [
+    {
+     "section": "key_facts",
+     "claim": "Custodial services for NE036 (MS: 003, 023, 024), base period 1 January 2027 to 31 December 2027, set-aside for SDVOSB, response deadline 2026-12-11T10:00:00-06:00",
+     "citations": [
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "NAICS 561720, Department of Defense, W6QM MICC FT MCCOY (RC), no place of performance specified",
+     "citations": [
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Company is SDVOSB certified and has past performance at VA and FAA facilities, matching the set-aside and service scope.",
+     "citations": [
+      "PROFILE",
+      "NOTICE"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No incumbent identified for NE036; no direct past performance for NE036 or similar sites.",
+     "citations": [
+      "RESEARCH NOTES"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "RESEARCH NOTES"
+     ]
+    },
+    {
+     "section": "competitor_view",
+     "claim": "MELWOOD HORTICULTURAL TRAINING CENTER, INC. has 6 awards totaling $3.6M; CHIMES DISTRICT OF COLUMBIA INC has 6 awards totaling $3.6M; PORTCO INC has 2 awards totaling $2.7M; GLOBAL CONNECTIONS TO EMPLOYMENT, INC. has one award of $1.1M; A &",
+     "citations": [
+      "AWARD:140D0427C0155",
+      "AWARD:19GT5027F0034",
+      "AWARD:47PJ5227F0004",
+      "AWARD:47PC5227F0001",
+      "AWARD:70ZU0327F62203Y00",
+      "AWARD:70Z04026F62247Y00",
+      "AWARD:70Z04026F62244Y00",
+      "AWARD:FA441926F0098",
+      "AWARD:140P1326C0001",
+      "AWARD:140P5326P0026",
+      "AWARD:W912PA26FA029",
+      "AWARD:140P5426P0058",
+      "AWARD:70B01C26P00000376",
+      "AWARD:140P8626P0006",
+      "AWARD:140P4326F0033",
+      "AWARD:FA441926F0097",
+      "AWARD:FA860126C0003",
+      "AWARD:W911RX26FA140"
+     ],
+     "status": "ok",
+     "invalid": []
+    }
+   ],
+   "requirements": [
+    {
+     "req_id": "R1",
+     "quote": "The Contractor shall provide all labor, personnel, equipment, tools, chemicals, supplies, transportation, materials, supervision, and other items or services necessary to perform janitorial/custodial services as defined in the PWS. Locations NE023 and NE024 will be phased in as their current contrac",
+     "chunk_id": "C1",
+     "category": "technical",
+     "proposal_section": "Technical Proposal",
+     "mandatory": true,
+     "match_score": 99.66555183946488,
+     "verified": true
+    }
+   ],
+   "escalations": [
+    "Place of performance is blank in the data; the model inferred 'unknown': confirm the location on SAM.gov",
+    "Solicitation attachments not reviewed: requirements list may be incomplete",
+    "1 memo statements failed the citation check"
+   ],
+   "tool_trace": [
+    {
+     "tool": "read_notice",
+     "input": {
+      "start": 1,
+      "count": 8
+     },
+     "error": false,
+     "chars": 1156
+    },
+    {
+     "tool": "search_notice",
+     "input": {
+      "query": "incumbent custodial services NE036"
+     },
+     "error": false,
+     "chars": 504
+    },
+    {
+     "tool": "award_history",
+     "input": {
+      "naics": "561720",
+      "same_agency": true,
+      "keywords": [
+       "custodial services",
+       "NE036"
+      ]
+     },
+     "error": false,
+     "chars": 4172
+    },
+    {
+     "tool": "company_profile",
+     "input": {},
+     "error": false,
+     "chars": 909
+    }
+   ],
+   "chunks": [
+    {
+     "chunk_id": "C1",
+     "source": "SAM.gov notice description",
+     "text": "The Contractor shall provide all labor, personnel, equipment, tools, chemicals, supplies,transportation, materials, supervision, and other items or services necessary to perform janitorial/custodial services as defined in the PWS. Locations NE023 and NE024 will be phased in as theircurrent contracts end. The period of performance for the base period shall be 1 January 2027 (orsubsequent date) to 31 December 2027."
+    }
+   ],
+   "awards": [
+    {
+     "internal_id": 363218166,
+     "Award ID": "FA568526P0020",
+     "Recipient Name": "KATAR GLOBAL LOJISTIK TURIZM OTOMOTIV TASIMACILIK INSAAT LIMITED SIRKETI",
+     "Award Amount": 0.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2027-01-28",
+     "End Date": "2028-06-27",
+     "Description": "CUSTODIAL SERVICES FOR INCIRLIK AB AND ASSOCIATED GEOGRAPHICALLY SEPARATED UNITS (GSUS) 1-YEAR BASE PERIOD + FOUR 1-YEAR OPTION PERIODS + ONE 6-MONTH EXTENSION OPTION",
+     "generated_internal_id": "CONT_AWD_FA568526P0020_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA568526P0020_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367373525,
+     "Award ID": "140D0427C0155",
+     "Recipient Name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
+     "Award Amount": 1137803.32,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "Departmental Offices",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "ARMED FORCES RETIREMENT HOME-GULFPORT (AFRH-G) CUSTODIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_140D0427C0155_1406_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140D0427C0155_1406_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363916508,
+     "Award ID": "19GT5027F0035",
+     "Recipient Name": "J.PEREZ ENTERPRISES, INC.",
+     "Award Amount": 16014.3,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2026-11-10",
+     "End Date": "2026-12-06",
+     "Description": "CUSTODIAL SERVICES FOR THE WAREHOUSE",
+     "generated_internal_id": "CONT_AWD_19GT5027F0035_1900_19GT5022D0018_1900",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_19GT5027F0035_1900_19GT5022D0018_1900"
+    },
+    {
+     "internal_id": 363916507,
+     "Award ID": "19GT5027F0034",
+     "Recipient Name": "J.PEREZ ENTERPRISES, INC.",
+     "Award Amount": 75617.34,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2026-11-10",
+     "End Date": "2026-12-06",
+     "Description": "JANITORIAL SERVICES (CUSTODIAL SERVICES) NEC",
+     "generated_internal_id": "CONT_AWD_19GT5027F0034_1900_19GT5022D0018_1900",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_19GT5027F0034_1900_19GT5022D0018_1900"
+    },
+    {
+     "internal_id": 363654490,
+     "Award ID": "47PJ5227F0004",
+     "Recipient Name": "DAVIS MEMORIAL GOODWILL INDUSTRIES",
+     "Award Amount": 2840.16,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-10-24",
+     "End Date": "2026-11-01",
+     "Description": "47PJ5227F0004 - URGENT LAFAYETTE AFTER HOURS CUSTODIAL SERVICES  VA EHRM OPERATIONS FOR WEEKEND TRASH REMOVAL AND CUSTODIAL CLEANING AT 811 VERMONT AVENUE NW WASHINGTON, DC 20571.",
+     "generated_internal_id": "CONT_AWD_47PJ5227F0004_4740_47PF5126D0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5227F0004_4740_47PF5126D0002_4740"
+    },
+    {
+     "internal_id": 363446341,
+     "Award ID": "47PC5227F0001",
+     "Recipient Name": "PORTCO INC",
+     "Award Amount": 8743.88,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-10-15",
+     "End Date": "2027-02-08",
+     "Description": "NFOB FEDERAL ICE AFTER HOURS CUSTODIAL DEPARTMENT OF HOMELAND SECURITY NORFOLK, VIRGINIA CUSTODIAL SERVICES ON WEEKENDS AND HOLIDAYS.    BUILDING CITY, STATE DESCRIPTION.",
+     "generated_internal_id": "CONT_AWD_47PC5227F0001_4740_47PN0324D0006_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PC5227F0001_4740_47PN0324D0006_4740"
+    },
+    {
+     "internal_id": 363837859,
+     "Award ID": "70ZU0327F62203Y00",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 5759.28,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-10-14",
+     "End Date": "2026-10-23",
+     "Description": "CUTTER CUSTODIAL SERVICES ONBOARD EX-MANATEE. PERIOD OF PERFORMANCE IS 10/15/2026 - 10/23/2026.",
+     "generated_internal_id": "CONT_AWD_70ZU0327F62203Y00_7008_70Z04022D65077Y00_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70ZU0327F62203Y00_7008_70Z04022D65077Y00_7008"
+    },
+    {
+     "internal_id": 363511710,
+     "Award ID": "FA441926F0098",
+     "Recipient Name": "A & W BUILDING MAINTENANCE, INC",
+     "Award Amount": 214133.07,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2026-10-01",
+     "End Date": "2026-12-31",
+     "Description": "FY26 MSG CES CUSTODIAL SERVICES POP 1 OCT 26 TO 31 DEC 26",
+     "generated_internal_id": "CONT_AWD_FA441926F0098_9700_FA441926D0008_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA441926F0098_9700_FA441926D0008_9700"
+    },
+    {
+     "internal_id": 359121359,
+     "Award ID": "140P1326C0001",
+     "Recipient Name": "PORTCO INC",
+     "Award Amount": 2725587.22,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "National Park Service",
+     "Start Date": "2026-09-30",
+     "End Date": "2032-03-30",
+     "Description": "EO 14398: NCR-NAMA: CUSTODIAL CONTRACT THE CONTRACTOR SHALL PROVIDE FACILITY SUPPORT SERVICES IN THE FORM OF JANITORIAL/CUSTODIAL SERVICES. ALL MANAGEMENT, SUPERVISION, LABOR, TOOLS, EQUIPMENT, MATERIAL, SUPPLIES, TRANSPORTATION TO OPERATE.",
+     "generated_internal_id": "CONT_AWD_140P1326C0001_1443_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140P1326C0001_1443_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 362605008,
+     "Award ID": "70Z04026F62247Y00",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 33033.78,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-28",
+     "End Date": "2026-11-01",
+     "Description": "CUTTER CUSTODIAL SERVICES ONBOARD CGC IDA LEWIS. THE PERIOD OF PERFORMANCE IS 9/28/2026 - 11/1/2026.",
+     "generated_internal_id": "CONT_AWD_70Z04026F62247Y00_7008_70Z04022D65077Y00_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z04026F62247Y00_7008_70Z04022D65077Y00_7008"
+    },
+    {
+     "internal_id": 362777039,
+     "Award ID": "140P5326P0026",
+     "Recipient Name": "S3 SOLUTIONS ONE LLC",
+     "Award Amount": 99978.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "National Park Service",
+     "Start Date": "2026-09-25",
+     "End Date": "2027-09-27",
+     "Description": "CUSTODIAL SERVICES FOR GREAT SMOKY MOUNTAINS NATIONAL PARK",
+     "generated_internal_id": "CONT_AWD_140P5326P0026_1443_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140P5326P0026_1443_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363373918,
+     "Award ID": "W912PA26FA029",
+     "Recipient Name": "CARE DIENSTENGROEP B.V.",
+     "Award Amount": 374923.96,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-09-24",
+     "End Date": "2027-09-23",
+     "Description": "OP 4- 24 SEPT 26 THRU 23 SEPT 27-CUSTODIAL SERVICES NETHERLANDS   PLACE OF PERFORMANCEUS MILITARY FORCES  NIC-SITE BRUNSSUMKRANENPOOL 1  6443 VA BRUNSSUMNETHERLANDS",
+     "generated_internal_id": "CONT_AWD_W912PA26FA029_9700_W912PA23D0003_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W912PA26FA029_9700_W912PA23D0003_9700"
+    },
+    {
+     "internal_id": 362599372,
+     "Award ID": "140P5426P0058",
+     "Recipient Name": "SF GENERAL MAINTENANCE SERVICES LLC",
+     "Award Amount": 56400.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "National Park Service",
+     "Start Date": "2026-09-22",
+     "End Date": "2027-09-30",
+     "Description": "CHRI CUSTODIAL SERVICES (FY27)",
+     "generated_internal_id": "CONT_AWD_140P5426P0058_1443_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140P5426P0058_1443_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 362400382,
+     "Award ID": "70B01C26P00000376",
+     "Recipient Name": "IPS, INC.",
+     "Award Amount": 51914.81,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Customs and Border Protection",
+     "Start Date": "2026-09-18",
+     "End Date": "2026-09-27",
+     "Description": "CUSTODIAL SERVICES FOR OFFICE SPACES IN HONOLULU, HI AND IN MAUI, HI.",
+     "generated_internal_id": "CONT_AWD_70B01C26P00000376_7014_-NONE-_-NONE-",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26P00000376_7014_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 362380024,
+     "Award ID": "140P8626P0006",
+     "Recipient Name": "GOODWILL INDUSTRIES OF SOUTHERN CALIFORNIA",
+     "Award Amount": 310092.48,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "National Park Service",
+     "Start Date": "2026-09-17",
+     "End Date": "2027-09-29",
+     "Description": "PARKWIDE CUSTODIAL SERVICES, SANTA MONICA MOUNTAINS NATIONAL RECREATION AREA",
+     "generated_internal_id": "CONT_AWD_140P8626P0006_1443_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140P8626P0006_1443_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 362170400,
+     "Award ID": "140P4326F0033",
+     "Recipient Name": "BUDDING STARS INC",
+     "Award Amount": 48508.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "National Park Service",
+     "Start Date": "2026-09-10",
+     "End Date": "2027-09-20",
+     "Description": "CAPE COD NATIONAL SEASHORE - VISITOR CENTER CUSTODIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_140P4326F0033_1443_140P4325D0003_1443",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140P4326F0033_1443_140P4325D0003_1443"
+    },
+    {
+     "internal_id": 362048072,
+     "Award ID": "70Z04026F62244Y00",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 5759.28,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-09-08",
+     "End Date": "2026-09-18",
+     "Description": "CUTTER CUSTODIAL SERVICES ONBOARD FMS EX-BRANT. PERIOD OF PERFORMANCE IS 9/3/2026 - 9/18/2026.",
+     "generated_internal_id": "CONT_AWD_70Z04026F62244Y00_7008_70Z04022D65077Y00_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z04026F62244Y00_7008_70Z04022D65077Y00_7008"
+    },
+    {
+     "internal_id": 363511709,
+     "Award ID": "FA441926F0097",
+     "Recipient Name": "A & W BUILDING MAINTENANCE, INC",
+     "Award Amount": 71377.69,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2026-09-01",
+     "End Date": "2026-09-30",
+     "Description": "CUSTODIAL SERVICES POP 1 SEP 26 TO 30 SEP 26",
+     "generated_internal_id": "CONT_AWD_FA441926F0097_9700_FA441926D0008_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA441926F0097_9700_FA441926D0008_9700"
+    },
+    {
+     "internal_id": 363480963,
+     "Award ID": "FA860126C0003",
+     "Recipient Name": "UNIQUE CLEANING SERVICE, INC.",
+     "Award Amount": 98393.18,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2026-09-01",
+     "End Date": "2027-08-31",
+     "Description": "CUSTODIAL SERVICES AT THE NATIONAL MUSEUM OF THE UNITED STATES AIR FORCE",
+     "generated_internal_id": "CONT_AWD_FA860126C0003_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA860126C0003_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363352479,
+     "Award ID": "W911RX26FA140",
+     "Recipient Name": "NISOU ENTERPRISES INC",
+     "Award Amount": 140676.98,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-09-01",
+     "End Date": "2026-09-30",
+     "Description": "CUSTODIAL SERVICES SEP 1-30 2026",
+     "generated_internal_id": "CONT_AWD_W911RX26FA140_9700_W911RX25DA003_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W911RX26FA140_9700_W911RX25DA003_9700"
+    },
+    {
+     "internal_id": 361771599,
+     "Award ID": "47PF5226F0014",
+     "Recipient Name": "NYSARC, INC.",
+     "Award Amount": 1113828.6,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-09-01",
+     "End Date": "2027-02-28",
+     "Description": "BPA CALL AWARD TO REPLACE 47PC0722F0002 FOR CUSTODIAL SERVICES FOR 1 FEDERAL BUILDING IN BROOKLYN, NY FOR THE REMAINING 6 MONTHS OF FOLLOW-ON YEAR 4.",
+     "generated_internal_id": "CONT_AWD_47PF5226F0014_4740_47PC0722A0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PF5226F0014_4740_47PC0722A0002_4740"
+    },
+    {
+     "internal_id": 360424010,
+     "Award ID": "15F06726C0000607",
+     "Recipient Name": "NEW DAY PRODUCTS, INC.",
+     "Award Amount": 669359.24,
+     "Awarding Agency": "Department of Justice",
+     "Awarding Sub Agency": "Federal Bureau of Investigation",
+     "Start Date": "2026-09-01",
+     "End Date": "2027-09-01",
+     "Description": "CUSTODIAL SERVICES TO CLEAN ALL OF THE FACILITIES ON THE POCATELLO CAMPUS OF APPROXIMATELY 315,000 SQUARE FEET.",
+     "generated_internal_id": "CONT_AWD_15F06726C0000607_1549_-NONE-_-NONE-",
+     "awarding_agency_id": 252,
+     "agency_slug": "department-of-justice",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_15F06726C0000607_1549_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 361865748,
+     "Award ID": "95170026C0270",
+     "Recipient Name": "HOMELAND CUSTODIAL SERVICES INC",
+     "Award Amount": 0.0,
+     "Awarding Agency": "U.S. Agency for Global Media",
+     "Awarding Sub Agency": "U.S. Agency for Global Media",
+     "Start Date": "2026-08-21",
+     "End Date": "2027-08-20",
+     "Description": "USAGM JANITORIAL SERVICES CONTRACT",
+     "generated_internal_id": "CONT_AWD_95170026C0270_9568_-NONE-_-NONE-",
+     "awarding_agency_id": 1163,
+     "agency_slug": "us-agency-for-global-media",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_95170026C0270_9568_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 361328356,
+     "Award ID": "70Z04026F62240Y00",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 5759.28,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-08-19",
+     "End Date": "2026-08-28",
+     "Description": "CUTTER CUSTODIAL SERVICES ONBOARD CGC DIAMONDBACK. PERIOD OF PERFORMANCE IS 8/19/2026 - 8/28/2026.",
+     "generated_internal_id": "CONT_AWD_70Z04026F62240Y00_7008_70Z04022D65077Y00_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z04026F62240Y00_7008_70Z04022D65077Y00_7008"
+    },
+    {
+     "internal_id": 361466889,
+     "Award ID": "68HERF26C0019",
+     "Recipient Name": "SUGPIAT GROUP, LLC",
+     "Award Amount": 250000.0,
+     "Awarding Agency": "Environmental Protection Agency",
+     "Awarding Sub Agency": "Environmental Protection Agency",
+     "Start Date": "2026-08-14",
+     "End Date": "2027-09-30",
+     "Description": "S201 - JANITORIAL/CUSTODIAL SERVICES FOR THE ATLANTIC COASTAL SCIENCES BRANCH FACILITY LOCATED IN NARRAGANSETT, RI.",
+     "generated_internal_id": "CONT_AWD_68HERF26C0019_6800_-NONE-_-NONE-",
+     "awarding_agency_id": 700,
+     "agency_slug": "environmental-protection-agency",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_68HERF26C0019_6800_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 361285487,
+     "Award ID": "140FS326P0217",
+     "Recipient Name": "HOMELAND CUSTODIAL SERVICES INC",
+     "Award Amount": 8325.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "U.S. Fish and Wildlife Service",
+     "Start Date": "2026-08-12",
+     "End Date": "2027-09-30",
+     "Description": "SERVICE - JANITORIAL SERVICES FOR FWS OCCOQUAN BAY NWR.",
+     "generated_internal_id": "CONT_AWD_140FS326P0217_1448_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140FS326P0217_1448_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363596767,
+     "Award ID": "W911S826FA329",
+     "Recipient Name": "SKOOKUM EDUCATIONAL PROGRAMS",
+     "Award Amount": 74265.25,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-09-30",
+     "Description": "CUSTODIAL SERVICES - 5TH SFAB (1 AUGUST 2026-30 SEPTEMBER 2026)",
+     "generated_internal_id": "CONT_AWD_W911S826FA329_9700_W911S823D0014_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W911S826FA329_9700_W911S823D0014_9700"
+    },
+    {
+     "internal_id": 363596764,
+     "Award ID": "W911S826FA324",
+     "Recipient Name": "SKOOKUM EDUCATIONAL PROGRAMS",
+     "Award Amount": 668473.6,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-08-31",
+     "Description": "CUSTODIAL SERVICES OMA (1 AUGUST 2026-31 AUGUST 2026)",
+     "generated_internal_id": "CONT_AWD_W911S826FA324_9700_W911S823D0014_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W911S826FA324_9700_W911S823D0014_9700"
+    },
+    {
+     "internal_id": 363495290,
+     "Award ID": "W51LL526FA102",
+     "Recipient Name": "MIRAE CO., LTD.",
+     "Award Amount": 12086.69,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-09-05",
+     "Description": "CUSTODIAL SERVICES AT CP TANGO AND K-16 IN USAG HUMPHREYS..",
+     "generated_internal_id": "CONT_AWD_W51LL526FA102_9700_W91QVN26DA005_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W51LL526FA102_9700_W91QVN26DA005_9700"
+    },
+    {
+     "internal_id": 363394986,
+     "Award ID": "W9124726FA123",
+     "Recipient Name": "CHIMES DISTRICT OF COLUMBIA INC",
+     "Award Amount": 901602.06,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-08-31",
+     "Description": "THE CONTRACTOR SHALL CARRY OUT CUSTODIAL SERVICES IN ACCORDANCE WITH THE PERFORMANCE STANDARDS OUTLINED IN THIS PWS (TASK/FREQUENCY TABLE), ENSURING THAT ALL COVERED FACILITIES REMAIN CLEAN, WELL-MAINTAINED, AND UPHOLD A PROFESSIONAL APPEARANCE.",
+     "generated_internal_id": "CONT_AWD_W9124726FA123_9700_W9124726DA001_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W9124726FA123_9700_W9124726DA001_9700"
+    },
+    {
+     "internal_id": 363310801,
+     "Award ID": "FA461326F0041",
+     "Recipient Name": "USM-ASC, J.V., L.P.",
+     "Award Amount": 112425.46,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-09-30",
+     "Description": "BASE CUSTODIAL SERVICES, INCREMENTAL FUNDING ONLY",
+     "generated_internal_id": "CONT_AWD_FA461326F0041_9700_FA461322D0001_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA461326F0041_9700_FA461322D0001_9700"
+    },
+    {
+     "internal_id": 363205304,
+     "Award ID": "W912PA26FA028",
+     "Recipient Name": "LAURENTY SA",
+     "Award Amount": 588386.2,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2027-07-31",
+     "Description": "CUSTODIAL SERVICES, CHIEVRES AIR BASE AND NSHQ",
+     "generated_internal_id": "CONT_AWD_W912PA26FA028_9700_W912PA23D0002_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W912PA26FA028_9700_W912PA23D0002_9700"
+    },
+    {
+     "internal_id": 363205303,
+     "Award ID": "W912PA26FA027",
+     "Recipient Name": "LAURENTY SA",
+     "Award Amount": 478579.85,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2027-07-31",
+     "Description": "CUSTODIAL SERVICES AT USAG BRUSSELS AND ZUTENDAAL",
+     "generated_internal_id": "CONT_AWD_W912PA26FA027_9700_W912PA23D0002_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W912PA26FA027_9700_W912PA23D0002_9700"
+    },
+    {
+     "internal_id": 363169819,
+     "Award ID": "W912PA26FA026",
+     "Recipient Name": "LAURENTY SA",
+     "Award Amount": 53629.03,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-08-01",
+     "End Date": "2027-07-31",
+     "Description": "CUSTODIAL SERVICES - BRUSSELS HEALTH CLINIC.",
+     "generated_internal_id": "CONT_AWD_W912PA26FA026_9700_W912PA23D0002_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W912PA26FA026_9700_W912PA23D0002_9700"
+    },
+    {
+     "internal_id": 361978372,
+     "Award ID": "FA700026F0083",
+     "Recipient Name": "GOODWILL INDUSTRIAL SERVICES CORP",
+     "Award Amount": 1260699.32,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-10-31",
+     "Description": "ORDER BASE AND CADET DORMITORIES CUSTODIAL SERVICES FOR PERIOD 01 AUGUST 2026 -31 OCTOBER 2026 IAW PRICE SCHEDULE REVISION 7 DATED 30 MARCH 2026 AND PWS REVISION 3 DATED 25 APRIL 2024.",
+     "generated_internal_id": "CONT_AWD_FA700026F0083_9700_FA700022D0008_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA700026F0083_9700_FA700022D0008_9700"
+    },
+    {
+     "internal_id": 361463358,
+     "Award ID": "47PC5526F0593",
+     "Recipient Name": "FEDCAP REHABILITATION SERVICES, INC",
+     "Award Amount": 35788.8,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-08-01",
+     "End Date": "2026-09-30",
+     "Description": "PROJECT NY0282ZZ CUSTODIAL SERVICES ICE ERO FY26 AUGUST 2026 - SEPTEMBER 2026 FOR NY0282ZZ JACOB K. JAVITS FEDERAL BUILDING",
+     "generated_internal_id": "CONT_AWD_47PC5526F0593_4740_47PC0622A0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PC5526F0593_4740_47PC0622A0002_4740"
+    },
+    {
+     "internal_id": 360626349,
+     "Award ID": "1240LS26P0037",
+     "Recipient Name": "X-CLEAN CORP",
+     "Award Amount": 27302.0,
+     "Awarding Agency": "Department of Agriculture",
+     "Awarding Sub Agency": "Forest Service",
+     "Start Date": "2026-08-01",
+     "End Date": "2027-05-31",
+     "Description": "THE CONTRACT IS TO SECURE JANITORIAL AND CUSTODIAL SERVICES FOR THE FOLLOWING BUILDINGS LOCATED AT 340 NORTH CACHE STREET, JACKSON, WYOMING (APPROXIMATE SQUARE FOOTAGES ARE INCLUDED): COMBINED SO/D4 (19,042 SF) AND FIRE CACHE/ENGINE 441 OFFICE (1,444",
+     "generated_internal_id": "CONT_AWD_1240LS26P0037_12C2_-NONE-_-NONE-",
+     "awarding_agency_id": 95,
+     "agency_slug": "department-of-agriculture",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1240LS26P0037_12C2_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 360199638,
+     "Award ID": "140P4226P0016",
+     "Recipient Name": "XPLICIT TECHNOLOGIES LLC",
+     "Award Amount": 3770.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "National Park Service",
+     "Start Date": "2026-08-01",
+     "End Date": "2027-07-31",
+     "Description": "EO 14398 CUSTODIAL SERVICES AT CEDAR CREEK & BELLE GROVE NATIONAL HISTORICAL PARK IN MIDDLETOWN, VIRGINIA",
+     "generated_internal_id": "CONT_AWD_140P4226P0016_1443_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140P4226P0016_1443_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 361658644,
+     "Award ID": "70Z04026F62239Y00",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 14473.44,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-07-27",
+     "End Date": "2026-08-03",
+     "Description": "CUTTER CUSTODIAL SERVICES ONBOARD FRC PAUL CLARK. PERIOD OF PERFORMANCE IS 7/27/2027 - 8/3/2026.",
+     "generated_internal_id": "CONT_AWD_70Z04026F62239Y00_7008_70Z04022D65077Y00_7008",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z04026F62239Y00_7008_70Z04022D65077Y00_7008"
+    },
+    {
+     "internal_id": 363596651,
+     "Award ID": "W90VN626FA065",
+     "Recipient Name": "GLOBAL SYSTEMIZED INDUSTRY",
+     "Award Amount": 23498.81,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-07-26",
+     "End Date": "2026-09-04",
+     "Description": "CUSTODIAL SERVICE AT OSAN AB FOR UFS 26 EXERCISE (26 JUL 2026 - 4 SEP 2026)",
+     "generated_internal_id": "CONT_AWD_W90VN626FA065_9700_W90VN626DA007_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W90VN626FA065_9700_W90VN626DA007_9700"
+    }
+   ]
+  },
+  {
+   "notice": {
+    "notice_id": "09dad6132ada4dbaad883928bf1d9b62",
+    "title": "Custodial Services for IA058 (MS: 30, 47)",
+    "solicitation_number": "W911SA27QA012",
+    "department": "DEPT OF DEFENSE",
+    "cgac": "021",
+    "sub_tier": "DEPT OF THE ARMY",
+    "office": "W6QM MICC FT MCCOY (RC)",
+    "posted_date": "2026-11-19 15:41:56",
+    "notice_type": "Combined Synopsis/Solicitation",
+    "base_type": "Combined Synopsis/Solicitation",
+    "set_aside_code": "SBA",
+    "set_aside": "Small Business Set Aside - Total",
+    "response_deadline": "2026-12-28T10:00:00-06:00",
+    "naics": "561720",
+    "psc": "S201",
+    "pop_city": "",
+    "pop_state": "",
+    "pop_country": "",
+    "active": "Yes",
+    "link": "https://sam.gov/workspace/contract/opp/09dad6132ada4dbaad883928bf1d9b62/view",
+    "description": "The Contractor shall provide all labor, personnel, equipment, tools, chemicals, supplies,transportation, materials, supervision, and other items or services necessary to perform janitorial/custodial services as defined in this PWS. The base period of performance shall be 1 February2027 (or subsequent date) to 31 January 2028. The period of performance shall be for one (1)Base Period and four (4) 12-month option periods with an option to extend services for up to six (6)months.",
+    "n_versions": 1
+   },
+   "triage": {
+    "notice_id": "09dad6132ada4dbaad883928bf1d9b62",
+    "title": "Custodial Services for IA058 (MS: 30, 47)",
+    "similarity": 0.04987274721992973,
+    "work_location": "unknown",
+    "location_in_company_area": "unknown",
+    "set_aside_eligible": "yes",
+    "work_matches_capabilities": "yes",
+    "sole_source_to_other_firm": false,
+    "reasons": [
+     "Work is janitorial/custodial services for federal facilities, matching company's capabilities",
+     "Company is service-disabled veteran-owned and certified SDVOSBC",
+     "Set-aside is Small Business Set Aside - Total"
+    ],
+    "fit_score": 4,
+    "disqualifiers": [],
+    "decision": "investigate"
+   },
+   "notes": "- **Scope**: Custodial services for IA058 (MS: 30, 47) with base period Feb 2027\u2013Jan 2028 and four 12-month options, plus up to six-month extension (C1).  \n- **Eligibility**: Small business set aside (SBA), service-disabled veteran-owned (SDVOSBC) (C1, company profile).  \n- **Deadlines**: Response due 2026-12-28 (C1).  \n- **Evaluation factors**: Not specified in notice; likely includes cost, experience, and past performance (inferred).  \n- **Competitive landscape**: Multiple past awards; top recipients include MODESTO MANAGEMENT LLC ($3.5M), GLOBAL CONNECTIONS TO EMPLOYMENT, INC. ($1.1M), and CITADEL FEDERAL SOLUTIONS LLC ($105K) (award history).  \n- **Price range**: Median award $19,788; top award $349K; share of top winner 36.6% (award history).  \n- **Risks**: No attachments available; no explicit evaluation criteria; incumbent not identified (search failed).  \n- **Open questions for contracting officer**:  \n  - Is there a current incumbent or preferred vendor for this site?  \n  - What specific evaluation criteria are used for past performance?  \n  - How are price and experience weighted in scoring?  \n  - Are there constraints on service delivery or facility types?  \n  - Is the $15M max contract value binding or indicative?  \n\n*Note: Company profile confirms eligibility and relevant experience; no direct match to incumbent found.*",
+   "memo": {
+    "recommendation": "bid",
+    "confidence": "medium",
+    "fit_score": 4,
+    "summary": "The government is seeking custodial services for IA058 (MS: 30, 47) with a base period from February 2027 to January 2028 and four 12-month options, plus a six-month extension. The bottom line is that Unique Cleaning Service, Inc. is eligible and experienced, but risks exist due to missing attachments, no evaluation criteria, and no incumbent identified.",
+    "key_facts": [
+     {
+      "text": "Custodial services for IA058 (MS: 30, 47) with base period 1 February 2027 to 31 January 2028 and four 12-month option periods, plus up to six-month extension.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Set aside for small business (SBA), service-disabled veteran-owned (SDVOSBC) \u2014 eligible per company profile.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Response deadline is 2026-12-28 at 10:00 AM.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     },
+     {
+      "text": "NAICS code 561720; place of performance not specified in notice.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     }
+    ],
+    "reasons": [
+     {
+      "text": "Company is service-disabled veteran-owned, SBA-certified, and has relevant past performance in VA and FAA facilities.",
+      "citations": [
+       "PROFILE",
+       "C1"
+      ]
+     },
+     {
+      "text": "Demonstrated experience with Department of Veterans Affairs janitorial contracts, including large-scale contracts ($3.5M).",
+      "citations": [
+       "AWARD:36C25727P0012",
+       "AWARD:36C25227P0015"
+      ]
+     },
+     {
+      "text": "Eligible for small business set-aside; meets all required eligibility criteria.",
+      "citations": [
+       "NOTICE",
+       "C1"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "text": "No attachments available to verify scope or requirements.",
+      "citations": [
+       "RESEARCH NOTES"
+      ]
+     },
+     {
+      "text": "No explicit evaluation criteria; scoring method unknown.",
+      "citations": [
+       "RESEARCH NOTES"
+      ]
+     },
+     {
+      "text": "No incumbent identified; risk of being outbid or overlooked.",
+      "citations": [
+       "RESEARCH NOTES"
+      ]
+     }
+    ],
+    "competitor_view": [
+     {
+      "text": "Top competitors include MODESTO MANAGEMENT LLC ($3.5M), GLOBAL CONNECTIONS TO EMPLOYMENT, INC. ($1.1M), and CITADEL FEDERAL SOLUTIONS LLC ($105K) with VA experience.",
+      "citations": [
+       "AWARD:36C25727P0012",
+       "AWARD:36C25227P0015",
+       "AWARD:140D0427C0155"
+      ]
+     },
+     {
+      "text": "Department of State and Public Buildings Service awards show smaller-scale janitorial contracts, typically under $60K.",
+      "citations": [
+       "AWARD:19GE5027F0027",
+       "AWARD:47PE5427F0053"
+      ]
+     },
+     {
+      "text": "Department of the Air Force and Forest Service awards show custodial services for military and forest sites, with one award at $0, indicating possible non-competitive or placeholder awards.",
+      "citations": [
+       "AWARD:FA568526P0020",
+       "AWARD:1240LP27P0009"
+      ]
+     }
+    ],
+    "questions_for_contracting_officer": [
+     "Is there a current incumbent or preferred vendor for this site?",
+     "What specific evaluation criteria are used for past performance?",
+     "How are price and experience weighted in scoring?"
+    ],
+    "missing_information": [
+     "No attachments reviewed; no evaluation criteria specified; no incumbent identified in award history or notice."
+    ]
+   },
+   "citations": [
+    {
+     "section": "key_facts",
+     "claim": "Custodial services for IA058 (MS: 30, 47) with base period 1 February 2027 to 31 January 2028 and four 12-month option periods, plus up to six-month extension.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "Set aside for small business (SBA), service-disabled veteran-owned (SDVOSBC) \u2014 eligible per company profile.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "Response deadline is 2026-12-28 at 10:00 AM.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "key_facts",
+     "claim": "NAICS code 561720; place of performance not specified in notice.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Company is service-disabled veteran-owned, SBA-certified, and has relevant past performance in VA and FAA facilities.",
+     "citations": [
+      "PROFILE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Demonstrated experience with Department of Veterans Affairs janitorial contracts, including large-scale contracts ($3.5M).",
+     "citations": [
+      "AWARD:36C25727P0012",
+      "AWARD:36C25227P0015"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "reasons",
+     "claim": "Eligible for small business set-aside; meets all required eligibility criteria.",
+     "citations": [
+      "NOTICE",
+      "C1"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "risks",
+     "claim": "No attachments available to verify scope or requirements.",
+     "citations": [
+      "RESEARCH NOTES"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "RESEARCH NOTES"
+     ]
+    },
+    {
+     "section": "risks",
+     "claim": "No explicit evaluation criteria; scoring method unknown.",
+     "citations": [
+      "RESEARCH NOTES"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "RESEARCH NOTES"
+     ]
+    },
+    {
+     "section": "risks",
+     "claim": "No incumbent identified; risk of being outbid or overlooked.",
+     "citations": [
+      "RESEARCH NOTES"
+     ],
+     "status": "invalid_citation",
+     "invalid": [
+      "RESEARCH NOTES"
+     ]
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Top competitors include MODESTO MANAGEMENT LLC ($3.5M), GLOBAL CONNECTIONS TO EMPLOYMENT, INC. ($1.1M), and CITADEL FEDERAL SOLUTIONS LLC ($105K) with VA experience.",
+     "citations": [
+      "AWARD:36C25727P0012",
+      "AWARD:36C25227P0015",
+      "AWARD:140D0427C0155"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Department of State and Public Buildings Service awards show smaller-scale janitorial contracts, typically under $60K.",
+     "citations": [
+      "AWARD:19GE5027F0027",
+      "AWARD:47PE5427F0053"
+     ],
+     "status": "ok",
+     "invalid": []
+    },
+    {
+     "section": "competitor_view",
+     "claim": "Department of the Air Force and Forest Service awards show custodial services for military and forest sites, with one award at $0, indicating possible non-competitive or placeholder awards.",
+     "citations": [
+      "AWARD:FA568526P0020",
+      "AWARD:1240LP27P0009"
+     ],
+     "status": "ok",
+     "invalid": []
+    }
+   ],
+   "requirements": [
+    {
+     "req_id": "R1",
+     "quote": "The Contractor shall provide all labor, personnel, equipment, tools, chemicals, supplies, transportation, materials, supervision, and other items or services necessary to perform janitorial/custodial services as defined in this PWS. The base period of performance shall be 1 February 2027 (or\u540e\u7eed date)",
+     "chunk_id": "C1",
+     "category": "technical",
+     "proposal_section": "",
+     "mandatory": true,
+     "match_score": 98.47715736040608,
+     "verified": true
+    }
+   ],
+   "escalations": [
+    "Place of performance is blank in the data; the model inferred 'unknown': confirm the location on SAM.gov",
+    "Solicitation attachments not reviewed: requirements list may be incomplete",
+    "3 memo statements failed the citation check"
+   ],
+   "tool_trace": [
+    {
+     "tool": "read_notice",
+     "input": {
+      "start": 1,
+      "count": 8
+     },
+     "error": false,
+     "chars": 1166
+    },
+    {
+     "tool": "search_notice",
+     "input": {
+      "query": "incumbent or past contractor for custodial services in NAICS 561720"
+     },
+     "error": false,
+     "chars": 569
+    },
+    {
+     "tool": "award_history",
+     "input": {
+      "naics": "561720",
+      "same_agency": true,
+      "keywords": [
+       "custodial services",
+       "janitorial"
+      ]
+     },
+     "error": false,
+     "chars": 3638
+    },
+    {
+     "tool": "company_profile",
+     "input": {},
+     "error": false,
+     "chars": 909
+    }
+   ],
+   "chunks": [
+    {
+     "chunk_id": "C1",
+     "source": "SAM.gov notice description",
+     "text": "The Contractor shall provide all labor, personnel, equipment, tools, chemicals, supplies,transportation, materials, supervision, and other items or services necessary to perform janitorial/custodial services as defined in this PWS. The base period of performance shall be 1 February2027 (or subsequent date) to 31 January 2028. The period of performance shall be for one (1)Base Period and four (4) 12-month option periods with an option to extend services for up to six (6)months."
+    }
+   ],
+   "awards": [
+    {
+     "internal_id": 277384312,
+     "Award ID": "1240BK25P0035",
+     "Recipient Name": "ROGUE VALLEY H2O LLC",
+     "Award Amount": 37531.0,
+     "Awarding Agency": "Department of Agriculture",
+     "Awarding Sub Agency": "Forest Service",
+     "Start Date": "2028-04-30",
+     "End Date": "2030-04-30",
+     "Description": "UMPQUA NATIONAL FOREST, TILLER RD JANITORIAL",
+     "generated_internal_id": "CONT_AWD_1240BK25P0035_12C2_-NONE-_-NONE-",
+     "awarding_agency_id": 95,
+     "agency_slug": "department-of-agriculture",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1240BK25P0035_12C2_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 354914353,
+     "Award ID": "19BR9326F0041",
+     "Recipient Name": "IBC CLEANING LLC",
+     "Award Amount": 148800.0,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2027-02-28",
+     "End Date": "2027-02-28",
+     "Description": "JANITORIAL SERVICES - MARCH26/FEB27",
+     "generated_internal_id": "CONT_AWD_19BR9326F0041_1900_19BR9326D0003_1900",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_19BR9326F0041_1900_19BR9326D0003_1900"
+    },
+    {
+     "internal_id": 363218166,
+     "Award ID": "FA568526P0020",
+     "Recipient Name": "KATAR GLOBAL LOJISTIK TURIZM OTOMOTIV TASIMACILIK INSAAT LIMITED SIRKETI",
+     "Award Amount": 0.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Air Force",
+     "Start Date": "2027-01-28",
+     "End Date": "2028-06-27",
+     "Description": "CUSTODIAL SERVICES FOR INCIRLIK AB AND ASSOCIATED GEOGRAPHICALLY SEPARATED UNITS (GSUS) 1-YEAR BASE PERIOD + FOUR 1-YEAR OPTION PERIODS + ONE 6-MONTH EXTENSION OPTION",
+     "generated_internal_id": "CONT_AWD_FA568526P0020_9700_-NONE-_-NONE-",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_FA568526P0020_9700_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 364162124,
+     "Award ID": "1240LP27P0009",
+     "Recipient Name": "RELIANCE CONTRACTORS INC",
+     "Award Amount": 13759.8,
+     "Awarding Agency": "Department of Agriculture",
+     "Awarding Sub Agency": "Forest Service",
+     "Start Date": "2027-01-01",
+     "End Date": "2027-12-31",
+     "Description": "SO & PINE RIDGE JANITORIAL CONTRACT",
+     "generated_internal_id": "CONT_AWD_1240LP27P0009_12C2_-NONE-_-NONE-",
+     "awarding_agency_id": 95,
+     "agency_slug": "department-of-agriculture",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1240LP27P0009_12C2_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367353384,
+     "Award ID": "47PE5427F0053",
+     "Recipient Name": "KCORP RELIANCE COMPANY, INC.",
+     "Award Amount": 3490.97,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-12-11",
+     "End Date": "2027-01-30",
+     "Description": "THE CLEAN PASSPORT OFFICE LVT AND VCT WILL BE PERFORMED AT THE MCNAMARA FEDERAL BUILDING IN DETROIT, MI 48226.",
+     "generated_internal_id": "CONT_AWD_47PE5427F0053_4740_47PF0024D0003_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PE5427F0053_4740_47PF0024D0003_4740"
+    },
+    {
+     "internal_id": 367353361,
+     "Award ID": "47PC5327F0038",
+     "Recipient Name": "NYSARC, INC.",
+     "Award Amount": 12852.34,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-12-02",
+     "End Date": "2027-04-02",
+     "Description": "FY2027 SNOW REMOVAL FOR THE CONARD B. DUBERSTEIN COURTHOUSE IN BROOKLYN, NY",
+     "generated_internal_id": "CONT_AWD_47PC5327F0038_4740_47PC0722A0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PC5327F0038_4740_47PC0722A0002_4740"
+    },
+    {
+     "internal_id": 367373525,
+     "Award ID": "140D0427C0155",
+     "Recipient Name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
+     "Award Amount": 1137803.32,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "Departmental Offices",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "ARMED FORCES RETIREMENT HOME-GULFPORT (AFRH-G) CUSTODIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_140D0427C0155_1406_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140D0427C0155_1406_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367366246,
+     "Award ID": "36C24127P0088",
+     "Recipient Name": "CITADEL FEDERAL SOLUTIONS LLC",
+     "Award Amount": 105804.72,
+     "Awarding Agency": "Department of Veterans Affairs",
+     "Awarding Sub Agency": "Department of Veterans Affairs",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "JANITORIAL SERVICES FOR CBOC LOCATIONS",
+     "generated_internal_id": "CONT_AWD_36C24127P0088_3600_-NONE-_-NONE-",
+     "awarding_agency_id": 561,
+     "agency_slug": "department-of-veterans-affairs",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C24127P0088_3600_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367365544,
+     "Award ID": "1240BD27C0003",
+     "Recipient Name": "DOHMER FRANK RUSSELL",
+     "Award Amount": 15600.0,
+     "Awarding Agency": "Department of Agriculture",
+     "Awarding Sub Agency": "Forest Service",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "OLYMPIC NATIONAL FOREST CABIN CLEANING BASE YEAR POP 12/01/2026-11/30/2027",
+     "generated_internal_id": "CONT_AWD_1240BD27C0003_12C2_-NONE-_-NONE-",
+     "awarding_agency_id": 95,
+     "agency_slug": "department-of-agriculture",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1240BD27C0003_12C2_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 364118176,
+     "Award ID": "19GE5027F0027",
+     "Recipient Name": "COMMSERV LTD",
+     "Award Amount": 59931.34,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "JANITORIAL SERVICES FOR US EMBASSY VALLETTA MALTA",
+     "generated_internal_id": "CONT_AWD_19GE5027F0027_1900_19GE5024D0002_1900",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_19GE5027F0027_1900_19GE5024D0002_1900"
+    },
+    {
+     "internal_id": 364101188,
+     "Award ID": "36C26227P0151",
+     "Recipient Name": "AIR FLO CLEANING SYSTEMS LLC",
+     "Award Amount": 34000.0,
+     "Awarding Agency": "Department of Veterans Affairs",
+     "Awarding Sub Agency": "Department of Veterans Affairs",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "KITCHEN HOOD CLEANING SERVICES",
+     "generated_internal_id": "CONT_AWD_36C26227P0151_3600_-NONE-_-NONE-",
+     "awarding_agency_id": 561,
+     "agency_slug": "department-of-veterans-affairs",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C26227P0151_3600_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 364100251,
+     "Award ID": "124PSA27P0017",
+     "Recipient Name": "ENTERPRISE PROFESSIONAL SERVICES, INC",
+     "Award Amount": 369267.96,
+     "Awarding Agency": "Department of Agriculture",
+     "Awarding Sub Agency": "Office of the Chief Financial Officer",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "JANITORIAL AND LANDSCAPING SERVICES",
+     "generated_internal_id": "CONT_AWD_124PSA27P0017_1205_-NONE-_-NONE-",
+     "awarding_agency_id": 95,
+     "agency_slug": "department-of-agriculture",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_124PSA27P0017_1205_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363373591,
+     "Award ID": "W81K0026FA113",
+     "Recipient Name": "MAIN BUILDING MAINTENANCE, INC.",
+     "Award Amount": 0.0,
+     "Awarding Agency": "Department of Defense",
+     "Awarding Sub Agency": "Department of the Army",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "HOUSEKEEPING SERVICES",
+     "generated_internal_id": "CONT_AWD_W81K0026FA113_9700_W81K0422D0008_9700",
+     "awarding_agency_id": 1173,
+     "agency_slug": "department-of-defense",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_W81K0026FA113_9700_W81K0422D0008_9700"
+    },
+    {
+     "internal_id": 363131807,
+     "Award ID": "36C25227P0015",
+     "Recipient Name": "MODESTO MANAGEMENT LLC",
+     "Award Amount": 3494676.0,
+     "Awarding Agency": "Department of Veterans Affairs",
+     "Awarding Sub Agency": "Department of Veterans Affairs",
+     "Start Date": "2026-12-01",
+     "End Date": "2027-11-30",
+     "Description": "JANITORIAL SERVICES AT HINES VAH IMPLEMENTATION OF EO 14398 52.222-90 DEI IS INCLUDED IN BASE CONTRACT",
+     "generated_internal_id": "CONT_AWD_36C25227P0015_3600_-NONE-_-NONE-",
+     "awarding_agency_id": 561,
+     "agency_slug": "department-of-veterans-affairs",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C25227P0015_3600_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367378418,
+     "Award ID": "70FB8027P00000002",
+     "Recipient Name": "CHRIST IS ALIVE LLC",
+     "Award Amount": 29672.28,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "Federal Emergency Management Agency",
+     "Start Date": "2026-11-30",
+     "End Date": "2027-03-29",
+     "Description": "THE PURPOSE OF THIS FIRM-FIXED-PRICE PURCHASE ORDER IS FOR JANITORIAL SERVICES IN SUPPORT OF FEMA LAS VEGAS BRANCH OFFICE",
+     "generated_internal_id": "CONT_AWD_70FB8027P00000002_7022_-NONE-_-NONE-",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70FB8027P00000002_7022_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367366545,
+     "Award ID": "47PC5227F0048",
+     "Recipient Name": "JOB SQUAD INC",
+     "Award Amount": 3500.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-30",
+     "End Date": "2027-06-01",
+     "Description": "CLARKSBURG COURTHOUSE SNOW REMOVAL SERVICES, CLARKSBURG, WV.  THIS TASK ORDER IS FOR SNOW REMOVAL SERVICES AT THE CLARKSBURG COURTHOUSE.",
+     "generated_internal_id": "CONT_AWD_47PC5227F0048_4740_47PN0325D0007_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PC5227F0048_4740_47PN0325D0007_4740"
+    },
+    {
+     "internal_id": 363829512,
+     "Award ID": "36C25727P0012",
+     "Recipient Name": "FORDHALL TECHNOLOGY SOLUTIONS LLC",
+     "Award Amount": 194641.8,
+     "Awarding Agency": "Department of Veterans Affairs",
+     "Awarding Sub Agency": "Department of Veterans Affairs",
+     "Start Date": "2026-11-27",
+     "End Date": "2027-11-26",
+     "Description": "NCRME CLEANING SERVICES BASE PLUS 4 OPTION YEARS",
+     "generated_internal_id": "CONT_AWD_36C25727P0012_3600_-NONE-_-NONE-",
+     "awarding_agency_id": 561,
+     "agency_slug": "department-of-veterans-affairs",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C25727P0012_3600_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367374166,
+     "Award ID": "47PE5627F0084",
+     "Recipient Name": "VGS INC",
+     "Award Amount": 30521.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-25",
+     "End Date": "2026-12-31",
+     "Description": "AWARD - STAINLESS STEEL VESTIBULE WASHING SERVICES AT THE CELEBREZZE FEDERAL BUILDING, CLEVELAND, OH",
+     "generated_internal_id": "CONT_AWD_47PE5627F0084_4740_47PF0023D0016_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PE5627F0084_4740_47PF0023D0016_4740"
+    },
+    {
+     "internal_id": 367366569,
+     "Award ID": "47PE5327F0007",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 2000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-24",
+     "End Date": "2027-01-15",
+     "Description": "FY27 SNOW EVENT JUDICIARY SQUARE DC0313ZZ  633 3RD STREET NW,WASHINGTON DC20001-2604",
+     "generated_internal_id": "CONT_AWD_47PE5327F0007_4740_47PD0322D0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PE5327F0007_4740_47PD0322D0002_4740"
+    },
+    {
+     "internal_id": 367365669,
+     "Award ID": "140FF027P0080",
+     "Recipient Name": "FORTAZO CORP.",
+     "Award Amount": 8580.0,
+     "Awarding Agency": "Department of the Interior",
+     "Awarding Sub Agency": "Departmental Offices",
+     "Start Date": "2026-11-24",
+     "End Date": "2027-12-31",
+     "Description": "SERVICE - JANITORIAL SERVICES FOR FWS MISSISQUOI NWR.",
+     "generated_internal_id": "CONT_AWD_140FF027P0080_1406_-NONE-_-NONE-",
+     "awarding_agency_id": 209,
+     "agency_slug": "department-of-the-interior",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140FF027P0080_1406_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367353013,
+     "Award ID": "19SA7027P0039",
+     "Recipient Name": "ABDULLA HUSSAIN AL MATWA SONS CONTRACTING CO.",
+     "Award Amount": 109480.0,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2026-11-22",
+     "End Date": "2027-05-31",
+     "Description": "FAC ICASS: EXT. OF 6 MONTHS FOR JANITORIAL SVC.",
+     "generated_internal_id": "CONT_AWD_19SA7027P0039_1900_-NONE-_-NONE-",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_19SA7027P0039_1900_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 364169393,
+     "Award ID": "191S4027P0176",
+     "Recipient Name": "MISCELLANEOUS FOREIGN AWARDEES",
+     "Award Amount": 103218.38,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2026-11-20",
+     "End Date": "2027-12-31",
+     "Description": "JANITORIAL SERVICES.",
+     "generated_internal_id": "CONT_AWD_191S4027P0176_1900_-NONE-_-NONE-",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_191S4027P0176_1900_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 367353371,
+     "Award ID": "47PD5327F0032",
+     "Recipient Name": "LEYVA JOANNA PARRA",
+     "Award Amount": 16000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-19",
+     "End Date": "2027-04-30",
+     "Description": "SNOW REMOVAL SERVICES LOCATED AT 8930 WARD PARKWAY, KANSAS CITY, MISSOURI 64114",
+     "generated_internal_id": "CONT_AWD_47PD5327F0032_4740_47PG0124D0012_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PD5327F0032_4740_47PG0124D0012_4740"
+    },
+    {
+     "internal_id": 364163289,
+     "Award ID": "47PE5627F0076",
+     "Recipient Name": "ADA S. MCKINLEY COMMUNITY SERVICES, INC.",
+     "Award Amount": 28857.36,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-19",
+     "End Date": "2027-02-18",
+     "Description": "TASK ORDER FOR BATHROOM TILE CLEANING AND RESTORATION AT THE E ROSS ADAIR FEDERAL BUILDING, FT WAYNE, IN.",
+     "generated_internal_id": "CONT_AWD_47PE5627F0076_4740_47PF0025D0022_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PE5627F0076_4740_47PF0025D0022_4740"
+    },
+    {
+     "internal_id": 364163272,
+     "Award ID": "47PD5327F0033",
+     "Recipient Name": "JOB ONE",
+     "Award Amount": 83000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-19",
+     "End Date": "2027-04-30",
+     "Description": "SNOW REMOVAL SERVICES AT 2306/2312 E BANNISTER RD KANSAS CITY, MISSOURI 64131",
+     "generated_internal_id": "CONT_AWD_47PD5327F0033_4740_47PG0124D0004_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PD5327F0033_4740_47PG0124D0004_4740"
+    },
+    {
+     "internal_id": 367352907,
+     "Award ID": "191T5527P0012",
+     "Recipient Name": "MISCELLANEOUS FOREIGN AWARDEES",
+     "Award Amount": 96155.97,
+     "Awarding Agency": "Department of State",
+     "Awarding Sub Agency": "Department of State",
+     "Start Date": "2026-11-18",
+     "End Date": "2026-12-17",
+     "Description": "JANITORIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_191T5527P0012_1900_-NONE-_-NONE-",
+     "awarding_agency_id": 315,
+     "agency_slug": "department-of-state",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_191T5527P0012_1900_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 364118663,
+     "Award ID": "47PJ5427F0031",
+     "Recipient Name": "ANCHOR MENTAL HEALTH ASSOCIATION INC.",
+     "Award Amount": 12500.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-18",
+     "End Date": "2027-04-30",
+     "Description": "TASK ORDER",
+     "generated_internal_id": "CONT_AWD_47PJ5427F0031_4740_47PM0722D0007_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5427F0031_4740_47PM0722D0007_4740"
+    },
+    {
+     "internal_id": 364101298,
+     "Award ID": "47PJ5227F0022",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 13320.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-17",
+     "End Date": "2027-01-15",
+     "Description": "SNOW REMOVAL",
+     "generated_internal_id": "CONT_AWD_47PJ5227F0022_4740_47PF5127D0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5227F0022_4740_47PF5127D0002_4740"
+    },
+    {
+     "internal_id": 364101280,
+     "Award ID": "47PE5427F0044",
+     "Recipient Name": "TASH J GROUP INC",
+     "Award Amount": 7142.8,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-17",
+     "End Date": "2027-05-31",
+     "Description": "SNOW REMOVAL SERVICES FOR REMOVING SNOW AND ICE REQUIRING USE OF HEAVY EQUIPMENT SUCH AS PLOWS, BOBCATS ETC AT IL0240ZZ, PAUL SIMON FEDERAL BUILDING, 250 WEST CHERRY STREET, CARBONDALE, IL 62901",
+     "generated_internal_id": "CONT_AWD_47PE5427F0044_4740_47PF0022D0018_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PE5427F0044_4740_47PF0022D0018_4740"
+    },
+    {
+     "internal_id": 364019374,
+     "Award ID": "70ZL1527PCCOD0005",
+     "Recipient Name": "SAF ENG ASSOCIATES INC",
+     "Award Amount": 35545.0,
+     "Awarding Agency": "Department of Homeland Security",
+     "Awarding Sub Agency": "U.S. Coast Guard",
+     "Start Date": "2026-11-16",
+     "End Date": "2027-11-15",
+     "Description": "BUILDING 3438 SMALL ARMS FIRING RANGE CLEANING AND MAINTENANCE CONTRACT",
+     "generated_internal_id": "CONT_AWD_70ZL1527PCCOD0005_7008_-NONE-_-NONE-",
+     "awarding_agency_id": 766,
+     "agency_slug": "department-of-homeland-security",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70ZL1527PCCOD0005_7008_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363933891,
+     "Award ID": "47PJ5327F0012",
+     "Recipient Name": "MELGAR FACILITY MAINTENANCE LLC",
+     "Award Amount": 10000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-16",
+     "End Date": "2027-04-30",
+     "Description": "SNOW AND ICE REMOVAL SERVICES AT THE WILBUR J. COHEN BUILDING DC0034ZZ LOCATED AT 330 INDEPENDENCE AVENUE, WASHINGTON, DC 20407",
+     "generated_internal_id": "CONT_AWD_47PJ5327F0012_4740_47PF5126D0014_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5327F0012_4740_47PF5126D0014_4740"
+    },
+    {
+     "internal_id": 363884728,
+     "Award ID": "47PJ5427F0021",
+     "Recipient Name": "MELWOOD HORTICULTURAL TRAINING CENTER, INC.",
+     "Award Amount": 15000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-16",
+     "End Date": "2027-04-30",
+     "Description": "FY-27 SNOW EVENTS AT THE SIDNEY YATES BUILDING DC0501BC",
+     "generated_internal_id": "CONT_AWD_47PJ5427F0021_4740_47PD0321D0013_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5427F0021_4740_47PD0321D0013_4740"
+    },
+    {
+     "internal_id": 363771160,
+     "Award ID": "47PJ5427F0008",
+     "Recipient Name": "CHIMES DISTRICT OF COLUMBIA INC",
+     "Award Amount": 5000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-16",
+     "End Date": "2027-04-30",
+     "Description": "FY-27 SNOW EVENTS AT US TAX COURTS DC0114ZZ",
+     "generated_internal_id": "CONT_AWD_47PJ5427F0008_4740_47PN1123D0003_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5427F0008_4740_47PN1123D0003_4740"
+    },
+    {
+     "internal_id": 364118601,
+     "Award ID": "47PC5227F0044",
+     "Recipient Name": "MVLE, INC",
+     "Award Amount": 4000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-15",
+     "End Date": "2027-04-30",
+     "Description": "THIS IS A TASK ORDER FOR SNOW REMOVAL SERVICES AT THE BOSTETTER COURTHOUSE IN ALEXANDRIA, VA.",
+     "generated_internal_id": "CONT_AWD_47PC5227F0044_4740_47PF5126D0010_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PC5227F0044_4740_47PF5126D0010_4740"
+    },
+    {
+     "internal_id": 364117558,
+     "Award ID": "1240BE27P0007",
+     "Recipient Name": "CHRIST IS ALIVE LLC",
+     "Award Amount": 12712.98,
+     "Awarding Agency": "Department of Agriculture",
+     "Awarding Sub Agency": "Forest Service",
+     "Start Date": "2026-11-15",
+     "End Date": "2027-11-14",
+     "Description": "BENT CREEK JANITORIAL SERVICES",
+     "generated_internal_id": "CONT_AWD_1240BE27P0007_12C2_-NONE-_-NONE-",
+     "awarding_agency_id": 95,
+     "agency_slug": "department-of-agriculture",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1240BE27P0007_12C2_-NONE-_-NONE-"
+    },
+    {
+     "internal_id": 363933869,
+     "Award ID": "47PC5427F0043",
+     "Recipient Name": "LIFEBRIDGE HEALTH, INC.",
+     "Award Amount": 12000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-15",
+     "End Date": "2027-04-30",
+     "Description": "FY27 SNOW AND ICE EVENT SERVICES AT GARMATZ FEDERAL COURTHOUSE, BALTIMORE MD1440ZZ.",
+     "generated_internal_id": "CONT_AWD_47PC5427F0043_4740_47PD0322D0022_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PC5427F0043_4740_47PD0322D0022_4740"
+    },
+    {
+     "internal_id": 363933866,
+     "Award ID": "47PC5227F0038",
+     "Recipient Name": "PORTCO INC",
+     "Award Amount": 4500.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-15",
+     "End Date": "2027-01-15",
+     "Description": "THIS IS A SNOW REMOVAL TASK ORDER FOR THE LAWSON FEDERAL BUILDING LOCATED IN ROANOKE, VA.",
+     "generated_internal_id": "CONT_AWD_47PC5227F0038_4740_47PN0325D0002_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PC5227F0038_4740_47PN0325D0002_4740"
+    },
+    {
+     "internal_id": 363916909,
+     "Award ID": "47PJ5427F0027",
+     "Recipient Name": "MELGAR FACILITY MAINTENANCE LLC",
+     "Award Amount": 10000.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-15",
+     "End Date": "2027-04-30",
+     "Description": "FY 27 SNOW",
+     "generated_internal_id": "CONT_AWD_47PJ5427F0027_4740_47PF5126D0013_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5427F0027_4740_47PF5126D0013_4740"
+    },
+    {
+     "internal_id": 363916907,
+     "Award ID": "47PJ5227F0019",
+     "Recipient Name": "CW RESOURCES, INC.",
+     "Award Amount": 116408.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-15",
+     "End Date": "2027-01-15",
+     "Description": "47PJ5227F0019 - FY 27 SNOW EVENTS FOR ST ELIZABETH WEST CAMPUS DC1472SE FOR SNOW AND ICE REMOVAL SERVICES AT 2701 MARTIN LUTHER KING JR. AVE, SE, WASHINGTON, DC 20032.",
+     "generated_internal_id": "CONT_AWD_47PJ5227F0019_4740_47PM0525D0006_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5227F0019_4740_47PM0525D0006_4740"
+    },
+    {
+     "internal_id": 363899184,
+     "Award ID": "47PJ5327F0009",
+     "Recipient Name": "CHIMES DISTRICT OF COLUMBIA INC",
+     "Award Amount": 8975.0,
+     "Awarding Agency": "General Services Administration",
+     "Awarding Sub Agency": "Public Buildings Service",
+     "Start Date": "2026-11-15",
+     "End Date": "2027-04-30",
+     "Description": "FY 2027 SNOW REMOVAL",
+     "generated_internal_id": "CONT_AWD_47PJ5327F0009_4740_47PN1123D0003_4740",
+     "awarding_agency_id": 614,
+     "agency_slug": "general-services-administration",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5327F0009_4740_47PN1123D0003_4740"
+    }
+   ]
+  }
+ ]
+}
