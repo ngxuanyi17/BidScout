@@ -2,6 +2,7 @@
 
     python eval/run_eval.py citations RUN_DIR      # citation validity (code) + support (model judge) for a run's memos
     python eval/run_eval.py cost RUN_DIR           # cost and latency per investigated opportunity
+    python eval/run_eval.py baseline RUN_DIR       # rules + ranking alone vs. the agent's picks (no model needed)
     python eval/run_eval.py decisions RUN_DIR      # agreement between agent recommendations and the owner's decisions
 """
 from __future__ import annotations
@@ -67,6 +68,17 @@ def eval_cost(run_dir: str):
     per.to_csv(RESULTS / "cost_per_notice.csv")
 
 
+def eval_baseline(run_dir: str):
+    """Rules + ranking alone vs. the agent: which notices would get the investigation slots without model triage."""
+    run = json.loads((Path(run_dir) / "run.json").read_text(encoding="utf-8"))
+    t = pd.DataFrame(run["triage"])
+    agent_ids = [r["notice"]["notice_id"] for r in run["results"]]
+    rules = t.sort_values("similarity", ascending=False).head(len(agent_ids))
+    rules["agent_investigated"] = rules["notice_id"].isin(agent_ids)
+    print(rules[["title", "agent_investigated", "decision", "work_location", "disqualifiers"]].to_string(index=False))
+    print(f"\n{rules['agent_investigated'].sum()} of {len(rules)} rules-only picks also investigated by the agent")
+
+
 def eval_decisions(run_dir: str):
     p = Path(run_dir) / "decisions.json"
     if not p.exists():
@@ -80,4 +92,4 @@ def eval_decisions(run_dir: str):
 if __name__ == "__main__":
     cmd = sys.argv[1]
     {"citations": lambda: eval_citations(sys.argv[2]), "cost": lambda: eval_cost(sys.argv[2]),
-     "decisions": lambda: eval_decisions(sys.argv[2])}[cmd]()
+     "baseline": lambda: eval_baseline(sys.argv[2]), "decisions": lambda: eval_decisions(sys.argv[2])}[cmd]()
