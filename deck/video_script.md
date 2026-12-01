@@ -34,5 +34,5 @@
 | Median award about $33,000 | USAspending: small-business facilities contracts, fiscal 2026 |
 | About fifteen hours a week | Estimate (slide 3, `docs/hours_estimate.md`); task times from vendor guides plus our assumptions |
 | 27,886 → 45 → 10 → 3 notices; 6 out of area | Run `data/runs/20261123-101903_custom_lawn_service` |
-| Colonial Park memo, "bid" | Same run; price check: median about $26K across 12 recent comparable Interior Department awards ($5K–$182K) |
+| Colonial Park memo, "bid" | Same run; the memo's price check: median about $26K, range $5K–$74K (it left out a $182K award it found) |
 | About ten hours a week back | Estimate, not measured; the pilot measures it |

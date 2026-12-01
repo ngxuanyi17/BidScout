@@ -11,10 +11,10 @@
 <div class="card"><p class="num acc">3</p><p class="label">top fits investigated: 1 bid, 2 for your review</p></div>
 </div>
 <div class="row" style="margin-top:28px">
-<div class="card"><p class="num">24 of 26</p><p class="label">memo claims cite a source the agent actually read</p></div>
-<div class="card"><p class="num">$26K</p><p class="label">median of 12 recent comparable awards the agent found, shown in the memo</p></div>
+<div class="card"><p class="num">74 of 80</p><p class="label">memo claims, across 3 real firms, cite a source the agent actually read</p></div>
+<div class="card"><p class="num">27 → 9</p><p class="label">claims whose cited text doesn’t back them, before and after our fix (same 6 notices)</p></div>
 <div class="card"><p class="num">≈ $0.01</p><p class="label">what the same run would cost on a hosted model (Claude Haiku)</p></div>
 </div>
-<div class="foot"><p class="src">Profile built from public USAspending records; the company is not affiliated · Qwen3 4B Instruct on a laptop, no graphics card</p><div class="pn"></div></div>
-<aside>This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six outside its region, all with a blank location field the rules could not use; of the four that fit, the agent investigated the top three. It recommended bidding on one and flagged two for human review. 24 of 26 memo claims cited a real source; the other two cited the company profile and the agent’s notes rather than a document. It took 29 minutes on a laptop and cost nothing.</aside>
+<div class="foot"><p class="src">Profile built from public USAspending records; the company is not affiliated · Qwen3 4B Instruct on a laptop, no graphics card · two more firms on Dec 1: Brown Point (facilities), Unique Cleaning (janitorial)</p><div class="pn"></div></div>
+<aside>This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six outside its region, all with a blank location field the rules could not use; of the four that fit, the agent investigated the top three. It recommended bidding on one and flagged two for human review. It took 29 minutes on a laptop and cost nothing. Across this firm and two more we ran on December 1, 74 of 80 memo claims cited a source the agent really read. But a second check found many cited the wrong passage, for example a deadline cited to the scope text. We made the notice’s own fields citable, and on the same six notices, claims whose source doesn’t back them dropped from 27 to 9.</aside>
 </section>

@@ -216,12 +216,12 @@ tr.total { background: var(--orange-tint); }
 <div class="card"><p class="num acc">3</p><p class="label">top fits investigated: 1 bid, 2 for your review</p></div>
 </div>
 <div class="row" style="margin-top:28px">
-<div class="card"><p class="num">24 of 26</p><p class="label">memo claims cite a source the agent actually read</p></div>
-<div class="card"><p class="num">$26K</p><p class="label">median of 12 recent comparable awards the agent found, shown in the memo</p></div>
+<div class="card"><p class="num">74 of 80</p><p class="label">memo claims, across 3 real firms, cite a source the agent actually read</p></div>
+<div class="card"><p class="num">27 → 9</p><p class="label">claims whose cited text doesn’t back them, before and after our fix (same 6 notices)</p></div>
 <div class="card"><p class="num">≈ $0.01</p><p class="label">what the same run would cost on a hosted model (Claude Haiku)</p></div>
 </div>
-<div class="foot"><p class="src">Profile built from public USAspending records; the company is not affiliated · Qwen3 4B Instruct on a laptop, no graphics card</p><div class="pn"></div></div>
-<aside>This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six outside its region, all with a blank location field the rules could not use; of the four that fit, the agent investigated the top three. It recommended bidding on one and flagged two for human review. 24 of 26 memo claims cited a real source; the other two cited the company profile and the agent’s notes rather than a document. It took 29 minutes on a laptop and cost nothing.</aside>
+<div class="foot"><p class="src">Profile built from public USAspending records; the company is not affiliated · Qwen3 4B Instruct on a laptop, no graphics card · two more firms on Dec 1: Brown Point (facilities), Unique Cleaning (janitorial)</p><div class="pn"></div></div>
+<aside>This is a live run for a real small landscaping firm, Custom Lawn Service in Bowie, Maryland, using a profile we built from its public federal award history. Rules cut almost 28,000 open notices to 45 it could bid on; the model screened the top 10 and skipped six outside its region, all with a blank location field the rules could not use; of the four that fit, the agent investigated the top three. It recommended bidding on one and flagged two for human review. It took 29 minutes on a laptop and cost nothing. Across this firm and two more we ran on December 1, 74 of 80 memo claims cited a source the agent really read. But a second check found many cited the wrong passage, for example a deadline cited to the scope text. We made the notice’s own fields citable, and on the same six notices, claims whose source doesn’t back them dropped from 27 to 9.</aside>
 </section>
 <section id="memo" class="alt">
 <p class="eyebrow">WHAT YOU RECEIVE</p>
@@ -231,17 +231,17 @@ tr.total { background: var(--orange-tint); }
 <p class="tag">RECOMMENDATION</p>
 <h3>Bid · medium confidence</h3>
 <p class="desc">Scope: clear 2.5 acres and treat 8.8 acres of invasive plants in Yorktown, Virginia; small-business set-aside; site visit required; due Dec 4 [sources C1, C2].</p>
-<p class="desc">Price check: 12 recent comparable Interior Department awards: median about $26,000, range $5,000 to $182,000.</p>
+<p class="desc">Price check: recent comparable Interior Department awards: median about $26,000, range $5,000 to $74,000.</p>
 <p class="desc">Flagged for you: attachments not reviewed · notice amended 4 times.</p>
 </div>
 <div class="notes">
 <div class="note"><p class="tag good">WORKED</p><p class="desc">Read the title “COLO” as Colonial National Historical Park and placed it inside the firm’s region.</p></div>
-<div class="note"><p class="tag good">WORKED</p><p class="desc">All 10 claims cite the notice or a specific past award.</p></div>
+<div class="note"><p class="tag bad">MISSED</p><p class="desc">All 10 claims cite a real source, but only 3 sources clearly say the claim; e.g. the deadline was cited to the scope text. The price range also leaves out a $182,000 award it found.</p></div>
 <div class="note"><p class="tag bad">MISSED</p><p class="desc">Could not name the incumbent or read the attachments, so cultural-resource rules for the park stay unchecked.</p></div>
 </div>
 </div>
 <div class="foot"><p class="src">Memo from run 20261123-101903 (Custom Lawn Service profile); excerpted</p><div class="pn"></div></div>
-<aside>Here is what the owner receives. For an invasive-plant treatment job at Colonial National Historical Park, the memo recommends bidding: the scope fits, it is a small-business set-aside, and the deadline is two weeks out. It gives a price check from twelve recent comparable Interior Department awards, a median of about twenty-six thousand dollars, and flags what to verify. It even worked out that “COLO” in the title meant the park in Yorktown. But it could not identify the incumbent or read the attachments, so the owner still needs to check the park’s cultural-resource rules.</aside>
+<aside>Here is what the owner receives. For an invasive-plant treatment job at Colonial National Historical Park, the memo recommends bidding: the scope fits, it is a small-business set-aside, and the deadline is two weeks out. It gives a price check from recent comparable Interior Department awards, a median of about twenty-six thousand dollars, and flags what to verify. It even worked out that “COLO” in the title meant the park in Yorktown. But it has gaps. Every claim cites a real source, yet only three of the ten sources clearly say the claim, and its price range drops the largest award it found. It also could not identify the incumbent or read the attachments, so the owner still needs to check the park’s cultural-resource rules.</aside>
 </section>
 <section id="failures">
 <p class="eyebrow">AN HONEST LOOK</p>
@@ -249,12 +249,13 @@ tr.total { background: var(--orange-tint); }
 <table class="cmp">
 <tr class="head"><th style="width:34%">What went wrong</th><th style="width:30%">Why</th><th style="width:36%">What we did</th></tr>
 <tr><td>Cited passages that don’t exist (the notice had no text)</td><td>Small models invent citations</td><td>Code checks every citation: 9 of 9 caught and sent to you</td></tr>
-<tr><td>Researched a contract already awarded</td><td>Filter read the first version, not the latest</td><td>Filter on the latest version: 1,436 closed notices removed</td></tr>
+<tr><td>Cited a real source that doesn’t say the claim (e.g. deadline cited to the scope text)</td><td>Code checked that the source exists, not what it says</td><td>Notice fields made citable: unbacked claims 27 → 9 on the same 6 notices</td></tr>
+<tr><td>Researched closed or stale contracts (one already awarded; one from 2018)</td><td>Filter read the first version; a blank deadline always passed</td><td>Filter on the latest version; drop notices with no deadline posted over a year ago</td></tr>
 <tr><td>Overstated typical contract size</td><td>Price stats used the 50 largest past awards</td><td>Use the 100 most recent comparable awards</td></tr>
 <tr><td>Guessed the wrong state for a job site</td><td>Location field blank; model guessed</td><td>Every memo with a blank location now flags the model’s guess for review</td></tr>
 </table>
-<div class="foot"><p class="src">17 failures logged in testing: 14 fixed or contained, 2 partly, 1 fixed but not yet re-tested · full log in the repository</p><div class="pn"></div></div>
-<aside>We logged every failure we saw: seventeen in all. Four matter most to an owner. The model invented citations when a notice had no text; our code check caught all nine and escalated them. The agent researched a contract that had already been awarded; we fixed the filter. Our competitor price statistics were inflated because they used the largest past awards; they now use the most recent ones. And the model can guess the wrong location when the field is blank; every memo with a blank location now flags the model’s guess for the owner to confirm. We also changed the prompt so the model no longer undervalues sources-sought notices; that fix still needs a re-test.</aside>
+<div class="foot"><p class="src">20 failures logged in testing: 16 fixed or contained, 3 partly, 1 open · full log in the repository</p><div class="pn"></div></div>
+<aside>We logged every failure we saw: twenty in all. Five matter most to an owner. The model invented citations when a notice had no text; our code check caught all nine and escalated them. More subtly, it often cited a real passage that doesn’t say the claim, such as a deadline cited to the scope text; we made the notice’s own fields citable, and on the same six notices those unbacked claims fell from 27 to 9. The agent researched a contract that had already been awarded, and another from 2018 with no deadline; the filter now drops both kinds. Our competitor price statistics were inflated because they used the largest past awards; they now use the most recent ones. And the model can guess the wrong location when the field is blank; every memo with a blank location now flags the model’s guess for the owner to confirm. One failure is still open: in our latest runs it recommended bidding on all six notices, so its recommendations are not yet calibrated.</aside>
 </section>
 <section id="impact" class="alt">
 <p class="eyebrow">BUSINESS IMPACT · ESTIMATE</p>
@@ -276,7 +277,8 @@ tr.total { background: var(--orange-tint); }
 <p class="item"><b>Weeks 1–2.</b> Set up your company profile; BidScout runs next to your current process.</p>
 <p class="item"><b>Weeks 3–6.</b> You review every memo and record bid or no-bid; we log every miss and your hours.</p>
 <p class="item"><b>Week 6.</b> Go or no-go on the three measures at right.</p>
-<p class="item"><b>Before scaling.</b> Read attachments, check guessed locations against a list of place names, and re-test the sources-sought fix.</p>
+<p class="item"><b>Before scaling.</b> Read attachments, check guessed locations against a list of place names, and stop it recommending “bid” on everything.</p>
+<p class="item"><b>Risk we manage.</b> Over-trusting a draft: unchecked facts stay flagged, each memo links to SAM.gov, and nothing is submitted without you.</p>
 </div>
 <div class="measures">
 <p class="eyebrow">SUCCESS LOOKS LIKE</p>
@@ -286,6 +288,6 @@ tr.total { background: var(--orange-tint); }
 </div>
 </div>
 <div class="foot"><p class="src">You sign off on every bid · outputs arrive in email, Excel and your calendar · data stays on your machine</p><div class="pn"></div></div>
-<aside>We recommend a six-week shadow pilot with one small facilities contractor. BidScout runs alongside the current process; the owner records every decision and the hours spent, and we log every miss. At week six we decide on three measures: at least eight hours back per week, zero missed mandatory requirements, and agreement with eight in ten recommendations. Before scaling, we would add attachment reading, check guessed locations against a list of place names, and re-test the sources-sought fix.</aside>
+<aside>We recommend a six-week shadow pilot with one small facilities contractor. BidScout runs alongside the current process; the owner records every decision and the hours spent, and we log every miss. At week six we decide on three measures: at least eight hours back per week, zero missed mandatory requirements, and agreement with eight in ten recommendations. Before scaling, we would add attachment reading, check guessed locations against a list of place names, and fix the agent’s habit of recommending bid on everything. The main risk is an owner trusting a draft too much, so unchecked facts stay flagged, every memo links to the notice on SAM.gov, and nothing is submitted without the owner.</aside>
 </section>
 </body></html>
