@@ -2,82 +2,66 @@
 
 **Who it's for.** The owner of a small janitorial, landscaping or building-maintenance firm that sells to the federal government. Every week, 110–240 new notices in the firm's industry codes appear on SAM.gov, the site where federal agencies post contracts. Most awards are small (median about $33K), so the firm has to bid often, and we estimate that reviewing every notice properly takes about 15 hours a week.
 
-**What it does.** BidScout does that review overnight. Rules and a TF-IDF ranking cut about 28,000 open notices (all industries) to 10. A local language model triages those 10, and a tool-using agent investigates the top 3. For each, it drafts a bid memo, in which every claim must cite a source, and a compliance matrix: a table of every requirement the bid must meet. Code checks every citation. The owner makes every decision, and nothing is submitted or emailed automatically.
+**What it does.** BidScout does that review overnight. Rules and a TF-IDF ranking cut about 28,000 open notices to 10. A local language model triages those 10, and a tool-using agent investigates the top 3. For each, it drafts a bid memo in which every claim must cite a source, and a compliance matrix listing every requirement the bid must meet. Code checks every citation. The owner makes every decision; nothing is submitted or emailed automatically.
 
-**Quick look, no model needed:** `pip install -r requirements.txt && streamlit run app.py`, then pick `20261123-101903_custom_lawn_service` in the sidebar's **Run** menu. Or just read [an example memo](examples/20261123-101903_custom_lawn_service/memo_19b8da99145f4800bd801edfd08b6fad.md) and the [deck](deck/BidScout_deck.pdf).
+**Quick look, no model needed:** `pip install -r requirements.txt && streamlit run app.py`, then pick a run from `examples/` in the sidebar. Or read [an example memo](examples/20261123-101903_custom_lawn_service/memo_19b8da99145f4800bd801edfd08b6fad.md) and the [deck](deck/BidScout_deck.pdf).
 
-## Results (live run, Nov 23, 2026)
-One weekly run for Custom Lawn Service, a real DC/MD/VA landscaping firm (profile reconstructed from public USAspending records), using Qwen3 4B on a laptop CPU. Output: [examples/](examples/); detail: [docs/results.md](docs/results.md).
+## Results
+One weekly run for each of three real firms (profiles reconstructed from public USAspending records; the firms are not affiliated), Qwen3 4B, $0. Custom Lawn works in DC/MD/VA; the other two bid nationwide. Detail: [docs/results.md](docs/results.md); output: [examples/](examples/).
 
-| Measure | Result |
-|---|---|
-| Funnel | 27,886 open notices → 45 pass the rules → top 10 triaged by the model → 4 marked investigate → top 3 investigated |
-| Model vs. rules alone | The model skipped 6 notices as out of area; all 6 had a blank state field, so the region rule couldn't drop them. Without the model, the #2 notice investigated would have been in Oregon. With it, all 3 are in DC/MD/VA. |
-| Recommendations | 1 bid (invasive-plant treatment, Colonial National Historical Park); 2 marked needs human review |
-| Citation check (code) | 24 of 26 memo claims cite a chunk of the notice, an award the agent's searches returned, or the company profile. 2 failed and were flagged. |
-| Price context | The bid memo quotes $5K–$74K. The 12 Interior Department awards it retrieved actually span $5K–$182K (median about $26K), so the model dropped the largest. |
-| Time and cost | 28.7 min of model time, $0 locally; the same tokens on Claude Haiku 5.5 would cost about $0.008 |
-| Estimated impact | About 15 h → 4.5 h of weekly bid/no-bid work for this firm. An estimate, not a measurement: [docs/hours_estimate.md](docs/hours_estimate.md) |
+| | Custom Lawn (landscaping) | Brown Point (facilities O&M) | Unique Cleaning (janitorial) |
+|---|---|---|---|
+| Funnel: open → pass rules → triaged → investigated | 27,886 → 45 → 10 → 3 | 28,071 → 166 → 10 → 3 | 28,071 → 72 → 10 → 3 |
+| Recommendations | 1 bid, 2 needs human review | 3 bid | 3 bid |
+| Claims citing a source the agent retrieved (code check) | 24 of 26 | 25 of 26 | 25 of 28 |
+| ...of which the cited text supports the claim (model judge: yes / partly) | 5 / 4 | 15 / 3 | 8 / 4 |
+| Model time; same tokens on Claude Haiku 5.5 | 28.7 min laptop CPU; $0.008 | 5.2 min T4 GPU; $0.011 | 2.0 min T4 GPU; $0.008 |
 
-This run predates two later fixes: citing the company profile now passes the check, and a guessed location is now flagged in the memo. That is why one of the 2 failed citations is "company profile", and why the dam-maintenance memo (blank state field) has no location flag.
+- **Citations: diagnosed and partly fixed.** The code check proves a cited source exists, not that it says the claim: a model judge found 35 of 74 such claims unsupported. Most were true facts cited to the wrong place (a deadline cited to the scope text). We made the notice fields citable. Re-running the same 6 notices, unsupported claims that pass unflagged fell from **27 to 9**; flagged ones rose from 4 to 12, mostly "missing information" cited to the agent's own notes, which the check rejects.
+- **Model vs. rules alone** (`eval/run_eval.py baseline`). In 2 of 3 firms the model removed a clearly wrong pick that rules alone would have investigated: a grounds job in Oregon (blank state field), and snow removal for a janitorial firm. In the third it chose a 2018 notice with no deadline; a new rule now drops such stale notices.
+- **Estimated impact:** about 15 h → 4.5 h of weekly bid/no-bid work. An estimate, not a measurement: [docs/hours_estimate.md](docs/hours_estimate.md).
+- **Iteration:** 20 failures logged with root cause and fix: 16 fixed or contained, 3 partly, 1 open ([eval/failure_log.md](eval/failure_log.md)).
+- **Not measured:** triage precision/recall and compliance-matrix recall need ground-truth labels we don't have. The pilot measures agreement with the owner's real decisions instead.
 
-**Iteration.** Valid citations went from 13 of 27 to 22 of 22 on a fictional test firm, then 24 of 26 on the first real firm. The fixes were catching fabricated citations, ranking near-empty notices lower, and filtering out notices that had already been awarded. We logged 17 failures in testing, each with a root cause and fix: 14 fixed or contained, 2 partly, 1 fixed but not yet re-tested ([eval/failure_log.md](eval/failure_log.md)).
-
-**Not measured.** Triage precision/recall and compliance-matrix recall need ground-truth labels, which we don't have. The pilot below measures agreement with the owner's real decisions instead.
+The three weekly runs predate the stale-notice rule and the citation fix.
 
 ## How it works
-The order of steps is fixed, and the model decides only inside a step. This bounds CPU time and cost, every stage writes a file you can trace, and the model is used only where rules fail, such as a blank location field.
+The order of steps is fixed and the model decides only inside a step, which bounds time and cost and leaves a file at every stage. Diagram and rationale: [docs/architecture.md](docs/architecture.md).
 
 | Step | Who decides | Module |
 |---|---|---|
-| 1. Monitor: ingest SAM.gov's public nightly bulk file, de-duplicate, drop closed notices | code | `bidscout/sam.py` |
-| 2. Filter: industry code, set-aside (contracts reserved for small or certified businesses), region, deadline; every drop is logged | rules | `bidscout/workflow.py` |
-| 3. Rank: TF-IDF similarity to the firm's capability statement; keep the top 10 | statistics | `bidscout/retrieval.py` |
-| 4. Triage: the model answers 5 factual questions (in area? eligible? work matches?); rules turn the answers into skip or investigate | model + rules | `bidscout/agent.py` |
-| 5. Investigate the top 3: the agent picks its own tool calls | agent | `bidscout/agent.py`, `bidscout/awards.py` |
-| 6. Brief: one call writes cited evidence, a second recommends bid, no-bid or needs human review; requirements are extracted with verbatim quotes | model | `bidscout/agent.py` |
-| 7. Check: citations must point to retrieved sources and quotes must match the text; failures are flagged for the owner | code | `bidscout/agent.py`, `bidscout/workflow.py` |
-| 8. Decide: the owner records bid, no-bid or need more info in the app; memo, matrix, calendar file and email digest are drafts | owner | `app.py` |
+| 1. Monitor: ingest SAM.gov's nightly bulk file, de-duplicate, drop closed notices | code | `sam.py` |
+| 2. Filter: industry code, set-aside, region, deadline, stale notices; every drop logged | rules | `workflow.py` |
+| 3. Rank: TF-IDF similarity to the capability statement; keep the top 10 | statistics | `retrieval.py` |
+| 4. Triage: the model answers 5 factual questions; rules turn them into skip or investigate | model + rules | `agent.py` |
+| 5. Investigate the top 3 with tools: `read_notice`, `search_notice`, `award_history` (USAspending.gov), `company_profile`; 8 calls max | agent | `agent.py`, `awards.py` |
+| 6. Brief: cited evidence first, then bid / no-bid / needs human review; requirements extracted as verbatim quotes | model | `agent.py` |
+| 7. Check: citations must point to retrieved sources, quotes must match the text; failures flagged | code | `agent.py`, `workflow.py` |
+| 8. Decide: the owner records the decision; memo, matrix, calendar file and email digest are drafts | owner | `app.py` |
 
-**Agent tools:** `read_notice`, `search_notice` (TF-IDF over notice chunks), `award_history` (USAspending.gov, no key), `company_profile`. Budget: 8 tool calls on the local model, checked after each model turn.
+**Model:** Qwen3 4B Instruct through Ollama: free, no API key, data stays on the machine. All calls go through `bidscout/llm.py` (structured outputs, tool loop, per-call token/time/cost log); prompts are the `*_SYSTEM` strings in `bidscout/agent.py`. `BIDSCOUT_BACKEND=anthropic` switches to Claude Haiku 5.5 (needs `ANTHROPIC_API_KEY`; see `bidscout/config.py`).
 
-**Model:** Qwen3 4B Instruct through Ollama by default: free, no API key, and the data stays on the machine. All model calls go through `bidscout/llm.py`, which handles structured outputs, the tool loop and a per-call log of tokens, time and cost. The prompts are the `*_SYSTEM` strings in `bidscout/agent.py`. `BIDSCOUT_BACKEND=anthropic` switches every step to Claude Haiku 5.5. It needs `ANTHROPIC_API_KEY` in `.env` and raises the defaults to 25 triaged, 5 investigated and 12 tool calls (`bidscout/config.py`).
-
-Diagram and design rationale: [docs/architecture.md](docs/architecture.md).
-
-## Setup
+## Setup and usage
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env                                    # Windows: copy
-python -m pytest tests -q                               # rule unit tests + offline end-to-end test; no model or internet needed
-ollama pull qwen3:4b-instruct                           # after installing Ollama (ollama.com); ~2.5 GB, CPU is fine
+pip install -r requirements.txt && cp .env.example .env
+python -m pytest tests -q                               # rule tests + offline end-to-end test; no model or internet
+ollama pull qwen3:4b-instruct                           # after installing Ollama (ollama.com); ~2.5 GB
+python run_pipeline.py ingest                           # live SAM.gov data (~200 MB); without it, runs use data/demo/
+python run_pipeline.py run profiles/custom_lawn_service.json   # -> data/runs/<timestamp>_<profile>/, ~30 min on a laptop CPU
+streamlit run app.py                                    # review runs, record decisions
 ```
-It runs out of the box on `data/demo/` (520 real notices, with dates pinned to the snapshot). For live data, run `python run_pipeline.py ingest` (about 200 MB).
+**Evaluation** (`python eval/run_eval.py <command> <run_dir>`): `citations` (code check + model judge; needs a model), `cost` (time and API-equivalent cost), `baseline` (rules alone vs. the agent's picks), `decisions` (agreement with the owner's recorded decisions).
 
-## Usage
-```bash
-streamlit run app.py                                            # review runs, record decisions, run a new week
-python run_pipeline.py run profiles/custom_lawn_service.json    # headless run -> data/runs/<timestamp>_<profile>/
-```
-A run takes about 30 minutes on a laptop CPU. `profiles/` holds three real small facilities firms reconstructed from public USAspending records (they are not affiliated with this project). `profiles/fictional/` holds three made-up firms we used during development.
-
-## Evaluation
-| Question | Command |
-|---|---|
-| Rule unit tests and offline end-to-end test | `python -m pytest tests -q` |
-| Citation validity per memo claim (uses a model as judge, so needs Ollama or the Anthropic backend) | `python eval/run_eval.py citations <run_dir>` |
-| Time and API-equivalent cost per opportunity (no model needed) | `python eval/run_eval.py cost <run_dir>` |
-| Agreement with the owner's decisions recorded in the app | `python eval/run_eval.py decisions <run_dir>` |
-
-**Next step: a six-week shadow pilot.** One firm runs BidScout next to its current process. The owner records each decision in the app (`decisions.json` in the run folder), and `decisions` scores the agent against those decisions.
+## Deployment and adoption
+- **What it takes:** one computer with Ollama (or a Claude API key), a weekly scheduled run (cron or Task Scheduler), and a company profile the owner keeps current. A stale profile (new certification, new region) filters wrongly.
+- **Adoption:** a six-week shadow pilot. The owner keeps the current process, reads BidScout's drafts alongside it and records each decision in the app; `decisions` scores agreement. Outputs arrive in tools the owner already uses: email digest, Excel matrix, calendar file.
+- **Risks and who catches them:** a missed mandatory requirement (attachments aren't read; every solicitation memo says so, and the owner reads the solicitation before bidding); a wrongly skipped notice (every skip reason is in `triage.csv`; the pilot counts misses); a claim its source doesn't back (invented sources are caught by code, but about 1 in 7 claims still slip through, so key facts link to SAM.gov); over-trust in a "bid" (recommendations aren't calibrated yet, failure #20). Liability stays with the owner: everything is a draft.
 
 ## Limitations
-- The bulk file has no attachments, so the agent sees only the synopsis and flags this when it matters.
-- Only the top 3 triaged notices are investigated, to keep a run near 30 minutes on a CPU. In the live run, a 4th notice marked investigate (grounds maintenance and snow removal at Joint Base Anacostia-Bolling, DC) ranked just below the cutoff and got no memo.
-- Qwen3 4B fabricates citations, guesses blank locations, and can misquote its own evidence (the price range above). The citation check catches the first. A guessed location is flagged for the owner to confirm, but it isn't yet checked against a list of place names.
-- A memo can contradict itself. One live-run memo's summary recommends bidding while its decision is "needs human review" (the same failure type as #13 in the log).
-- USAspending company names aren't normalized, so award history can split one company into several. TF-IDF misses synonyms.
-- The results come from a single run for one real firm.
+- The bulk file has no attachments, so the agent sees only the synopsis. Only the top 3 triaged notices are investigated.
+- Qwen3 4B cites the wrong source, guesses blank locations (flagged, not yet checked against place names) and said "bid" on all 6 memos in the Dec 1 runs.
+- The judge is the same 4B model that writes the memos; each firm has a single run; the citation fix was tested on 6 notices.
+- USAspending company names aren't normalized; TF-IDF misses synonyms.
 
 All outputs are drafts for human review, not procurement advice.
