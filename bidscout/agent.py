@@ -15,6 +15,15 @@ from . import awards, config, llm, retrieval, sam
 from .schemas import (BidMemo, CompanyProfile, MemoDecision, MemoEvidence, RequirementList, TriageDecision,
                       TriageFacts)
 
+# Structured notice fields: shown to the agent and the memo writer, and citable as NOTICE (failure log #19)
+NOTICE_FIELDS = ("title", "solicitation_number", "notice_type", "posted_date", "department", "office", "naics", "psc",
+                 "set_aside", "response_deadline", "pop_city", "pop_state", "link")
+
+
+def notice_fields(notice: dict) -> dict:
+    return {k: notice.get(k) for k in NOTICE_FIELDS}
+
+
 # ---------------------------------------------------------------- triage
 
 TRIAGE_SYSTEM = """You screen U.S. federal contract notices for a small business. Answer each field factually
@@ -119,9 +128,7 @@ class Investigation:
     # each tool returns a JSON string
     def read_notice(self, start: int, count: int) -> str:
         start, count = max(1, int(start)), min(max(1, int(count)), READ_PAGE)
-        meta = {k: self.notice.get(k) for k in ("title", "solicitation_number", "notice_type", "department",
-                                                 "office", "naics", "psc", "set_aside", "response_deadline",
-                                                 "pop_city", "pop_state", "link")}
+        meta = notice_fields(self.notice)
         meta["usaspending_agency_name"] = self.agency
         meta["total_chunks"] = len(self.chunks)
         meta["attachments_available"] = sam.has_attachments(self.notice["notice_id"])
@@ -182,7 +189,10 @@ def investigate(inv: Investigation, ledger: llm.Ledger) -> str:
 MEMO_SYSTEM = """You write the evidence section of a bid/no-bid memo for the owner of a small federal contractor.
 Use ONLY the research notes, notice chunks and awards provided. Cite chunk ids exactly as shown (C1, C2, ...) or award ids exactly as shown (AWARD:<id>)
 for every key fact, reason, risk and competitor statement. Cite PROFILE for facts about the company itself.
-Never invent a citation; your research notes are not a source.
+Cite NOTICE for facts from the notice fields (deadline, set-aside, NAICS, agency, notice type, place of performance, posted date).
+Cite a chunk or award only if its text states the claim. Never invent a citation; your research notes are not a source.
+What you could not find or verify (no attachments, no incumbent found) goes in missing_information, not in a claim:
+an absence cannot be cited.
 Include eligibility and location problems among the reasons and risks.
 Write plainly and briefly for a busy business owner. A notice with no text cannot be cited: say so instead. A missing deadline means unknown, not 'no deadline'."""
 
@@ -202,7 +212,7 @@ def write_memo(inv: Investigation, notes: str, ledger: llm.Ledger) -> BidMemo:
                    for k, v in list(inv.awards_seen.items())[:20]]
     chunk_lines = [f"[{c['chunk_id']}] ({c['source']}) {c['text']}" for c in inv.chunks[:config.MEMO_MAX_CHUNKS]]
     user = (f"COMPANY PROFILE\n{inv.profile.model_dump_json()}\n\n"
-            f"NOTICE: {inv.notice['title']} | deadline {inv.notice['response_deadline'] or 'unknown'} | "
+            f"NOTICE FIELDS (cite as NOTICE)\n{json.dumps(notice_fields(inv.notice), default=str)}\n"
             f"attachments reviewed: {sam.has_attachments(inv.notice['notice_id'])}\n\n"
             "NOTICE CHUNKS\n" + ("\n".join(chunk_lines) or "(the notice has no text: nothing can be cited as C#)") +
             "\n\nAWARDS RETRIEVED\n" + ("\n".join(award_lines) or "(none)") +
@@ -256,6 +266,8 @@ def normalize_citation(c: str) -> str:
     c = c.strip().strip("[]()")
     if re.fullmatch(r"(?i)(company[\s_]*)?profile", c):
         return "PROFILE"
+    if re.fullmatch(r"(?i)notice([\s_]*fields?)?", c):
+        return "NOTICE"
     m = re.fullmatch(r"(?i)c#?\s*(\d+)", c)
     if m:
         return f"C{m.group(1)}"
@@ -266,7 +278,7 @@ def normalize_citation(c: str) -> str:
 def check_citations(memo: BidMemo, inv: Investigation) -> list[dict]:
     """Every cited id must exist in what the agent actually retrieved. Returns one row per claim."""
     chunk_ids = {c["chunk_id"] for c in inv.chunks}
-    award_ids = {f"AWARD:{k}" for k in inv.awards_seen} | {"PROFILE"}  # the profile is always in the memo prompt
+    award_ids = {f"AWARD:{k}" for k in inv.awards_seen} | {"PROFILE", "NOTICE"}  # both are always in the memo prompt
     rows = []
     for section in ("key_facts", "reasons", "risks", "competitor_view"):
         for claim in getattr(memo, section):

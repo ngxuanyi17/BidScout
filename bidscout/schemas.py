@@ -56,7 +56,7 @@ class RequirementList(BaseModel):
 # so an unbounded memo took 13 minutes. Grammar-constrained decoding enforces maxItems/maxLength.
 class Claim(BaseModel):
     text: str = Field(max_length=240)
-    citations: list[str] = Field(description="Chunk ids (C#), award ids (AWARD:<id>) or PROFILE (the company profile) supporting the claim; empty only for opinions labeled as such")
+    citations: list[str] = Field(description="Chunk ids (C#), award ids (AWARD:<id>), NOTICE (the notice fields) or PROFILE (the company profile) supporting the claim; empty only for opinions labeled as such")
 
 
 class MemoEvidence(BaseModel):

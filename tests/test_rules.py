@@ -4,12 +4,13 @@ from __future__ import annotations
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from types import SimpleNamespace
 
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from bidscout import agent, awards, workflow  # noqa: E402
-from bidscout.schemas import CompanyProfile, TriageFacts  # noqa: E402
+from bidscout.schemas import Claim, CompanyProfile, TriageFacts  # noqa: E402
 
 FACTS = dict(work_location="Bowie, MD", location_in_company_area="yes", set_aside_eligible="yes",
              work_matches_capabilities="yes", sole_source_to_other_firm=False, reasons=[])
@@ -51,8 +52,18 @@ def test_rule_filter_reasons():
 
 
 def test_normalize_citation_fixes_format_not_source():
-    assert [agent.normalize_citation(c) for c in ["C#3", "[c12]", "AWARD: 47Q", "company profile", "RESEARCH NOTES"]] \
-        == ["C3", "C12", "AWARD:47Q", "PROFILE", "RESEARCH NOTES"]
+    assert [agent.normalize_citation(c) for c in ["C#3", "[c12]", "AWARD: 47Q", "company profile", "notice fields",
+                                                  "RESEARCH NOTES"]] \
+        == ["C3", "C12", "AWARD:47Q", "PROFILE", "NOTICE", "RESEARCH NOTES"]
+
+
+def test_check_citations_accepts_only_retrieved_sources():
+    inv = SimpleNamespace(chunks=[{"chunk_id": "C1"}], awards_seen={"47Q": {}})
+    memo = SimpleNamespace(key_facts=[Claim(text="Due Dec 4", citations=["NOTICE"]), Claim(text="Scope", citations=["C1"])],
+                           reasons=[Claim(text="Fit", citations=["PROFILE", "AWARD:47Q"])],
+                           risks=[Claim(text="Made up", citations=["C9"]), Claim(text="Notes", citations=["RESEARCH NOTES"])],
+                           competitor_view=[])
+    assert [r["status"] for r in agent.check_citations(memo, inv)] == ["ok", "ok", "ok", "invalid_citation", "invalid_citation"]
 
 
 def test_verify_requirements_rejects_invented_quote():

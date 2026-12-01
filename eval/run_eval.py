@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from bidscout import config, llm  # noqa: E402
+from bidscout import agent, config, llm  # noqa: E402
 from bidscout.schemas import Verdict  # noqa: E402
 
 HERE = Path(__file__).parent
@@ -38,7 +38,8 @@ def eval_citations(run_dir: str):
         for c in r["citations"]:
             row = {"notice_id": r["notice"]["notice_id"], **c}
             if c["status"] == "ok":
-                ev = [chunks.get(i) or (profile if i == "PROFILE" else None) or json.dumps({k: awards_by_id[i].get(k) for k in
+                ev = [chunks.get(i) or (profile if i == "PROFILE" else None) or
+                      (json.dumps(agent.notice_fields(r["notice"]), default=str) if i == "NOTICE" else None) or json.dumps({k: awards_by_id[i].get(k) for k in
                       ("Recipient Name", "Award Amount", "Awarding Sub Agency", "Start Date", "End Date", "Description")})
                       for i in c["citations"]]
                 v = llm.parse(Verdict, JUDGE_SYSTEM, f"CLAIM: {c['claim']}\n\nEVIDENCE:\n" + "\n---\n".join(ev),
