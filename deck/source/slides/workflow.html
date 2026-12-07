@@ -1,6 +1,6 @@
 <section id="workflow">
 <p class="eyebrow">THE AGENTIC WORKFLOW</p>
-<h2>One weekly run, eight steps</h2>
+<h2>An agent researches each contract, inside fixed guardrails</h2>
 <div class="flow">
 <div class="row steps">
 <div class="card step code"><p class="who">1 · CODE</p><h3>Monitor</h3><p class="desc">Pulls every open notice; drops duplicates and closed ones</p></div>
@@ -21,7 +21,7 @@
 <div class="card step you"><p class="who">8 · YOU</p><h3>You decide</h3><p class="desc">Read the memo; approve or reject. Nothing is sent.</p></div>
 </div>
 </div>
-<p class="small legend">Blue: rules and code · Orange: language model · Dark: you · The model decides only inside a step</p>
+<p class="small legend">Blue: rules and code · Orange: language model · Dark: you · Steps run in a fixed order; in step 5 the agent picks its own tools and queries</p>
 <div class="foot"><p class="src">Tools: SAM.gov notice text, USAspending.gov award history, company profile</p><div class="pn"></div></div>
-<aside>This is the agentic workflow. The order of steps is fixed; the model only makes decisions inside a step. Cheap rules and statistics cut thirty thousand notices to about ten before any model runs. In the investigate step the agent chooses its own tool calls: reading and searching the notice, pulling past awards from USAspending, and checking the company profile, with a hard budget of eight calls. Code checks the output, and the owner makes every final decision.</aside>
+<aside>This is the agentic workflow: one run every week, from thirty thousand notices to a decision. The order of steps is fixed, which keeps time and cost bounded. Cheap rules and statistics cut thirty thousand notices to about ten before any model runs, and a model screens those ten. Then the agent takes over. For each of the top three it decides what to research: it reads and searches the notice, pulls past awards from USAspending with keywords it chooses, and checks the company profile, deciding its next call from what the last one returned, within a budget of eight calls. It writes a cited memo, code checks every citation, and the owner makes every final decision.</aside>
 </section>

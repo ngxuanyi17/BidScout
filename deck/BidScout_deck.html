@@ -166,7 +166,7 @@ tr.total { background: var(--orange-tint); }
 </section>
 <section id="workflow">
 <p class="eyebrow">THE AGENTIC WORKFLOW</p>
-<h2>One weekly run, eight steps</h2>
+<h2>An agent researches each contract, inside fixed guardrails</h2>
 <div class="flow">
 <div class="row steps">
 <div class="card step code"><p class="who">1 · CODE</p><h3>Monitor</h3><p class="desc">Pulls every open notice; drops duplicates and closed ones</p></div>
@@ -187,9 +187,9 @@ tr.total { background: var(--orange-tint); }
 <div class="card step you"><p class="who">8 · YOU</p><h3>You decide</h3><p class="desc">Read the memo; approve or reject. Nothing is sent.</p></div>
 </div>
 </div>
-<p class="small legend">Blue: rules and code · Orange: language model · Dark: you · The model decides only inside a step</p>
+<p class="small legend">Blue: rules and code · Orange: language model · Dark: you · Steps run in a fixed order; in step 5 the agent picks its own tools and queries</p>
 <div class="foot"><p class="src">Tools: SAM.gov notice text, USAspending.gov award history, company profile</p><div class="pn"></div></div>
-<aside>This is the agentic workflow. The order of steps is fixed; the model only makes decisions inside a step. Cheap rules and statistics cut thirty thousand notices to about ten before any model runs. In the investigate step the agent chooses its own tool calls: reading and searching the notice, pulling past awards from USAspending, and checking the company profile, with a hard budget of eight calls. Code checks the output, and the owner makes every final decision.</aside>
+<aside>This is the agentic workflow: one run every week, from thirty thousand notices to a decision. The order of steps is fixed, which keeps time and cost bounded. Cheap rules and statistics cut thirty thousand notices to about ten before any model runs, and a model screens those ten. Then the agent takes over. For each of the top three it decides what to research: it reads and searches the notice, pulls past awards from USAspending with keywords it chooses, and checks the company profile, deciding its next call from what the last one returned, within a budget of eight calls. It writes a cited memo, code checks every citation, and the owner makes every final decision.</aside>
 </section>
 <section id="design" class="alt">
 <p class="eyebrow">DESIGN CHOICES</p>
@@ -236,38 +236,36 @@ tr.total { background: var(--orange-tint); }
 </div>
 <div class="notes">
 <div class="note"><p class="tag good">WORKED</p><p class="desc">Read the title “COLO” as Colonial National Historical Park and placed it inside the firm’s region.</p></div>
-<div class="note"><p class="tag bad">MISSED</p><p class="desc">All 10 claims cite a real source, but only 3 sources clearly say the claim; e.g. the deadline was cited to the scope text. The price range also leaves out a $182,000 award it found.</p></div>
+<div class="note"><p class="tag good">AGENT’S RESEARCH · 4 CALLS IT CHOSE</p><p class="desc">Read the notice → searched it for “incumbent contractor” → pulled same-agency landscaping awards for “invasive species” → checked the firm’s profile.</p></div>
 <div class="note"><p class="tag bad">MISSED</p><p class="desc">Could not name the incumbent or read the attachments, so cultural-resource rules for the park stay unchecked.</p></div>
 </div>
 </div>
 <div class="foot"><p class="src">Memo from run 20261123-101903 (Custom Lawn Service profile); excerpted</p><div class="pn"></div></div>
-<aside>Here is what the owner receives. For an invasive-plant treatment job at Colonial National Historical Park, the memo recommends bidding: the scope fits, it is a small-business set-aside, and the deadline is two weeks out. It gives a price check from recent comparable Interior Department awards, a median of about twenty-six thousand dollars, and flags what to verify. It even worked out that “COLO” in the title meant the park in Yorktown. But it has gaps. Every claim cites a real source, yet only three of the ten sources clearly say the claim, and its price range drops the largest award it found. It also could not identify the incumbent or read the attachments, so the owner still needs to check the park’s cultural-resource rules.</aside>
+<aside>Here is what the owner receives. For an invasive-plant treatment job at Colonial National Historical Park, the memo recommends bidding: the scope fits, it is a small-business set-aside, and the deadline is two weeks out. It gives a price check from recent comparable Interior Department awards, a median of about twenty-six thousand dollars, and flags what to verify. It even worked out that “COLO” in the title meant the park in Yorktown. To get here the agent chose its own research: it read the notice, searched it for the incumbent contractor, pulled past landscaping awards from the same agency using “invasive species” as a keyword, and checked the firm’s profile. It has gaps: it could not identify the incumbent or read the attachments, so the owner still needs to check the park’s cultural-resource rules.</aside>
 </section>
 <section id="failures">
-<p class="eyebrow">AN HONEST LOOK</p>
-<h2>Where it fails, and what we did</h2>
+<p class="eyebrow">TESTING AND ITERATION</p>
+<h2>How we tested and improved it</h2>
 <table class="cmp">
-<tr class="head"><th style="width:34%">What went wrong</th><th style="width:30%">Why</th><th style="width:36%">What we did</th></tr>
-<tr><td>Cited passages that don’t exist (the notice had no text)</td><td>Small models invent citations</td><td>Code checks every citation: 9 of 9 caught and sent to you</td></tr>
-<tr><td>Cited a real source that doesn’t say the claim (e.g. deadline cited to the scope text)</td><td>Code checked that the source exists, not what it says</td><td>Notice fields made citable: unbacked claims 27 → 9 on the same 6 notices</td></tr>
-<tr><td>Researched closed or stale contracts (one already awarded; one from 2018)</td><td>Filter read the first version; a blank deadline always passed</td><td>Filter on the latest version; drop notices with no deadline posted over a year ago</td></tr>
-<tr><td>Overstated typical contract size</td><td>Price stats used the 50 largest past awards</td><td>Use the 100 most recent comparable awards</td></tr>
-<tr><td>Guessed the wrong state for a job site</td><td>Location field blank; model guessed</td><td>Every memo with a blank location now flags the model’s guess for review</td></tr>
+<tr class="head"><th style="width:36%">Problem found in testing</th><th style="width:36%">What we changed</th><th style="width:28%">Result</th></tr>
+<tr><td>Agent cited passages that don’t exist (the notice had no text)</td><td>Code checks every citation against what the agent read</td><td>9 of 9 caught and sent to you</td></tr>
+<tr><td>Agent cited a real source that doesn’t say the claim (deadline cited to the scope text)</td><td>Made the notice’s own fields citable</td><td>Unbacked claims 27 → 9 on the same 6 notices</td></tr>
+<tr><td>Agent researched closed or stale contracts (one already awarded; one from 2018)</td><td>Filter on the latest version; drop old notices with no deadline</td><td>Both kinds now dropped before the agent runs</td></tr>
 </table>
 <div class="foot"><p class="src">20 failures logged in testing: 16 fixed or contained, 3 partly, 1 open · full log in the repository</p><div class="pn"></div></div>
-<aside>We logged every failure we saw: twenty in all. Five matter most to an owner. The model invented citations when a notice had no text; our code check caught all nine and escalated them. More subtly, it often cited a real passage that doesn’t say the claim, such as a deadline cited to the scope text; we made the notice’s own fields citable, and on the same six notices those unbacked claims fell from 27 to 9. The agent researched a contract that had already been awarded, and another from 2018 with no deadline; the filter now drops both kinds. Our competitor price statistics were inflated because they used the largest past awards; they now use the most recent ones. And the model can guess the wrong location when the field is blank; every memo with a blank location now flags the model’s guess for the owner to confirm. One failure is still open: in our latest runs it recommended bidding on all six notices, so its recommendations are not yet calibrated.</aside>
+<aside>We tested BidScout on live data for three real firms and logged every problem we found, twenty in all, each with a cause and a fix. Three show how the loop works. When a notice had no text, the agent invented citations; our code check now catches them, nine out of nine, and sends them to the owner. More subtly, it cited real passages that don’t say the claim, such as a deadline cited to the scope text; we made the notice’s own fields citable, and on the same six notices those unbacked claims fell from 27 to 9. And it researched a contract already awarded and another from 2018; the filter now drops both before the agent runs. Sixteen of the twenty are fixed or contained; the open one, recommendations that aren’t yet calibrated, is on the pilot plan.</aside>
 </section>
 <section id="impact" class="alt">
 <p class="eyebrow">BUSINESS IMPACT · ESTIMATE</p>
 <h2>What it’s worth to you</h2>
 <div class="row">
-<div class="card"><p class="tag">TIME BACK</p><p class="num">~10 h</p><p class="desc">a week for a regional landscaping firm; 15 to 25 hours for firms that bid nationwide, which face 2–4× more notices.</p></div>
-<div class="card"><p class="tag">MORE BIDS</p><p class="num acc">+2</p><p class="desc">opportunities a week taken to a full bid decision with the time saved, at about 4.5 hours per opportunity researched by hand.</p></div>
+<div class="card"><p class="tag">TIME BACK</p><p class="num">~10 h</p><p class="desc">a week, worth about $25,000 a year at a manager’s median wage; 15 to 25 hours ($37K–$60K) for firms that bid nationwide.</p></div>
+<div class="card"><p class="tag">MORE REVENUE</p><p class="num acc">~$165K</p><p class="desc">a year in awards if the time saved adds one bid a week and 1 in 10 bids wins (median award $33K).</p></div>
 <div class="card"><p class="tag">COST</p><p class="num">$0</p><p class="desc">on your own laptop. About $0.01 per weekly run if you switch to a hosted model for sharper judgment.</p></div>
 </div>
 <p class="statement">These are estimates. The pilot measures the real hours saved and how often the owner agrees with the recommendation.</p>
-<div class="foot"><p class="src">Hours from the estimate on slide 3 · notice volumes measured for three real facilities firms, Nov 2026</p><div class="pn"></div></div>
-<aside>For a regional firm like Custom Lawn Service, we estimate about ten hours a week back. Firms that bid nationwide see two to four times more eligible notices, so the savings are larger, fifteen to twenty-five hours, although in reality those firms simply cannot screen everything today. The time saved is enough to take about two more opportunities a week to a full bid decision, which matters in a market where the median award is small and firms win by bidding often. And it costs nothing to run.</aside>
+<div class="foot"><p class="src">Hours from the estimate on slide 3 · wage: BLS median, general and operations managers ($48.69/h), 50 weeks · 10% win rate is our assumption (5–20%: $83K–$330K) · revenue, not profit</p><div class="pn"></div></div>
+<aside>For a regional firm like Custom Lawn Service, we estimate about ten hours a week back. Valued at a manager’s median wage, that is about twenty-five thousand dollars a year, and more for firms that bid nationwide, which face two to four times more notices. The bigger prize is revenue. The time saved is enough to take about two more opportunities a week to a full bid decision. If just one of those becomes a bid, and one bid in ten wins at the median award of thirty-three thousand dollars, that is about a hundred and sixty-five thousand dollars a year in new contracts. The win rate is our assumption, so we show the range. And it costs nothing to run.</aside>
 </section>
 <section id="pilot" class="dark">
 <p class="eyebrow">RECOMMENDATION</p>

@@ -9,7 +9,7 @@
   "sections": {
     "s1": {"description": "Why bid decisions eat a small contractor's week", "start": "cover"},
     "s2": {"description": "How the BidScout agent works", "start": "workflow"},
-    "s3": {"description": "What the first live runs showed, including failures", "start": "results"},
+    "s3": {"description": "What the first live runs showed, and how we improved it", "start": "results"},
     "s4": {"description": "Business impact and the pilot we recommend", "start": "impact"}
   },
   "faces": {

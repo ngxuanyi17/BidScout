@@ -11,7 +11,7 @@
 | 0:32–0:52 | Zuhayer | App: **Digest** tab (funnel numbers, triage table) | So we built BidScout, an AI agent that does this work overnight. Here’s a real run for Custom Lawn Service, a Maryland landscaping firm. It read almost twenty-eight thousand open notices, kept forty-five the firm can bid on, had a language model screen the top ten, and dropped six outside its region. |
 | 0:52–1:15 | Zuhayer | App: **Bid memo** tab, Colonial Park memo; scroll slowly. Then a 2-second glance at the **Compliance matrix** tab | For the top three, the agent researched each one: it read the notice, pulled past awards and checked the company profile. On Monday the owner gets this: an invasive-plant job at Colonial National Historical Park. Recommendation: bid. Scope, set-aside, deadline, a price check from recent similar awards, and a list of what still needs checking. |
 | 1:15–1:37 | Luola | Slide 5 (design choices) | Why trust it? The model answers factual questions, and clear rules make the call. Every claim must cite a source the agent actually read, and our code checks that. Nothing is sent without your approval. And it runs on your own laptop, for free. |
-| 1:37–2:00 | Luola | Slide 9 (impact), then slide 10 (pilot) | We estimate it gives a regional firm about ten hours a week back, enough to take two more bids to a decision. We want to prove that in a six-week pilot alongside your current process. BidScout does the reading, so you can spend your bid hours on contracts you can win. |
+| 1:37–2:00 | Luola | Slide 9 (impact), then slide 10 (pilot) | We estimate it gives a regional firm about ten hours a week back, worth about twenty-five thousand dollars a year, and enough to take two more bids to a decision. We want to prove that in a six-week pilot alongside your current process. BidScout does the reading, so you can spend your bid hours on contracts you can win. |
 
 ## Before you record
 - **Don’t run the workflow live.** A run takes about 30 minutes on a laptop. Record from the existing run instead.
@@ -36,3 +36,4 @@
 | 27,886 → 45 → 10 → 3 notices; 6 out of area | Run `data/runs/20261123-101903_custom_lawn_service` |
 | Colonial Park memo, "bid" | Same run; the memo's price check: median about $26K, range $5K–$74K (it left out a $182K award it found) |
 | About ten hours a week back | Estimate, not measured; the pilot measures it |
+| About $25,000 a year | 10.4 h × 50 weeks × $48.69/h, the BLS median wage for general and operations managers (`docs/hours_estimate.md`) |

@@ -29,6 +29,19 @@ These are SAM.gov notices posted Nov 16–22, 2026 (the last 7 days in the bulk 
 
 The "by hand" totals for the nationwide firms are time they *would need* to screen everything. In practice they skim, which is the problem BidScout addresses. The deck uses Custom Lawn Service (about 10 hours a week) as the conservative case.
 
+## Dollar value (estimate)
+**Time value.** Hours saved × 50 working weeks × $48.69/h, the BLS median wage for general and operations managers (May 2023; https://www.bls.gov/oes/current/oes111021.htm). An owner's time is likely worth more, so this is a floor.
+
+| Firm | Saved per week | Per year (50 weeks) | Value per year |
+|---|---|---|---|
+| Custom Lawn Service | 10.4 h | 520 h | **≈ $25,000** |
+| Unique Cleaning Service | 15.2 h | 760 h | ≈ $37,000 |
+| Brown Point Facility Management | 24.8 h | 1,240 h | ≈ $60,000 |
+
+**Revenue scenario.** The deck says the time saved is enough to take about 2 more opportunities a week to a full bid decision (10.4 h ÷ ~4.5 h per opportunity). Assume 1 of those 2 becomes a submitted bid: 50 extra bids a year × **10% win rate** × $33,000 median award ≈ **$165,000 a year in awards**. At a 5–20% win rate that is about $83,000–$330,000. This is contract revenue, not profit.
+
+The 10% win rate is our conservative assumption; no government source reports one. Vendor figures run higher: Fed-Spend reports an 18% average federal win rate (https://fed-spend.com/blog/federal-contract-win-rates-data), and an RWCO survey found 7 in 10 federal contractors win 30% of bids or fewer (https://www.pr.com/press-release/777670). The pilot measures hours directly; revenue would take longer than six weeks to observe.
+
 ## Context: contract sizes
 Small businesses received **16,508** federal contracts in fiscal 2026 under janitorial (561720), landscaping (561730) and facilities support (561210) industry codes. In a sample of the 976 most recent of these, the **median award was about $33,000** (25th percentile $12,000; 75th percentile $111,000). Wins are small and frequent, which is why screening time is the bottleneck. Source: USAspending.gov award search, retrieved Nov 23, 2026.
 

@@ -2,7 +2,7 @@
 
 **Who it's for.** The owner of a small janitorial, landscaping or building-maintenance firm that sells to the federal government. Every week, 110–240 new notices in the firm's industry codes appear on SAM.gov, the site where federal agencies post contracts. Most awards are small (median about $33K), so the firm has to bid often, and we estimate that reviewing every notice properly takes about 15 hours a week.
 
-**What it does.** BidScout does that review overnight. Rules and a TF-IDF ranking cut about 28,000 open notices to 10. A local language model triages those 10, and a tool-using agent investigates the top 3. For each, it drafts a bid memo in which every claim must cite a source, and a compliance matrix listing every requirement the bid must meet. Code checks every citation. The owner makes every decision; nothing is submitted or emailed automatically.
+**What it does.** BidScout is an agentic workflow that does that review overnight. Rules and a TF-IDF ranking cut about 28,000 open notices to 10. A local language model triages those 10, and a tool-using agent investigates the top 3, choosing its own tool calls and search queries. For each, it drafts a bid memo in which every claim must cite a source, and a compliance matrix listing every requirement the bid must meet. Code checks every citation. The owner makes every decision; nothing is submitted or emailed automatically.
 
 **Quick look, no model needed:** `pip install -r requirements.txt && streamlit run app.py`, then pick a run from `examples/` in the sidebar. Or read [an example memo](examples/20261123-101903_custom_lawn_service/memo_19b8da99145f4800bd801edfd08b6fad.md) and the [deck](deck/BidScout_deck.pdf).
 
@@ -19,14 +19,14 @@ One weekly run for each of three real firms (profiles reconstructed from public 
 
 - **Citations: diagnosed and partly fixed.** The code check proves a cited source exists, not that it says the claim: a model judge found 35 of 74 such claims unsupported. Most were true facts cited to the wrong place (a deadline cited to the scope text). We made the notice fields citable. Re-running the same 6 notices, unsupported claims that pass unflagged fell from **27 to 9**; flagged ones rose from 4 to 12, mostly "missing information" cited to the agent's own notes, which the check rejects.
 - **Model vs. rules alone** (`eval/run_eval.py baseline`). In 2 of 3 firms the model removed a clearly wrong pick that rules alone would have investigated: a grounds job in Oregon (blank state field), and snow removal for a janitorial firm. In the third it chose a 2018 notice with no deadline; a new rule now drops such stale notices.
-- **Estimated impact:** about 15 h → 4.5 h of weekly bid/no-bid work. An estimate, not a measurement: [docs/hours_estimate.md](docs/hours_estimate.md).
+- **Estimated impact:** about 15 h → 4.5 h of weekly bid/no-bid work, worth about $25,000 a year at the BLS median manager wage. If the time saved adds one bid a week at a 10% win rate (our assumption) and the $33K median award, that is about $165,000 a year in contract revenue ($83K–$330K at 5–20%). Estimates, not measurements: [docs/hours_estimate.md](docs/hours_estimate.md).
 - **Iteration:** 20 failures logged with root cause and fix: 16 fixed or contained, 3 partly, 1 open ([eval/failure_log.md](eval/failure_log.md)).
 - **Not measured:** triage precision/recall and compliance-matrix recall need ground-truth labels we don't have. The pilot measures agreement with the owner's real decisions instead.
 
 The three weekly runs predate the stale-notice rule and the citation fix.
 
 ## How it works
-The order of steps is fixed and the model decides only inside a step, which bounds time and cost and leaves a file at every stage. Diagram and rationale: [docs/architecture.md](docs/architecture.md).
+The order of steps is fixed, which bounds time and cost and leaves a file at every stage; inside step 5 the agent chooses its own tool calls. Diagram and rationale: [docs/architecture.md](docs/architecture.md).
 
 | Step | Who decides | Module |
 |---|---|---|
@@ -38,6 +38,8 @@ The order of steps is fixed and the model decides only inside a step, which boun
 | 6. Brief: cited evidence first, then bid / no-bid / needs human review; requirements extracted as verbatim quotes | model | `agent.py` |
 | 7. Check: citations must point to retrieved sources, quotes must match the text; failures flagged | code | `agent.py`, `workflow.py` |
 | 8. Decide: the owner records the decision; memo, matrix, calendar file and email digest are drafts | owner | `app.py` |
+
+**What the agent chose to do (step 5, Colonial Park memo).** `read_notice` → `search_notice("incumbent contractor Colonial National Historic Park invasive species treatment")` → `award_history(naics=561730, same_agency=true, keywords=["invasive species", ...])` → `company_profile`. No one scripted those queries. In another memo the agent ran a second `search_notice` after reading the award results. Every call is logged in the run's `run.json` (`tool_trace`), e.g. [this run](examples/20261123-101903_custom_lawn_service/run.json).
 
 **Model:** Qwen3 4B Instruct through Ollama: free, no API key, data stays on the machine. All calls go through `bidscout/llm.py` (structured outputs, tool loop, per-call token/time/cost log); prompts are the `*_SYSTEM` strings in `bidscout/agent.py`. `BIDSCOUT_BACKEND=anthropic` switches to Claude Haiku 5.5 (needs `ANTHROPIC_API_KEY`; see `bidscout/config.py`).
 
