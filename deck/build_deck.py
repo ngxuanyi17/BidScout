@@ -4,7 +4,7 @@
 
 Writes deck/BidScout_deck.html (one 1920x1080 page per slide, opens in any browser)
 and deck/speaker_notes.md. Print the HTML to PDF with Edge or Chrome (see deck/README.md).
-The editable original is the Slides artifact; source/ is a copy of its files.
+source/ is the editable original: edit the slides there, then rebuild.
 """
 import html
 import json

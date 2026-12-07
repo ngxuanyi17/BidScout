@@ -5,7 +5,7 @@
 | `BidScout_deck.pdf` | The 10-slide deck, one 16:9 page per slide (for submission or printing) |
 | `BidScout_deck.html` | The same deck as one web page; open it in any browser |
 | `speaker_notes.md` | Notes for each slide (also a starting script for the 2-minute video) |
-| `source/` | Copy of the deck's files: `deck.json` (slide order), `deck.css` (shared styles), `slides/*.html` |
+| `source/` | The deck's editable source: `deck.json` (slide order), `deck.css` (shared styles), `slides/*.html` |
 | `build_deck.py` | Rebuilds the HTML and the notes from `source/` |
 
 To rebuild after editing `source/`, run:
